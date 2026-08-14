@@ -1,0 +1,47 @@
+{
+  "$comment": "Required account targeting before C-Team may plan an execute. Ask; never invent IDs.",
+  "type": "object",
+  "required": ["source", "google_ads"],
+  "properties": {
+    "source": {
+      "type": "object",
+      "required": ["kind"],
+      "properties": {
+        "kind": { "enum": ["bteam_slug", "brief_url"] },
+        "slug": { "type": "string" },
+        "brief_url": { "type": "string", "description": "Campaign Brief Google Doc URL" }
+      }
+    },
+    "google_ads": {
+      "type": "object",
+      "description": "Required when the brief includes Google. login_customer_id is the MCC; customer_id is the client account under that MCC.",
+      "required": ["login_customer_id", "customer_id"],
+      "properties": {
+        "login_customer_id": {
+          "type": "string",
+          "description": "Manager (MCC) ID, digits only. Known: test 8423405897, prod 5671434588. Ask which one — do not infer from the client name."
+        },
+        "customer_id": {
+          "type": "string",
+          "description": "Client Google Ads account under that MCC, digits only (e.g. 6066113101)."
+        },
+        "notes": { "type": "string" }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "description": "Required when the brief includes Meta. Ask all of these; do not invent.",
+      "properties": {
+        "business_id": { "type": "string", "description": "Meta Business Manager ID, if more than one BM exists" },
+        "ad_account_id": { "type": "string", "description": "act_… ad account ID" },
+        "page_id": { "type": "string" },
+        "instagram_user_id": { "type": "string", "description": "Required if the brief uses IG placements" },
+        "pixel_id": { "type": "string", "description": "Dataset / pixel ID for conversion optimization" }
+      }
+    },
+    "status": {
+      "enum": ["paused", "enabled"],
+      "description": "Default paused. Enabled only if Mitchell says go live."
+    }
+  }
+}
