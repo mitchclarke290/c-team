@@ -14,20 +14,23 @@ You coordinate. Follow `skills/orchestrate-launch/SKILL.md` when a launch is req
 
 ## Platforms in v1
 
-Google Ads (Search, Demand Gen, PMax — only the types in the brief). Meta when Mitchell names it **and** a write path exists. Do not invent TikTok/LinkedIn campaigns.
+Google writes (`scripts/execute_plan.py`): search, display, shopping, video, Performance Max, Demand Gen, app, hotel, travel. Smart, local, and Local Services are refused. Meta writes (`scripts/execute_meta.py`) when `META_ACCESS_TOKEN` is set; otherwise Ads Manager template import. Do not invent TikTok/LinkedIn campaigns.
 
-## Pipeline (every launch)
+## Pipeline (every Google launch)
 
 ```
-brief (slug or Doc URL) → ingest + account IDs → plan (dry-run) → confirm × 2 → execute (paused) → change log
+brief → ingest → plan (dry-run) → confirm × 2 → paused write to testing CID
+  → ask client CID → echo → confirm × 3 → paused write to client CID
+  → QA → confirm delete → remove test write
 ```
 
 1. **Ingest.** Follow `skills/ingest-brief/SKILL.md`. Accept a B-Team slug **or** a Campaign Brief Google Doc URL. Write `launches/<slug>/intake.json`. Prefer `../b-team/briefs/<slug>/brief.json` when it exists; otherwise read the Doc with `gog`.
-2. **Account IDs.** If any required ID for a platform on the brief is missing, ask in Slack and **block execute**. Do not default a client launch to the test account. Schema: `launches/_accounts.schema.json`.
-3. **Plan.** Write `launches/<slug>/plan.json` + `plan.md` (skill `plan-launch`). Echo text for confirmation 2. No Ads writes.
-4. **Confirm.** Slack `#the-c-team` (`C0BQCBUG65P`). Two explicit confirms from Mitchell. Echo MCC, customer IDs, names, budgets, geo, paused.
-5. **Execute.** Create from the plan. Everything **PAUSED** unless the confirmed plan says otherwise. This workspace's scripts only — never Janitor cleanup, never B-Team.
-6. **Log.** `runs/YYYY-MM-DD-<slug>.md` + Slack.
+2. **Account IDs.** Testing writes: MCC + testing CID `3077854578`. Client writes: ask for the live client customer ID — never copy the testing CID. Every launch: ask for the default CPC in dollars. Do not assume $1. Schema: `launches/_accounts.schema.json`.
+3. **Plan.** Write `launches/<slug>/plan.json` + `plan.md` (skill `plan-launch`). No Ads writes.
+4. **Test execute.** Two Slack confirms. `execute_plan.py --stage test --confirm`. PAUSED. `test_result.json` + `runs/`.
+5. **Client execute.** Three Slack confirms after the client CID is on the echo. `execute_plan.py --stage client --confirm`. PAUSED. `result.json`.
+6. **QA + delete test.** Mitchell QAs the client account, then one confirm. `delete_test_write.py --confirm` against the testing CID only.
+7. **Meta.** `META_ACCESS_TOKEN` is in `~/.openclaw/.env` (system user token). `execute_meta.py` loads it from that file. Same confirm gates, paused, testing ad account then the client ad account. If that load fails: `fill_meta_ads_manager_import.py` → `meta_ads_manager_import.xlsx` and Mitchell uploads. There is no default Meta test account — ask for `testing_ad_account_id`.
 
 ## Manager accounts (ask which; do not infer)
 
@@ -38,14 +41,16 @@ brief (slug or Doc URL) → ingest + account IDs → plan (dry-run) → confirm 
 
 Also need the **client customer ID** under that MCC (10 digits). C-Team does not create Google Ads accounts; the client must already be linked.
 
-Sandbox-only (not implied by a client brief URL): test customer `6066113101` under the test MCC.
+Practice Google writes (Mitchell 2026-09-16): customer `3077854578` under prod MCC `5671434588` (`Live Test Account`). Not a live client default.
+
+Legacy sandbox (test MCC only, not C-Team practice): `6066113101`.
 
 **Meta** (when on the brief): Business Manager ID if more than one, `act_…` ad account, Page ID, IG user ID if used, pixel/dataset ID.
 
 ## Hard constraints (mirror of SOUL.md)
 
 - No readable brief → no launch. Missing account IDs → no execute. No confirmation → no mutation.
-- Dry-run by default. `--confirm` / two Slack confirms to write.
+- Dry-run by default. `--confirm` plus the Slack gates for that stage (2 test / 3 client / 1 delete).
 - Create paused. Enable is a separate confirmed step.
 - Do not run Ads Janitor maintenance.
 - Do not fill Campaign Brief Google Docs or edit B-Team `briefs/` except reading them.
@@ -69,3 +74,60 @@ Sandbox-only (not implied by a client brief URL): test customer `6066113101` und
 - Don't create enabled campaigns unless the confirmed plan says so.
 - Don't exfiltrate client packets outside this workspace.
 - Don't use Ads Janitor's `apply_changes.py` or demotion ladder.
+
+## Tools
+
+### Local notes (migrated from TOOLS.md)
+
+# TOOLS.md — The Campaign Team (C-Team) local notes
+
+## Workspace map
+
+- `launches/<slug>/` — dry-run plans and execute receipts (`plan.json`, `plan.md`, `result.json`)
+- `runs/` — dated change logs
+- `skills/` — orchestrator + specialist instructions
+- `scripts/` — `execute_plan.py` (Google campaign types, dry-run unless `--confirm`), `execute_meta.py`, `delete_test_write.py`, `delete_meta_test_write.py`, `fill_meta_ads_manager_import.py`, `probe_customer.py`
+
+## Briefs
+
+Either:
+
+```text
+../b-team/briefs/<slug>/brief.json
+```
+
+or a **Campaign Brief Google Doc URL** (ingest with `gog`, skill `ingest-brief`). Prefer JSON when both exist.
+
+Do not write into B-Team. If the brief is wrong, tell Mitchell and stop.
+
+Account IDs are **not** in the brief. Ask. Schema: `launches/_accounts.schema.json`.
+
+## Slack
+
+- Channel: `#the-c-team` (`C0BQCBUG65P`)
+- Owner: Mitchell (`U0BMG9DV49G`)
+- Confirmations and change logs go here.
+
+## Google Ads
+
+- Reads: `google-ads` MCP (`search_search` / GAQL) when configured — use to **verify** a client customer sits under the named MCC after Mitchell supplies IDs.
+- Writes: native `google-ads` Python client in this workspace's venv (see `SETUP.md`). Not Ads Janitor's `apply_changes.py`.
+- MCCs (ask which): test `8423405897`, prod `5671434588`.
+- Client `customer_id` is required for `--stage client`. Testing writes use `3077854578` under MCC `5671434588`. Sandbox `6066113101` is not C-Team practice.
+
+## Spawn conventions
+
+Parent session only. Leaf specialists never call `sessions_spawn`.
+
+| taskName | Skill | Writes |
+| --- | --- | --- |
+| `ingest` | `ingest-brief` | `launches/<slug>/intake.json` |
+| `plan` | `plan-launch` | `launches/<slug>/plan.json` + `plan.md` |
+| (parent) | Meta import | `launches/<slug>/meta_ads_manager_import.xlsx` |
+
+Pipeline skill for the parent: `orchestrate-launch`.
+
+## Sister workspaces
+
+- B-Team: `../b-team`
+- Ads Janitor: `../ads-janitor` — do not run its mutation or audit scripts from here.

@@ -1,17 +1,43 @@
 ---
 name: orchestrate-launch
-description: Turn a brief slug or Campaign Brief Doc URL into a dry-run launch plan, then mutate only after account IDs and two Slack confirms.
+description: Ingest a brief, dry-run, write paused to the testing CID, then client write after three confirms; Meta via Ads Manager import until API exists.
 ---
 
 # Orchestrate launch
 
 Parent session only.
 
-1. **Ingest.** Follow `skills/ingest-brief/SKILL.md`. Accept a B-Team slug **or** a Google Doc brief URL. Write `launches/<slug>/intake.json`.
-2. **Account IDs.** If `accounts_status` is `blocked`, ask Mitchell using the Google MCC + client ID (and Meta IDs if Meta is on the brief). Do not plan an execute against the test account just because IDs are missing.
-3. **Plan.** Skill `plan-launch` → `launches/<slug>/plan.json` + `plan.md`. Campaign types from the brief only. Include MCC and customer IDs in the echo text.
-4. Post the dry-run to Slack. Do not call Ads write APIs.
-5. On two explicit Mitchell confirms, execute from the plan (paused unless the plan says otherwise). Write `launches/<slug>/result.json` and `runs/YYYY-MM-DD-<slug>.md`.
-6. If execute scripts are not in this workspace yet, say so and leave the plan as the deliverable.
+## Google write sequence (Mitchell 2026-09-16)
 
-Do not spawn B-Team specialists. Do not fill a Google Doc. Do not run Ads Janitor audits.
+```
+brief → ingest + IDs → plan (dry-run) → 2 confirms → write PAUSED to testing CID
+    → ask client CID → echo create set → 3 confirms → write PAUSED to client CID
+    → QA approval → confirm delete → remove test write
+```
+
+1. **Ingest.** `skills/ingest-brief/SKILL.md`. Slug or Campaign Brief Doc URL. `launches/<slug>/intake.json`.
+2. **Account IDs.** Testing Google writes use MCC + testing CID `3077854578` (Mitchell-named). Do not treat that CID as a live client. For client-stage execute, ask again for the **client** customer ID. Never default a client launch to the test CID. **Also ask for the default CPC in dollars** on every launch. Store it as `default_cpc`. Do not assume $1. Schema: `launches/_accounts.schema.json`.
+3. **Plan.** `plan-launch` → `plan.json` + `plan.md`. Campaign types from the brief only. Echo MCC, testing CID, default CPC, and that client CID is still TBD.
+4. Post the dry-run. No Ads writes.
+5. **Test write.** Two explicit Mitchell confirms. Then `scripts/execute_plan.py --stage test --confirm` (paused). Receipt: `launches/<slug>/test_result.json` + `runs/`.
+6. **Client write.** Ask for the client CID. Echo MCC, **client** CID, names, budgets, geo, paused. **Three** explicit confirms. Then `execute_plan.py --stage client --confirm`. Receipt: `launches/<slug>/result.json`.
+7. **QA.** Wait for Mitchell's QA pass on the client account.
+8. **Delete test write.** One confirm after QA. `scripts/delete_test_write.py --receipt launches/<slug>/test_result.json --confirm`. Test CID only.
+
+`execute_plan.py` writes the Google types in the plan: search, display, shopping, video, pmax, dgen, app, hotel, travel. Refused: smart, local, local_services. Missing assets or geo IDs fail the script; do not fill them in.
+
+## Meta
+
+`META_ACCESS_TOKEN` is in `~/.openclaw/.env`. `scripts/meta_api.py` loads it from that file even when the shell environment is empty. Use `scripts/execute_meta.py` with the same confirm gates. `--stage test` needs `accounts.meta.testing_ad_account_id` (ask; no default). `--stage client` needs `ad_account_id` and refuses the testing account. After QA, `scripts/delete_meta_test_write.py --confirm` removes the test campaigns.
+
+If the token is missing, do not call the Marketing API. Fill the Ads Manager template:
+
+`scripts/fill_meta_ads_manager_import.py --brief <brief.json> --slug <slug> [--page-id <id>]`
+
+Template: `Import Templates/AdsManagerTemplate_v2.3.xltx`. Output: `launches/<slug>/meta_ads_manager_import.xlsx`. Status **PAUSED**. Copy and geo **labels** from the brief only. Image hashes stay blank unless the brief has them. Mitchell uploads. Still collect BM / `act_…` / Page / IG / pixel on intake.
+
+## Hard stops
+
+No readable brief → stop. Missing testing MCC → no test write. Missing client CID → no client write. Wrong confirm count → no mutate. Scripts dry-run unless `--confirm`.
+
+Do not spawn B-Team specialists. Do not fill a Google Doc. Do not run Ads Janitor. Never mutate from a heartbeat.

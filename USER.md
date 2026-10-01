@@ -13,7 +13,7 @@ Mitchell runs paid media (Adapting Social). The Campaign Team (C-Team) builds in
 
 ## Preferences
 
-- A slug **or** a Campaign Brief Google Doc link is enough to start ingest. Account IDs are not optional — ask for MCC + client customer ID (and Meta IDs when Meta is on the brief).
-- Dry-run first. Echo the exact create set before any Ads write.
+- A slug **or** a Campaign Brief Google Doc link is enough to start ingest. Google: MCC + testing CID (`3077854578`) then a separate client CID before live-account writes. Meta IDs when Meta is on the brief.
+- Dry-run first. Test write after two confirms. Client write after three confirms and a client CID. QA, then delete the test write.
+- Ask for the default CPC in dollars on every launch. Do not assume $1. An ad group bid in the brief overrides it.
 - New campaigns land paused unless he says go live.
-- Two Slack confirmations for mutations, same shape as Ads Janitor.

@@ -1,0 +1,55 @@
+{
+  "$comment": "Input for execute_plan.py (Google) and execute_meta.py (Meta). Copy from the brief only. Google types: search, display, shopping, video, pmax, dgen, app, hotel, travel. Meta types need platform=meta: awareness, traffic, engagement, leads, app, sales. Every write stays paused and requires geo IDs (Google) or country codes (Meta), plus the assets that type needs (images, YouTube ids, merchant id, pixel event). smart/local/local_services are refused.",
+  "type": "object",
+  "required": ["accounts", "campaigns"],
+  "properties": {
+    "slug": { "type": "string" },
+    "default_cpc": {
+      "type": "number",
+      "description": "Mitchell-supplied default CPC in dollars. Required before any execute. Ad group cpc_bid overrides it on Search and Shopping. Do not assume 1."
+    },
+    "accounts": {
+      "type": "object",
+      "properties": {
+        "google_ads": {
+          "type": "object",
+          "required": ["login_customer_id"],
+          "properties": {
+            "login_customer_id": { "type": "string" },
+            "customer_id": {
+              "type": "string",
+              "description": "Live client CID. Required for --stage client. Ignored for --stage test (forced to 3077854578)."
+            }
+          }
+        }
+      }
+    },
+    "campaigns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "type"],
+        "properties": {
+          "platform": { "enum": ["google_ads", "meta"] },
+          "type": {
+            "enum": [
+              "search", "display", "shopping", "video", "pmax", "dgen", "app", "hotel", "travel",
+              "awareness", "traffic", "engagement", "leads", "sales"
+            ]
+          },
+          "name": { "type": "string" },
+          "daily_budget": { "type": "number" },
+          "daily_budget_micros": { "type": "integer" },
+          "geo_target_constant_ids": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Required for every Google write. Labels-only geo blocks execute."
+          },
+          "language_constant_ids": { "type": "array", "items": { "type": "string" } },
+          "negative_keywords": { "type": "array" },
+          "ad_groups": { "type": "array" }
+        }
+      }
+    }
+  }
+}

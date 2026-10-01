@@ -31,7 +31,7 @@ Still required on the Google Ads side (not OpenClaw routing):
 2. The client account is already **linked** under that MCC.
 3. A read probe (`SELECT customer.id, customer.descriptive_name FROM customer`) with those two IDs succeeds before any mutate.
 
-Sandbox-only: test MCC `8423405897` / customer `6066113101`. Prod MCC `5671434588` plus whatever client ID Mitchell pastes.
+Sandbox-only leftover: test MCC `8423405897` / customer `6066113101`. C-Team practice writes (Mitchell 2026-09-16): prod MCC `5671434588` / customer `3077854578`.
 
 Workspace venv (when write scripts exist):
 
@@ -56,15 +56,20 @@ If `gog` is not authenticated in this environment, ask Mitchell — do not paste
 
 ## 4. Meta
 
-Pending write path. IDs are still **required in intake** when Meta is on the brief, so the plan is complete even if execute is later.
+`META_ACCESS_TOKEN` lives in `~/.openclaw/.env`. Paused creates go through `scripts/execute_meta.py` (same confirm gates as Google; test stage needs `accounts.meta.testing_ad_account_id`). The script reads that file directly. If the token is missing, execute is the Ads Manager spreadsheet:
 
-## 5. First launch
+```bash
+.venv/bin/python scripts/fill_meta_ads_manager_import.py --brief <brief.json> --slug <slug> [--page-id <id>]
+```
 
-1. Mitchell drops a B-Team slug **or** a brief Doc link in `#the-c-team`.
-2. C-Team ingests and **asks for MCC + client customer ID** (and Meta IDs if needed).
-3. C-Team writes `launches/<slug>/plan.md` and posts the dry-run.
-4. Confirmation 1: Mitchell says which plan to run.
-5. Confirmation 2: C-Team echoes MCC, account IDs, names, budgets, geo, paused; Mitchell confirms.
-6. Execute paused → change log in Slack + `runs/`.
+Template: `Import Templates/AdsManagerTemplate_v2.3.xltx`. Output: `launches/<slug>/meta_ads_manager_import.xlsx` (PAUSED). IDs still required on intake when Meta is on the brief.
 
-Until execute scripts exist, stop after the dry-run and keep the plan as the contract.
+## 5. Launch sequence
+
+1. Mitchell drops a B-Team slug **or** a brief Doc link.
+2. C-Team ingests (MCC + testing CID `3077854578`; Meta IDs if needed).
+3. Dry-run `plan.md`.
+4. Two confirms → paused Google write to the testing CID (`execute_plan.py`). Meta the same way via `execute_meta.py` when the token exists.
+5. Ask client CID → echo → three confirms → paused write to the client CID.
+6. QA from Mitchell → confirm → delete the test write.
+7. Change log in Slack + `runs/`.
