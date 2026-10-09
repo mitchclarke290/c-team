@@ -1,0 +1,1912 @@
+{
+  "slug": "waterproofing-pros-rain-trigger",
+  "default_cpc": 10,
+  "source": {
+    "kind": "bteam_slug",
+    "slug": "waterproofing-pros",
+    "flight": "rain-trigger",
+    "path": "../b-team/clients/waterproofing-pros/briefs/rain-trigger/brief.json",
+    "brief_url": "https://docs.google.com/document/d/1tiwY1UwrR5B97QMedZjaZ6FDjwH1lxvvmzjHaGOpl_Y/edit"
+  },
+  "accounts_status": "blocked",
+  "blockers": [
+    "Google images are incoming. PMax still needs images.marketing, images.square, and images.logo before a confirmed write.",
+    "Meta creative is incoming. Each ad still needs image_path or image_hash.",
+    "Two Slack confirms are still required before either test write.",
+    "Proximity is the full towns.json universe except Staten Island, 5 miles, Presence. The rain script replaces these with wet towns when it runs. This packet does not run that script.",
+    "Meta custom_event_type is LEAD because the brief names website leads and does not name a pixel event.",
+    "Page ID is 365016953351660 and pixel ID is 1276611830111258, in the order asked. Swap them if that pairing is backwards."
+  ],
+  "accounts": {
+    "google_ads": {
+      "login_customer_id": "5671434588",
+      "testing_customer_id": "3077854578",
+      "default_cpc": 10,
+      "notes": "Test CID confirmed 2026-10-07. Live client 1173238911 is not this write."
+    },
+    "meta": {
+      "testing_ad_account_id": "294258061721023",
+      "page_id": "365016953351660",
+      "pixel_id": "1276611830111258",
+      "notes": "Test ad account confirmed 2026-10-07. Live ad account 660415213082390 is not this write."
+    }
+  },
+  "campaigns": [
+    {
+      "platform": "google_ads",
+      "type": "pmax",
+      "name": "Rain | PMax",
+      "daily_budget": 164.38,
+      "budget_tier": "Better",
+      "business_name": "The Waterproofing Pros",
+      "positive_geo_target_type": "PRESENCE",
+      "youtube_video_ids": [
+        "uxQJJCX1ZxU",
+        "SMu9bfsRkJw"
+      ],
+      "negative_keywords": [
+        {
+          "text": "diy",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "how to",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "tutorial",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "jobs",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "careers",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "hiring",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "salary",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "employment",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "glassdoor",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "indeed",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "resume",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "internship",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "classes",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "training",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "certification",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "school",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "license exam",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "wholesale",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "home depot",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "lowes",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "menards",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "ace hardware",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "amazon",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "ebay",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "walmart",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "tool rental",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "equipment rental",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "sunbelt rentals",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "united rentals",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "used sump pump",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "drylok",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "flex seal",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "hydraulic cement",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "waterproof paint",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "mold removal",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "mold remediation",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "black mold",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "asbestos removal",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "lead paint",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "roofing contractor",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "roof leak",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "gutter cleaning",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "window replacement",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "plumbing supplies",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "well pump",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "sewer line",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "septic tank",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "swimming pool",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "pool pump",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "boat bilge",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "marine pump",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "aquarium pump",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "car wash",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "car detailing",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "apartment",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "for rent",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "tenant",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "landlord",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "commercial building",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "high rise",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "warehouse waterproofing",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "water damage restoration",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "flood cleanup",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "water extraction",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "servpro",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "fire damage",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "smoke damage",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "carpet cleaning",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "dumpster rental",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "junk removal",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "pest control",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "termite",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "exterminator",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "dehumidifier for sale",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "vapor barrier roll",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "perforated pipe",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "pvc fittings",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "excavator rental",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "backhoe rental",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "mini excavator",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "lawsuit",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "scam",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "youtube",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "reddit",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "forum",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "free download",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "coupon code",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "0 financing",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "lifetime warranty",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "same day service",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "24 hour",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "years in business",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "franchise opportunity",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "business for sale",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "investor relations",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "basement ideas",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "basement finishing",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "egress window",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "interior designer",
+          "match_type": "BROAD"
+        },
+        {
+          "text": "real estate",
+          "match_type": "BROAD"
+        }
+      ],
+      "proximity": [
+        {
+          "name": "Wall township, NJ",
+          "lat": 40.16583,
+          "lon": -74.09799,
+          "radius_miles": 5
+        },
+        {
+          "name": "Farmingdale borough, NJ",
+          "lat": 40.19836,
+          "lon": -74.17008,
+          "radius_miles": 5
+        },
+        {
+          "name": "Neptune township, NJ",
+          "lat": 40.21382,
+          "lon": -74.05371,
+          "radius_miles": 5
+        },
+        {
+          "name": "Neptune City borough, NJ",
+          "lat": 40.20048,
+          "lon": -74.03334,
+          "radius_miles": 5
+        },
+        {
+          "name": "Howell township, NJ",
+          "lat": 40.17811,
+          "lon": -74.20623,
+          "radius_miles": 5
+        },
+        {
+          "name": "Spring Lake Heights borough, NJ",
+          "lat": 40.14948,
+          "lon": -74.04617,
+          "radius_miles": 5
+        },
+        {
+          "name": "Belmar borough, NJ",
+          "lat": 40.17966,
+          "lon": -74.02444,
+          "radius_miles": 5
+        },
+        {
+          "name": "Lake Como borough, NJ",
+          "lat": 40.17001,
+          "lon": -74.02486,
+          "radius_miles": 5
+        },
+        {
+          "name": "Tinton Falls borough, NJ",
+          "lat": 40.26626,
+          "lon": -74.09613,
+          "radius_miles": 5
+        },
+        {
+          "name": "Avon-by-the-Sea borough, NJ",
+          "lat": 40.19142,
+          "lon": -74.01511,
+          "radius_miles": 5
+        },
+        {
+          "name": "Spring Lake borough, NJ",
+          "lat": 40.15376,
+          "lon": -74.02685,
+          "radius_miles": 5
+        },
+        {
+          "name": "Bradley Beach borough, NJ",
+          "lat": 40.2016,
+          "lon": -74.01206,
+          "radius_miles": 5
+        },
+        {
+          "name": "Asbury Park city, NJ",
+          "lat": 40.22288,
+          "lon": -74.01023,
+          "radius_miles": 5
+        },
+        {
+          "name": "Sea Girt borough, NJ",
+          "lat": 40.1305,
+          "lon": -74.03384,
+          "radius_miles": 5
+        },
+        {
+          "name": "Interlaken borough, NJ",
+          "lat": 40.23431,
+          "lon": -74.01594,
+          "radius_miles": 5
+        },
+        {
+          "name": "Ocean township, NJ",
+          "lat": 40.25441,
+          "lon": -74.03194,
+          "radius_miles": 5
+        },
+        {
+          "name": "Brielle borough, NJ",
+          "lat": 40.10534,
+          "lon": -74.06441,
+          "radius_miles": 5
+        },
+        {
+          "name": "Allenhurst borough, NJ",
+          "lat": 40.23595,
+          "lon": -74.00242,
+          "radius_miles": 5
+        },
+        {
+          "name": "Loch Arbour village, NJ",
+          "lat": 40.2323,
+          "lon": -74.00001,
+          "radius_miles": 5
+        },
+        {
+          "name": "Manasquan borough, NJ",
+          "lat": 40.11242,
+          "lon": -74.03816,
+          "radius_miles": 5
+        },
+        {
+          "name": "Deal borough, NJ",
+          "lat": 40.2497,
+          "lon": -73.99746,
+          "radius_miles": 5
+        },
+        {
+          "name": "Colts Neck township, NJ",
+          "lat": 40.29344,
+          "lon": -74.16826,
+          "radius_miles": 5
+        },
+        {
+          "name": "Eatontown borough, NJ",
+          "lat": 40.29162,
+          "lon": -74.05412,
+          "radius_miles": 5
+        },
+        {
+          "name": "Point Pleasant Beach borough, NJ",
+          "lat": 40.09257,
+          "lon": -74.04517,
+          "radius_miles": 5
+        },
+        {
+          "name": "Point Pleasant borough, NJ",
+          "lat": 40.07775,
+          "lon": -74.06992,
+          "radius_miles": 5
+        },
+        {
+          "name": "West Long Branch borough, NJ",
+          "lat": 40.2879,
+          "lon": -74.02002,
+          "radius_miles": 5
+        },
+        {
+          "name": "Shrewsbury township, NJ",
+          "lat": 40.31323,
+          "lon": -74.07154,
+          "radius_miles": 5
+        },
+        {
+          "name": "Brick township, NJ",
+          "lat": 40.06177,
+          "lon": -74.10956,
+          "radius_miles": 5
+        },
+        {
+          "name": "Lakewood township, NJ",
+          "lat": 40.07707,
+          "lon": -74.19851,
+          "radius_miles": 5
+        },
+        {
+          "name": "Bay Head borough, NJ",
+          "lat": 40.07032,
+          "lon": -74.04816,
+          "radius_miles": 5
+        },
+        {
+          "name": "Freehold borough, NJ",
+          "lat": 40.26022,
+          "lon": -74.27588,
+          "radius_miles": 5
+        },
+        {
+          "name": "Freehold township, NJ",
+          "lat": 40.22438,
+          "lon": -74.29905,
+          "radius_miles": 5
+        },
+        {
+          "name": "Long Branch city, NJ",
+          "lat": 40.29537,
+          "lon": -73.9899,
+          "radius_miles": 5
+        },
+        {
+          "name": "Shrewsbury borough, NJ",
+          "lat": 40.32645,
+          "lon": -74.05737,
+          "radius_miles": 5
+        },
+        {
+          "name": "Mantoloking borough, NJ",
+          "lat": 40.05669,
+          "lon": -74.04816,
+          "radius_miles": 5
+        },
+        {
+          "name": "Oceanport borough, NJ",
+          "lat": 40.31601,
+          "lon": -74.02048,
+          "radius_miles": 5
+        },
+        {
+          "name": "Little Silver borough, NJ",
+          "lat": 40.33695,
+          "lon": -74.03454,
+          "radius_miles": 5
+        },
+        {
+          "name": "Red Bank borough, NJ",
+          "lat": 40.34872,
+          "lon": -74.06653,
+          "radius_miles": 5
+        },
+        {
+          "name": "Monmouth Beach borough, NJ",
+          "lat": 40.3359,
+          "lon": -73.98561,
+          "radius_miles": 5
+        },
+        {
+          "name": "Fair Haven borough, NJ",
+          "lat": 40.36194,
+          "lon": -74.03878,
+          "radius_miles": 5
+        },
+        {
+          "name": "Marlboro township, NJ",
+          "lat": 40.34293,
+          "lon": -74.2572,
+          "radius_miles": 5
+        },
+        {
+          "name": "Holmdel township, NJ",
+          "lat": 40.37496,
+          "lon": -74.17385,
+          "radius_miles": 5
+        },
+        {
+          "name": "Rumson borough, NJ",
+          "lat": 40.36207,
+          "lon": -74.00451,
+          "radius_miles": 5
+        },
+        {
+          "name": "Manalapan township, NJ",
+          "lat": 40.28235,
+          "lon": -74.34656,
+          "radius_miles": 5
+        },
+        {
+          "name": "Toms River township, NJ",
+          "lat": 39.99426,
+          "lon": -74.16615,
+          "radius_miles": 5
+        },
+        {
+          "name": "Sea Bright borough, NJ",
+          "lat": 40.35943,
+          "lon": -73.97489,
+          "radius_miles": 5
+        },
+        {
+          "name": "Jackson township, NJ",
+          "lat": 40.09093,
+          "lon": -74.36127,
+          "radius_miles": 5
+        },
+        {
+          "name": "Englishtown borough, NJ",
+          "lat": 40.29614,
+          "lon": -74.35958,
+          "radius_miles": 5
+        },
+        {
+          "name": "Middletown township, NJ",
+          "lat": 40.40479,
+          "lon": -74.0714,
+          "radius_miles": 5
+        },
+        {
+          "name": "Lavallette borough, NJ",
+          "lat": 39.96947,
+          "lon": -74.07188,
+          "radius_miles": 5
+        },
+        {
+          "name": "Atlantic Highlands borough, NJ",
+          "lat": 40.41177,
+          "lon": -74.01984,
+          "radius_miles": 5
+        },
+        {
+          "name": "Highlands borough, NJ",
+          "lat": 40.40423,
+          "lon": -73.98819,
+          "radius_miles": 5
+        },
+        {
+          "name": "Lakehurst borough, NJ",
+          "lat": 40.01312,
+          "lon": -74.32036,
+          "radius_miles": 5
+        },
+        {
+          "name": "Hazlet township, NJ",
+          "lat": 40.42563,
+          "lon": -74.16869,
+          "radius_miles": 5
+        },
+        {
+          "name": "Matawan borough, NJ",
+          "lat": 40.41104,
+          "lon": -74.23653,
+          "radius_miles": 5
+        },
+        {
+          "name": "Millstone township, NJ",
+          "lat": 40.21334,
+          "lon": -74.43168,
+          "radius_miles": 5
+        },
+        {
+          "name": "Seaside Heights borough, NJ",
+          "lat": 39.94491,
+          "lon": -74.07829,
+          "radius_miles": 5
+        },
+        {
+          "name": "Keyport borough, NJ",
+          "lat": 40.43263,
+          "lon": -74.20034,
+          "radius_miles": 5
+        },
+        {
+          "name": "Island Heights borough, NJ",
+          "lat": 39.9418,
+          "lon": -74.14384,
+          "radius_miles": 5
+        },
+        {
+          "name": "Aberdeen township, NJ",
+          "lat": 40.43007,
+          "lon": -74.22508,
+          "radius_miles": 5
+        },
+        {
+          "name": "Pine Beach borough, NJ",
+          "lat": 39.93606,
+          "lon": -74.16979,
+          "radius_miles": 5
+        },
+        {
+          "name": "Old Bridge township, NJ",
+          "lat": 40.40463,
+          "lon": -74.30854,
+          "radius_miles": 5
+        },
+        {
+          "name": "Union Beach borough, NJ",
+          "lat": 40.44749,
+          "lon": -74.17005,
+          "radius_miles": 5
+        },
+        {
+          "name": "South Toms River borough, NJ",
+          "lat": 39.93905,
+          "lon": -74.20701,
+          "radius_miles": 5
+        },
+        {
+          "name": "Keansburg borough, NJ",
+          "lat": 40.45187,
+          "lon": -74.15563,
+          "radius_miles": 5
+        },
+        {
+          "name": "Ocean Gate borough, NJ",
+          "lat": 39.92645,
+          "lon": -74.13476,
+          "radius_miles": 5
+        },
+        {
+          "name": "Seaside Park borough, NJ",
+          "lat": 39.92637,
+          "lon": -74.07871,
+          "radius_miles": 5
+        },
+        {
+          "name": "Monroe township, NJ",
+          "lat": 40.31948,
+          "lon": -74.42879,
+          "radius_miles": 5
+        },
+        {
+          "name": "Beachwood borough, NJ",
+          "lat": 39.9284,
+          "lon": -74.20219,
+          "radius_miles": 5
+        },
+        {
+          "name": "Roosevelt borough, NJ",
+          "lat": 40.22074,
+          "lon": -74.47016,
+          "radius_miles": 5
+        },
+        {
+          "name": "Berkeley township, NJ",
+          "lat": 39.91291,
+          "lon": -74.19309,
+          "radius_miles": 5
+        },
+        {
+          "name": "Spotswood borough, NJ",
+          "lat": 40.39361,
+          "lon": -74.39274,
+          "radius_miles": 5
+        },
+        {
+          "name": "Jamesburg borough, NJ",
+          "lat": 40.34904,
+          "lon": -74.4402,
+          "radius_miles": 5
+        },
+        {
+          "name": "Helmetta borough, NJ",
+          "lat": 40.37842,
+          "lon": -74.42338,
+          "radius_miles": 5
+        },
+        {
+          "name": "Manchester township, NJ",
+          "lat": 39.96162,
+          "lon": -74.37532,
+          "radius_miles": 5
+        },
+        {
+          "name": "Sayreville borough, NJ",
+          "lat": 40.46695,
+          "lon": -74.32019,
+          "radius_miles": 5
+        },
+        {
+          "name": "Plumsted township, NJ",
+          "lat": 40.04572,
+          "lon": -74.48525,
+          "radius_miles": 5
+        },
+        {
+          "name": "Upper Freehold township, NJ",
+          "lat": 40.15357,
+          "lon": -74.52931,
+          "radius_miles": 5
+        },
+        {
+          "name": "South Amboy city, NJ",
+          "lat": 40.48639,
+          "lon": -74.27876,
+          "radius_miles": 5
+        },
+        {
+          "name": "Hightstown borough, NJ",
+          "lat": 40.26846,
+          "lon": -74.5258,
+          "radius_miles": 5
+        },
+        {
+          "name": "South River borough, NJ",
+          "lat": 40.44565,
+          "lon": -74.37846,
+          "radius_miles": 5
+        },
+        {
+          "name": "East Windsor township, NJ",
+          "lat": 40.25914,
+          "lon": -74.53358,
+          "radius_miles": 5
+        },
+        {
+          "name": "East Brunswick township, NJ",
+          "lat": 40.42625,
+          "lon": -74.41824,
+          "radius_miles": 5
+        },
+        {
+          "name": "Cranbury township, NJ",
+          "lat": 40.31345,
+          "lon": -74.52023,
+          "radius_miles": 5
+        },
+        {
+          "name": "Perth Amboy city, NJ",
+          "lat": 40.52016,
+          "lon": -74.27133,
+          "radius_miles": 5
+        },
+        {
+          "name": "Milltown borough, NJ",
+          "lat": 40.45022,
+          "lon": -74.43479,
+          "radius_miles": 5
+        },
+        {
+          "name": "Lacey township, NJ",
+          "lat": 39.85515,
+          "lon": -74.26715,
+          "radius_miles": 5
+        },
+        {
+          "name": "Edison township, NJ",
+          "lat": 40.5044,
+          "lon": -74.34884,
+          "radius_miles": 5
+        },
+        {
+          "name": "Allentown borough, NJ",
+          "lat": 40.17858,
+          "lon": -74.59006,
+          "radius_miles": 5
+        },
+        {
+          "name": "South Brunswick township, NJ",
+          "lat": 40.3847,
+          "lon": -74.52276,
+          "radius_miles": 5
+        },
+        {
+          "name": "Robbinsville township, NJ",
+          "lat": 40.22382,
+          "lon": -74.59499,
+          "radius_miles": 5
+        },
+        {
+          "name": "North Hanover township, NJ",
+          "lat": 40.08996,
+          "lon": -74.58544,
+          "radius_miles": 5
+        },
+        {
+          "name": "North Brunswick township, NJ",
+          "lat": 40.45039,
+          "lon": -74.47942,
+          "radius_miles": 5
+        },
+        {
+          "name": "Plainsboro township, NJ",
+          "lat": 40.33781,
+          "lon": -74.58073,
+          "radius_miles": 5
+        },
+        {
+          "name": "New Brunswick city, NJ",
+          "lat": 40.48668,
+          "lon": -74.44441,
+          "radius_miles": 5
+        },
+        {
+          "name": "Highland Park borough, NJ",
+          "lat": 40.50079,
+          "lon": -74.42791,
+          "radius_miles": 5
+        },
+        {
+          "name": "New Hanover township, NJ",
+          "lat": 40.01397,
+          "lon": -74.57502,
+          "radius_miles": 5
+        },
+        {
+          "name": "Woodbridge township, NJ",
+          "lat": 40.56126,
+          "lon": -74.29238,
+          "radius_miles": 5
+        },
+        {
+          "name": "Metuchen borough, NJ",
+          "lat": 40.54245,
+          "lon": -74.36277,
+          "radius_miles": 5
+        },
+        {
+          "name": "Carteret borough, NJ",
+          "lat": 40.58379,
+          "lon": -74.22746,
+          "radius_miles": 5
+        },
+        {
+          "name": "West Windsor township, NJ",
+          "lat": 40.29025,
+          "lon": -74.62767,
+          "radius_miles": 5
+        },
+        {
+          "name": "Chesterfield township, NJ",
+          "lat": 40.11918,
+          "lon": -74.66289,
+          "radius_miles": 5
+        },
+        {
+          "name": "Hamilton township, NJ",
+          "lat": 40.20627,
+          "lon": -74.67527,
+          "radius_miles": 5
+        },
+        {
+          "name": "Wrightstown borough, NJ",
+          "lat": 40.02559,
+          "lon": -74.63191,
+          "radius_miles": 5
+        },
+        {
+          "name": "Rahway city, NJ",
+          "lat": 40.60715,
+          "lon": -74.28053,
+          "radius_miles": 5
+        }
+      ],
+      "asset_groups": [
+        {
+          "name": "Reactive Storm-Triggered Homeowners | Rain",
+          "final_urls": [
+            "https://thewaterproofingpros.com/"
+          ],
+          "business_name": "The Waterproofing Pros",
+          "headlines": [
+            "Rain Is Coming",
+            "Rain Is Here",
+            "Is Your House Safe?",
+            "Check Now and Call Us",
+            "Check the House Tonight",
+            "Storm Is Close. Call Us",
+            "We Come By, You Stay Dry",
+            "Don't Wait on the Puddle",
+            "Free Inspection",
+            "No-Pressure Check",
+            "Family-Owned in Wall",
+            "5.0 From 200+ Reviews",
+            "Call Before the Rain",
+            "Look Downstairs Now",
+            "Sump Running in the Rain?",
+            "Protect the Basement",
+            "FloodBuster Pro System",
+            "Interior Drainage Help",
+            "Finished Rooms at Risk",
+            "Contact Us Now"
+          ],
+          "long_headlines": [
+            "Rain Is Coming. Is Your House Safe? Check Now and Call Us Before It Hits Tonight",
+            "Rain Is Here. Check the Basement Now and Call the Waterproofing Pros Tonight",
+            "The Storm Is Close. Is Your House Safe? Check Now, Then Call for a Free Look",
+            "Rain Is on the Way. We Come by and You Stay Dry. Check the House and Call Us",
+            "Do Not Wait for a Puddle. Rain Is Coming, So Check Now and Call a Wall Crew",
+            "Rain Is Here. Family-Owned in Wall With 5.0 Stars and Ready When You Call Us",
+            "Rain Is Coming. Ask About Interior Drainage Before Water Reaches the Foundation"
+          ],
+          "descriptions": [
+            "Rain is coming. Is your house safe? Check now and call us for a free inspection.",
+            "Rain is here. If the sump is running or the walls look damp, check now and contact us.",
+            "We come by, you stay dry. Call The Waterproofing Pros before this rain tests the house.",
+            "Do not wait for a puddle. A free, no-pressure inspection is the check while rain is close.",
+            "Family-owned in Wall, with 5.0 stars from 200+ reviews. Rain is close. Check now and call.",
+            "Finished rooms and mechanicals sit below grade. If rain is coming, check them and call us.",
+            "Rain on the way is the time to ask about the draintile only our crew installs in NJ."
+          ],
+          "search_themes": [
+            "basement waterproofing",
+            "basement waterproofing contractor",
+            "basement waterproofing near me",
+            "basement waterproofing companies",
+            "basement waterproofing services",
+            "basement waterproofing cost",
+            "basement sealing and waterproofing",
+            "basement waterproofing systems",
+            "basement waterproofing experts",
+            "dry basement companies near me",
+            "foundation waterproofing near me",
+            "foundation waterproofing",
+            "foundation waterproofing services",
+            "foundation waterproofing cost",
+            "foundation wall waterproofing",
+            "waterproofing companies near me",
+            "waterproofing services",
+            "waterproofing service near me",
+            "flooded basement waterproofing",
+            "crawl space encapsulation",
+            "crawlspace encapsulation",
+            "crawl space encapsulation contractors",
+            "crawl space encapsulation service",
+            "crawl space repair",
+            "crawl space waterproofing",
+            "crawl space repair companies",
+            "basement and crawl space waterproofing",
+            "sump pump installation",
+            "sump pump battery backup",
+            "backup sump pump",
+            "backup sump pump system",
+            "replace sump pump",
+            "submersible sump pump installation",
+            "sump pump for french drain",
+            "foundation crack repair",
+            "foundation crack repair near me",
+            "leaky foundation repair",
+            "fix leaking foundation",
+            "french drain system installation",
+            "french drain basement",
+            "interior french drain",
+            "french drain for basement flooding",
+            "basement drainage system",
+            "basement drainage companies",
+            "interior drainage system",
+            "wet basement repair",
+            "wet basement contractors near me",
+            "wet basement waterproofing",
+            "leaky basement repair",
+            "fix basement leak"
+          ],
+          "youtube_video_ids": [
+            "uxQJJCX1ZxU",
+            "SMu9bfsRkJw"
+          ],
+          "reserve": {
+            "headlines": [
+              "Protect the Basement",
+              "FloodBuster Pro System",
+              "Interior Drainage Help",
+              "Finished Rooms at Risk",
+              "Contact Us Now"
+            ],
+            "long_headlines": [
+              "Rain Is Here. Family-Owned in Wall With 5.0 Stars and Ready When You Call Us",
+              "Rain Is Coming. Ask About Interior Drainage Before Water Reaches the Foundation"
+            ],
+            "descriptions": [
+              "Finished rooms and mechanicals sit below grade. If rain is coming, check them and call us.",
+              "Rain on the way is the time to ask about the draintile only our crew installs in NJ."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "platform": "meta",
+      "type": "leads",
+      "name": "Rain | Website Leads",
+      "daily_budget": 16.44,
+      "custom_event_type": "LEAD",
+      "pixel_id": "1276611830111258",
+      "page_id": "365016953351660",
+      "special_ad_categories": [],
+      "ad_sets": [
+        {
+          "name": "Reactive Storm-Triggered Homeowners",
+          "age_min": 35,
+          "age_max": 65,
+          "ads": [
+            {
+              "name": "Rain | Website Leads | 1",
+              "primary_text": "Rain is coming. Is your house safe? Check the basement now, then call The Waterproofing Pros for a free, no-pressure inspection before water finds a way in. Contact us now.",
+              "headline": "Rain Is Coming. Check Now",
+              "description": "Rain's coming. Check the house.",
+              "link": "https://thewaterproofingpros.com/",
+              "cta": "CONTACT_US"
+            },
+            {
+              "name": "Rain | Website Leads | 2",
+              "primary_text": "Rain is here. Is your house safe? If the sump is running or the walls look damp, check now and call us. We come by so you stay dry. Contact us now.",
+              "headline": "Rain Is Here. Is It Safe?",
+              "description": "Rain is here. Call us now.",
+              "link": "https://thewaterproofingpros.com/",
+              "cta": "CONTACT_US"
+            },
+            {
+              "name": "Rain | Website Leads | 3",
+              "primary_text": "The storm is close enough to matter tonight. Walk downstairs, look at the sump and the walls, and call The Waterproofing Pros if anything is off. The inspection is free and there is no pressure to buy. Contact us now.",
+              "headline": "Check Now and Call Us",
+              "description": "Is your house safe tonight?",
+              "link": "https://thewaterproofingpros.com/",
+              "cta": "CONTACT_US"
+            },
+            {
+              "name": "Rain | Website Leads | 4",
+              "primary_text": "Do not wait for a puddle on the floor. Rain on the way is the moment to check the house and call a crew that comes to you. The Waterproofing Pros are family-owned in Wall, with 5.0 stars from 200+ reviews. Contact us now.",
+              "headline": "Is Your House Safe?",
+              "description": "We come by. You stay dry.",
+              "link": "https://thewaterproofingpros.com/",
+              "cta": "CONTACT_US"
+            },
+            {
+              "name": "Rain | Website Leads | 5",
+              "primary_text": "Rain is on the forecast, and the question is simple: is the house safe? Check the finished rooms, the storage, and the mechanicals below grade, then call us before the rain arrives. Contact us now.",
+              "headline": "We Come By, You Stay Dry",
+              "description": "Free inspection. Call now.",
+              "link": "https://thewaterproofingpros.com/",
+              "cta": "CONTACT_US"
+            },
+            {
+              "name": "Rain | Website Leads | 6",
+              "primary_text": "If rain is already hitting the roof, check the basement before you settle in for the night. A sump that will not quit, or a damp line on the wall, is a reason to call now. Contact us now.",
+              "headline": "Storm's Close. Call Us",
+              "description": "5.0 stars. Family-owned.",
+              "link": "https://thewaterproofingpros.com/",
+              "cta": "CONTACT_US"
+            },
+            {
+              "name": "Rain | Website Leads | 7",
+              "primary_text": "Rain is coming, so this is the time to ask about drainage that moves water away from the foundation. We are the only waterproofing company in New Jersey that installs the FloodBuster Pro draintile. Check now and call us. Contact us now.",
+              "headline": "Free Check Before the Rain",
+              "description": "Ask about FloodBuster Pro.",
+              "link": "https://thewaterproofingpros.com/",
+              "cta": "CONTACT_US"
+            }
+          ],
+          "custom_locations": [
+            {
+              "name": "Wall township, NJ",
+              "lat": 40.16583,
+              "lon": -74.09799,
+              "radius_miles": 5
+            },
+            {
+              "name": "Farmingdale borough, NJ",
+              "lat": 40.19836,
+              "lon": -74.17008,
+              "radius_miles": 5
+            },
+            {
+              "name": "Neptune township, NJ",
+              "lat": 40.21382,
+              "lon": -74.05371,
+              "radius_miles": 5
+            },
+            {
+              "name": "Neptune City borough, NJ",
+              "lat": 40.20048,
+              "lon": -74.03334,
+              "radius_miles": 5
+            },
+            {
+              "name": "Howell township, NJ",
+              "lat": 40.17811,
+              "lon": -74.20623,
+              "radius_miles": 5
+            },
+            {
+              "name": "Spring Lake Heights borough, NJ",
+              "lat": 40.14948,
+              "lon": -74.04617,
+              "radius_miles": 5
+            },
+            {
+              "name": "Belmar borough, NJ",
+              "lat": 40.17966,
+              "lon": -74.02444,
+              "radius_miles": 5
+            },
+            {
+              "name": "Lake Como borough, NJ",
+              "lat": 40.17001,
+              "lon": -74.02486,
+              "radius_miles": 5
+            },
+            {
+              "name": "Tinton Falls borough, NJ",
+              "lat": 40.26626,
+              "lon": -74.09613,
+              "radius_miles": 5
+            },
+            {
+              "name": "Avon-by-the-Sea borough, NJ",
+              "lat": 40.19142,
+              "lon": -74.01511,
+              "radius_miles": 5
+            },
+            {
+              "name": "Spring Lake borough, NJ",
+              "lat": 40.15376,
+              "lon": -74.02685,
+              "radius_miles": 5
+            },
+            {
+              "name": "Bradley Beach borough, NJ",
+              "lat": 40.2016,
+              "lon": -74.01206,
+              "radius_miles": 5
+            },
+            {
+              "name": "Asbury Park city, NJ",
+              "lat": 40.22288,
+              "lon": -74.01023,
+              "radius_miles": 5
+            },
+            {
+              "name": "Sea Girt borough, NJ",
+              "lat": 40.1305,
+              "lon": -74.03384,
+              "radius_miles": 5
+            },
+            {
+              "name": "Interlaken borough, NJ",
+              "lat": 40.23431,
+              "lon": -74.01594,
+              "radius_miles": 5
+            },
+            {
+              "name": "Ocean township, NJ",
+              "lat": 40.25441,
+              "lon": -74.03194,
+              "radius_miles": 5
+            },
+            {
+              "name": "Brielle borough, NJ",
+              "lat": 40.10534,
+              "lon": -74.06441,
+              "radius_miles": 5
+            },
+            {
+              "name": "Allenhurst borough, NJ",
+              "lat": 40.23595,
+              "lon": -74.00242,
+              "radius_miles": 5
+            },
+            {
+              "name": "Loch Arbour village, NJ",
+              "lat": 40.2323,
+              "lon": -74.00001,
+              "radius_miles": 5
+            },
+            {
+              "name": "Manasquan borough, NJ",
+              "lat": 40.11242,
+              "lon": -74.03816,
+              "radius_miles": 5
+            },
+            {
+              "name": "Deal borough, NJ",
+              "lat": 40.2497,
+              "lon": -73.99746,
+              "radius_miles": 5
+            },
+            {
+              "name": "Colts Neck township, NJ",
+              "lat": 40.29344,
+              "lon": -74.16826,
+              "radius_miles": 5
+            },
+            {
+              "name": "Eatontown borough, NJ",
+              "lat": 40.29162,
+              "lon": -74.05412,
+              "radius_miles": 5
+            },
+            {
+              "name": "Point Pleasant Beach borough, NJ",
+              "lat": 40.09257,
+              "lon": -74.04517,
+              "radius_miles": 5
+            },
+            {
+              "name": "Point Pleasant borough, NJ",
+              "lat": 40.07775,
+              "lon": -74.06992,
+              "radius_miles": 5
+            },
+            {
+              "name": "West Long Branch borough, NJ",
+              "lat": 40.2879,
+              "lon": -74.02002,
+              "radius_miles": 5
+            },
+            {
+              "name": "Shrewsbury township, NJ",
+              "lat": 40.31323,
+              "lon": -74.07154,
+              "radius_miles": 5
+            },
+            {
+              "name": "Brick township, NJ",
+              "lat": 40.06177,
+              "lon": -74.10956,
+              "radius_miles": 5
+            },
+            {
+              "name": "Lakewood township, NJ",
+              "lat": 40.07707,
+              "lon": -74.19851,
+              "radius_miles": 5
+            },
+            {
+              "name": "Bay Head borough, NJ",
+              "lat": 40.07032,
+              "lon": -74.04816,
+              "radius_miles": 5
+            },
+            {
+              "name": "Freehold borough, NJ",
+              "lat": 40.26022,
+              "lon": -74.27588,
+              "radius_miles": 5
+            },
+            {
+              "name": "Freehold township, NJ",
+              "lat": 40.22438,
+              "lon": -74.29905,
+              "radius_miles": 5
+            },
+            {
+              "name": "Long Branch city, NJ",
+              "lat": 40.29537,
+              "lon": -73.9899,
+              "radius_miles": 5
+            },
+            {
+              "name": "Shrewsbury borough, NJ",
+              "lat": 40.32645,
+              "lon": -74.05737,
+              "radius_miles": 5
+            },
+            {
+              "name": "Mantoloking borough, NJ",
+              "lat": 40.05669,
+              "lon": -74.04816,
+              "radius_miles": 5
+            },
+            {
+              "name": "Oceanport borough, NJ",
+              "lat": 40.31601,
+              "lon": -74.02048,
+              "radius_miles": 5
+            },
+            {
+              "name": "Little Silver borough, NJ",
+              "lat": 40.33695,
+              "lon": -74.03454,
+              "radius_miles": 5
+            },
+            {
+              "name": "Red Bank borough, NJ",
+              "lat": 40.34872,
+              "lon": -74.06653,
+              "radius_miles": 5
+            },
+            {
+              "name": "Monmouth Beach borough, NJ",
+              "lat": 40.3359,
+              "lon": -73.98561,
+              "radius_miles": 5
+            },
+            {
+              "name": "Fair Haven borough, NJ",
+              "lat": 40.36194,
+              "lon": -74.03878,
+              "radius_miles": 5
+            },
+            {
+              "name": "Marlboro township, NJ",
+              "lat": 40.34293,
+              "lon": -74.2572,
+              "radius_miles": 5
+            },
+            {
+              "name": "Holmdel township, NJ",
+              "lat": 40.37496,
+              "lon": -74.17385,
+              "radius_miles": 5
+            },
+            {
+              "name": "Rumson borough, NJ",
+              "lat": 40.36207,
+              "lon": -74.00451,
+              "radius_miles": 5
+            },
+            {
+              "name": "Manalapan township, NJ",
+              "lat": 40.28235,
+              "lon": -74.34656,
+              "radius_miles": 5
+            },
+            {
+              "name": "Toms River township, NJ",
+              "lat": 39.99426,
+              "lon": -74.16615,
+              "radius_miles": 5
+            },
+            {
+              "name": "Sea Bright borough, NJ",
+              "lat": 40.35943,
+              "lon": -73.97489,
+              "radius_miles": 5
+            },
+            {
+              "name": "Jackson township, NJ",
+              "lat": 40.09093,
+              "lon": -74.36127,
+              "radius_miles": 5
+            },
+            {
+              "name": "Englishtown borough, NJ",
+              "lat": 40.29614,
+              "lon": -74.35958,
+              "radius_miles": 5
+            },
+            {
+              "name": "Middletown township, NJ",
+              "lat": 40.40479,
+              "lon": -74.0714,
+              "radius_miles": 5
+            },
+            {
+              "name": "Lavallette borough, NJ",
+              "lat": 39.96947,
+              "lon": -74.07188,
+              "radius_miles": 5
+            },
+            {
+              "name": "Atlantic Highlands borough, NJ",
+              "lat": 40.41177,
+              "lon": -74.01984,
+              "radius_miles": 5
+            },
+            {
+              "name": "Highlands borough, NJ",
+              "lat": 40.40423,
+              "lon": -73.98819,
+              "radius_miles": 5
+            },
+            {
+              "name": "Lakehurst borough, NJ",
+              "lat": 40.01312,
+              "lon": -74.32036,
+              "radius_miles": 5
+            },
+            {
+              "name": "Hazlet township, NJ",
+              "lat": 40.42563,
+              "lon": -74.16869,
+              "radius_miles": 5
+            },
+            {
+              "name": "Matawan borough, NJ",
+              "lat": 40.41104,
+              "lon": -74.23653,
+              "radius_miles": 5
+            },
+            {
+              "name": "Millstone township, NJ",
+              "lat": 40.21334,
+              "lon": -74.43168,
+              "radius_miles": 5
+            },
+            {
+              "name": "Seaside Heights borough, NJ",
+              "lat": 39.94491,
+              "lon": -74.07829,
+              "radius_miles": 5
+            },
+            {
+              "name": "Keyport borough, NJ",
+              "lat": 40.43263,
+              "lon": -74.20034,
+              "radius_miles": 5
+            },
+            {
+              "name": "Island Heights borough, NJ",
+              "lat": 39.9418,
+              "lon": -74.14384,
+              "radius_miles": 5
+            },
+            {
+              "name": "Aberdeen township, NJ",
+              "lat": 40.43007,
+              "lon": -74.22508,
+              "radius_miles": 5
+            },
+            {
+              "name": "Pine Beach borough, NJ",
+              "lat": 39.93606,
+              "lon": -74.16979,
+              "radius_miles": 5
+            },
+            {
+              "name": "Old Bridge township, NJ",
+              "lat": 40.40463,
+              "lon": -74.30854,
+              "radius_miles": 5
+            },
+            {
+              "name": "Union Beach borough, NJ",
+              "lat": 40.44749,
+              "lon": -74.17005,
+              "radius_miles": 5
+            },
+            {
+              "name": "South Toms River borough, NJ",
+              "lat": 39.93905,
+              "lon": -74.20701,
+              "radius_miles": 5
+            },
+            {
+              "name": "Keansburg borough, NJ",
+              "lat": 40.45187,
+              "lon": -74.15563,
+              "radius_miles": 5
+            },
+            {
+              "name": "Ocean Gate borough, NJ",
+              "lat": 39.92645,
+              "lon": -74.13476,
+              "radius_miles": 5
+            },
+            {
+              "name": "Seaside Park borough, NJ",
+              "lat": 39.92637,
+              "lon": -74.07871,
+              "radius_miles": 5
+            },
+            {
+              "name": "Monroe township, NJ",
+              "lat": 40.31948,
+              "lon": -74.42879,
+              "radius_miles": 5
+            },
+            {
+              "name": "Beachwood borough, NJ",
+              "lat": 39.9284,
+              "lon": -74.20219,
+              "radius_miles": 5
+            },
+            {
+              "name": "Roosevelt borough, NJ",
+              "lat": 40.22074,
+              "lon": -74.47016,
+              "radius_miles": 5
+            },
+            {
+              "name": "Berkeley township, NJ",
+              "lat": 39.91291,
+              "lon": -74.19309,
+              "radius_miles": 5
+            },
+            {
+              "name": "Spotswood borough, NJ",
+              "lat": 40.39361,
+              "lon": -74.39274,
+              "radius_miles": 5
+            },
+            {
+              "name": "Jamesburg borough, NJ",
+              "lat": 40.34904,
+              "lon": -74.4402,
+              "radius_miles": 5
+            },
+            {
+              "name": "Helmetta borough, NJ",
+              "lat": 40.37842,
+              "lon": -74.42338,
+              "radius_miles": 5
+            },
+            {
+              "name": "Manchester township, NJ",
+              "lat": 39.96162,
+              "lon": -74.37532,
+              "radius_miles": 5
+            },
+            {
+              "name": "Sayreville borough, NJ",
+              "lat": 40.46695,
+              "lon": -74.32019,
+              "radius_miles": 5
+            },
+            {
+              "name": "Plumsted township, NJ",
+              "lat": 40.04572,
+              "lon": -74.48525,
+              "radius_miles": 5
+            },
+            {
+              "name": "Upper Freehold township, NJ",
+              "lat": 40.15357,
+              "lon": -74.52931,
+              "radius_miles": 5
+            },
+            {
+              "name": "South Amboy city, NJ",
+              "lat": 40.48639,
+              "lon": -74.27876,
+              "radius_miles": 5
+            },
+            {
+              "name": "Hightstown borough, NJ",
+              "lat": 40.26846,
+              "lon": -74.5258,
+              "radius_miles": 5
+            },
+            {
+              "name": "South River borough, NJ",
+              "lat": 40.44565,
+              "lon": -74.37846,
+              "radius_miles": 5
+            },
+            {
+              "name": "East Windsor township, NJ",
+              "lat": 40.25914,
+              "lon": -74.53358,
+              "radius_miles": 5
+            },
+            {
+              "name": "East Brunswick township, NJ",
+              "lat": 40.42625,
+              "lon": -74.41824,
+              "radius_miles": 5
+            },
+            {
+              "name": "Cranbury township, NJ",
+              "lat": 40.31345,
+              "lon": -74.52023,
+              "radius_miles": 5
+            },
+            {
+              "name": "Perth Amboy city, NJ",
+              "lat": 40.52016,
+              "lon": -74.27133,
+              "radius_miles": 5
+            },
+            {
+              "name": "Milltown borough, NJ",
+              "lat": 40.45022,
+              "lon": -74.43479,
+              "radius_miles": 5
+            },
+            {
+              "name": "Lacey township, NJ",
+              "lat": 39.85515,
+              "lon": -74.26715,
+              "radius_miles": 5
+            },
+            {
+              "name": "Edison township, NJ",
+              "lat": 40.5044,
+              "lon": -74.34884,
+              "radius_miles": 5
+            },
+            {
+              "name": "Allentown borough, NJ",
+              "lat": 40.17858,
+              "lon": -74.59006,
+              "radius_miles": 5
+            },
+            {
+              "name": "South Brunswick township, NJ",
+              "lat": 40.3847,
+              "lon": -74.52276,
+              "radius_miles": 5
+            },
+            {
+              "name": "Robbinsville township, NJ",
+              "lat": 40.22382,
+              "lon": -74.59499,
+              "radius_miles": 5
+            },
+            {
+              "name": "North Hanover township, NJ",
+              "lat": 40.08996,
+              "lon": -74.58544,
+              "radius_miles": 5
+            },
+            {
+              "name": "North Brunswick township, NJ",
+              "lat": 40.45039,
+              "lon": -74.47942,
+              "radius_miles": 5
+            },
+            {
+              "name": "Plainsboro township, NJ",
+              "lat": 40.33781,
+              "lon": -74.58073,
+              "radius_miles": 5
+            },
+            {
+              "name": "New Brunswick city, NJ",
+              "lat": 40.48668,
+              "lon": -74.44441,
+              "radius_miles": 5
+            },
+            {
+              "name": "Highland Park borough, NJ",
+              "lat": 40.50079,
+              "lon": -74.42791,
+              "radius_miles": 5
+            },
+            {
+              "name": "New Hanover township, NJ",
+              "lat": 40.01397,
+              "lon": -74.57502,
+              "radius_miles": 5
+            },
+            {
+              "name": "Woodbridge township, NJ",
+              "lat": 40.56126,
+              "lon": -74.29238,
+              "radius_miles": 5
+            },
+            {
+              "name": "Metuchen borough, NJ",
+              "lat": 40.54245,
+              "lon": -74.36277,
+              "radius_miles": 5
+            },
+            {
+              "name": "Carteret borough, NJ",
+              "lat": 40.58379,
+              "lon": -74.22746,
+              "radius_miles": 5
+            },
+            {
+              "name": "West Windsor township, NJ",
+              "lat": 40.29025,
+              "lon": -74.62767,
+              "radius_miles": 5
+            },
+            {
+              "name": "Chesterfield township, NJ",
+              "lat": 40.11918,
+              "lon": -74.66289,
+              "radius_miles": 5
+            },
+            {
+              "name": "Hamilton township, NJ",
+              "lat": 40.20627,
+              "lon": -74.67527,
+              "radius_miles": 5
+            },
+            {
+              "name": "Wrightstown borough, NJ",
+              "lat": 40.02559,
+              "lon": -74.63191,
+              "radius_miles": 5
+            },
+            {
+              "name": "Rahway city, NJ",
+              "lat": 40.60715,
+              "lon": -74.28053,
+              "radius_miles": 5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

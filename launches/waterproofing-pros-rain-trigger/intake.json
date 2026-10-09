@@ -1,0 +1,31 @@
+{
+  "source": {
+    "kind": "bteam_slug",
+    "slug": "waterproofing-pros",
+    "flight": "rain-trigger",
+    "path": "../b-team/clients/waterproofing-pros/briefs/rain-trigger/brief.json",
+    "brief_url": "https://docs.google.com/document/d/1tiwY1UwrR5B97QMedZjaZ6FDjwH1lxvvmzjHaGOpl_Y/edit"
+  },
+  "accounts_status": "blocked",
+  "missing": [
+    "pmax images",
+    "meta image creatives",
+    "two test-write confirms"
+  ],
+  "accounts": {
+    "google_ads": {
+      "login_customer_id": "5671434588",
+      "testing_customer_id": "3077854578",
+      "default_cpc": 10,
+      "notes": "Test CID confirmed 2026-10-07. Live client 1173238911 is not this write."
+    },
+    "meta": {
+      "testing_ad_account_id": "294258061721023",
+      "page_id": "365016953351660",
+      "pixel_id": "1276611830111258",
+      "notes": "Test ad account confirmed 2026-10-07. Live ad account 660415213082390 is not this write."
+    }
+  },
+  "status": "paused",
+  "default_cpc": 10
+}

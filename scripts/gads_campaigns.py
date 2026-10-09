@@ -120,14 +120,14 @@ def texts(value) -> list[str]:
 
 
 def require_texts(items: list[str], min_n: int, max_n: int, max_len: int, label: str) -> list[str]:
+    """Use the first max_n texts. Later ones stay in the brief as reserve."""
     if len(items) < min_n:
         die(f"{label}: need at least {min_n}, got {len(items)}")
-    if len(items) > max_n:
-        die(f"{label}: {len(items)} exceeds max {max_n} — will not drop brief copy")
-    for text in items:
+    chosen = items[:max_n]
+    for text in chosen:
         if len(text) > max_len:
             die(f"{label}: {text!r} is {len(text)} chars (max {max_len})")
-    return items
+    return chosen
 
 
 def require_short(text: str, max_len: int, label: str) -> str:
@@ -219,11 +219,15 @@ def require_name_budget_geo(camp: dict) -> None:
         die("campaign.name is required")
     budget_micros(camp)
     geo_ids = camp.get("geo_target_constant_ids") or []
-    if not geo_ids:
+    proximity = camp.get("proximity") or []
+    if not geo_ids and not proximity:
         die(
-            f"campaign {camp['name']!r} has no geo_target_constant_ids — "
+            f"campaign {camp['name']!r} has no geo_target_constant_ids or proximity — "
             "will not write national by default"
         )
+    for row in proximity:
+        if row.get("lat") is None or row.get("lon") is None or row.get("radius_miles") is None:
+            die(f"campaign {camp['name']!r} proximity row needs lat, lon, and radius_miles")
 
 
 def validate_campaign(camp: dict, plan_dir: Path, plan: dict | None = None) -> None:
@@ -571,6 +575,15 @@ def add_criteria(client, cid: str, camp: dict, camp_rn: str, created: dict) -> N
         geo.campaign = camp_rn
         geo.location.geo_target_constant = f"geoTargetConstants/{digits_only(str(geo_id))}"
         ops.append(op)
+    for row in camp.get("proximity") or []:
+        op = client.get_type("CampaignCriterionOperation")
+        prox = op.create
+        prox.campaign = camp_rn
+        prox.proximity.geo_point.latitude_in_micro_degrees = int(round(float(row["lat"]) * 1_000_000))
+        prox.proximity.geo_point.longitude_in_micro_degrees = int(round(float(row["lon"]) * 1_000_000))
+        prox.proximity.radius = float(row["radius_miles"])
+        prox.proximity.radius_units = client.enums.ProximityRadiusUnitsEnum.MILES
+        ops.append(op)
     for lang_id in camp.get("language_constant_ids") or []:
         op = client.get_type("CampaignCriterionOperation")
         lang = op.create
@@ -814,9 +827,9 @@ def execute_display(client, cid: str, camp: dict, created: dict, plan_dir: Path)
         logo = upload_images(client, cid, plan_dir, image_refs(images, "logo"), created, ag["name"])
         aga_op, aga = _paused_ad(client, ag_rn, final_urls(rda, ag, camp))
         info = aga.ad.responsive_display_ad
-        _append_texts(client, info.headlines, texts(rda.get("headlines")))
+        _append_texts(client, info.headlines, require_texts(texts(rda.get("headlines")), 1, 5, 30, f"{ag['name']} headlines"))
         info.long_headline.text = str(rda["long_headline"]).strip()
-        _append_texts(client, info.descriptions, texts(rda.get("descriptions")))
+        _append_texts(client, info.descriptions, require_texts(texts(rda.get("descriptions")), 1, 5, 90, f"{ag['name']} descriptions"))
         info.business_name = str(rda["business_name"]).strip()
         if rda.get("call_to_action"):
             info.call_to_action_text = str(rda["call_to_action"]).strip()
@@ -919,6 +932,10 @@ def execute_pmax(client, cid: str, camp: dict, created: dict, plan_dir: Path) ->
     camp_svc, camp_op, campaign = _new_campaign(client, cid, camp, "PERFORMANCE_MAX", budget_rn, created)
     campaign.brand_guidelines_enabled = False
     campaign.maximize_conversions = client.get_type("MaximizeConversions")
+    if camp.get("positive_geo_target_type"):
+        campaign.geo_target_type_setting.positive_geo_target_type = getattr(
+            client.enums.PositiveGeoTargetTypeEnum, camp["positive_geo_target_type"]
+        )
     camp_rn = _commit_campaign(camp_svc, cid, camp_op, created)
     add_criteria(client, cid, camp, camp_rn, created)
     ag_svc = client.get_service("AssetGroupService")
@@ -927,9 +944,21 @@ def execute_pmax(client, cid: str, camp: dict, created: dict, plan_dir: Path) ->
         label = group.get("name") or camp["name"]
         business = str(group.get("business_name") or camp.get("business_name")).strip()
         images = group.get("images") or camp.get("images") or {}
-        headlines = upload_texts(client, cid, texts(group.get("headlines")), created, f"{label} headline")
-        longs = upload_texts(client, cid, texts(group.get("long_headlines")), created, f"{label} long")
-        descriptions = upload_texts(client, cid, texts(group.get("descriptions")), created, f"{label} desc")
+        headlines = upload_texts(
+            client, cid,
+            require_texts(texts(group.get("headlines")), 3, 15, 30, f"{label} headlines"),
+            created, f"{label} headline",
+        )
+        longs = upload_texts(
+            client, cid,
+            require_texts(texts(group.get("long_headlines")), 1, 5, 90, f"{label} long_headlines"),
+            created, f"{label} long",
+        )
+        descriptions = upload_texts(
+            client, cid,
+            require_texts(texts(group.get("descriptions")), 2, 5, 90, f"{label} descriptions"),
+            created, f"{label} desc",
+        )
         names = upload_texts(client, cid, [business], created, f"{label} business")
         marketing = upload_images(client, cid, plan_dir, image_refs(images, "marketing"), created, label)
         square = upload_images(client, cid, plan_dir, image_refs(images, "square"), created, label)
@@ -961,8 +990,30 @@ def execute_pmax(client, cid: str, camp: dict, created: dict, plan_dir: Path) ->
                 row.asset = resource
                 row.field_type = getattr(client.enums.AssetFieldTypeEnum, field_type)
                 link_ops.append(link)
+        video_ids = group.get("youtube_video_ids") or camp.get("youtube_video_ids") or []
+        if video_ids:
+            videos = upload_videos(client, cid, video_ids, created)
+            for resource in videos:
+                link = client.get_type("AssetGroupAssetOperation")
+                row = link.create
+                row.asset_group = ag_rn
+                row.asset = resource
+                row.field_type = client.enums.AssetFieldTypeEnum.YOUTUBE_VIDEO
+                link_ops.append(link)
         res = link_svc.mutate_asset_group_assets(customer_id=cid, operations=link_ops)
         created.setdefault("asset_group_assets", []).extend(r.resource_name for r in res.results)
+        themes = [str(t).strip() for t in (group.get("search_themes") or []) if str(t).strip()]
+        if themes:
+            signal_svc = client.get_service("AssetGroupSignalService")
+            signal_ops = []
+            for theme in themes[:50]:
+                op = client.get_type("AssetGroupSignalOperation")
+                signal = op.create
+                signal.asset_group = ag_rn
+                signal.search_theme.text = theme[:80]
+                signal_ops.append(op)
+            sig = signal_svc.mutate_asset_group_signals(customer_id=cid, operations=signal_ops)
+            created.setdefault("asset_group_signals", []).extend(r.resource_name for r in sig.results)
 
 
 def execute_dgen(client, cid: str, camp: dict, created: dict, plan_dir: Path) -> None:
@@ -979,9 +1030,9 @@ def execute_dgen(client, cid: str, camp: dict, created: dict, plan_dir: Path) ->
         aga_op, aga = _paused_ad(client, ag_rn, final_urls(block, ag, camp))
         if fmt == "video":
             info = aga.ad.demand_gen_video_responsive_ad
-            _append_texts(client, info.headlines, texts(block.get("headlines")))
-            _append_texts(client, info.long_headlines, texts(block.get("long_headlines") or ag.get("long_headlines")))
-            _append_texts(client, info.descriptions, texts(block.get("descriptions")))
+            _append_texts(client, info.headlines, require_texts(texts(block.get("headlines")), 1, 5, 40, f"{ag['name']} headlines"))
+            _append_texts(client, info.long_headlines, require_texts(texts(block.get("long_headlines") or ag.get("long_headlines")), 1, 5, 90, f"{ag['name']} long_headlines"))
+            _append_texts(client, info.descriptions, require_texts(texts(block.get("descriptions")), 1, 5, 90, f"{ag['name']} descriptions"))
             info.business_name.text = str(block["business_name"]).strip()
             cta = client.get_type("AdCallToActionAsset")
             cta.asset = upload_cta(client, cid, str(block["call_to_action"]), created)
@@ -993,8 +1044,8 @@ def execute_dgen(client, cid: str, camp: dict, created: dict, plan_dir: Path) ->
         else:
             images = block.get("images") or {}
             info = aga.ad.demand_gen_multi_asset_ad
-            _append_texts(client, info.headlines, texts(block.get("headlines")))
-            _append_texts(client, info.descriptions, texts(block.get("descriptions")))
+            _append_texts(client, info.headlines, require_texts(texts(block.get("headlines")), 1, 5, 40, f"{ag['name']} headlines"))
+            _append_texts(client, info.descriptions, require_texts(texts(block.get("descriptions")), 1, 5, 90, f"{ag['name']} descriptions"))
             info.business_name = str(block["business_name"]).strip()
             if block.get("call_to_action"):
                 info.call_to_action_text = str(block["call_to_action"]).strip()

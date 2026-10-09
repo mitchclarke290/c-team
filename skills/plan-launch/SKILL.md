@@ -25,7 +25,7 @@ Mitchell should be able to confirm this text in stages.
 - Default CPC in dollars (`default_cpc`), the number Mitchell just gave. Never $1 unless he said $1.
 - Each campaign: platform, type, name, daily budget, geo **labels from the brief** (and `geo_target_constant_ids` only if present in the brief — never invent)
 - Each ad group / ad set: name, landing page URL from the brief
-- Counts: keywords, RSA headlines/descriptions, Meta primary texts — as in the brief, not more
+- Counts: keywords, RSA headlines/descriptions, Meta primary texts — as in the brief, not more. When the brief has more text assets than the ad type allows, the executable set is the first ones up to that max. Keep the rest on the plan as reserve.
 - Status: **PAUSED**
 - What this plan will not do (no Janitor cleanup, no Doc fill, no TikTok/LinkedIn; no smart/local/local-services Google creates)
 

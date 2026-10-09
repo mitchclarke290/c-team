@@ -17,11 +17,11 @@
       }
     },
     "openclaw": {
-      "url": "http://127.0.0.1:63861/mcp",
+      "url": "http://127.0.0.1:60862/mcp",
       "alwaysLoad": true,
       "headers": {
-        "Authorization": "Bearer f585949f0dd901180878321cad471ff3ee29140f6f7004e3ece17b8745b5a21b",
-        "x-openclaw-cli-capture-key": "9ec5dff1-e075-47db-8fd1-517c9f3f115f"
+        "Authorization": "Bearer 5b8d44e97ae7a3328dcc1db87b706c58ee3cd4fefffeb8814b96ce47f39c4712",
+        "x-openclaw-cli-capture-key": "b81bd3b5-85ce-4f88-b29e-0ec6ebbc7e3c"
       },
       "timeout": 3610000
     }

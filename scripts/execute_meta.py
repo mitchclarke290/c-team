@@ -152,8 +152,9 @@ def validate_campaign(camp: dict, plan: dict, plan_dir: Path) -> None:
         if not ad_set.get("name"):
             die("ad set name is required")
         countries = ad_set.get("countries") or []
-        if not countries:
-            die(f"ad set {ad_set['name']!r} needs countries — will not default to US")
+        circles = ad_set.get("custom_locations") or []
+        if not countries and not circles:
+            die(f"ad set {ad_set['name']!r} needs countries or custom_locations — will not default to US")
         if ad_set.get("interest_labels") or ad_set.get("interests"):
             if not ad_set.get("interest_ids"):
                 die(f"ad set {ad_set['name']!r} has interest labels without interest_ids")
@@ -185,7 +186,20 @@ def validate_campaign(camp: dict, plan: dict, plan_dir: Path) -> None:
 
 
 def targeting_of(ad_set: dict) -> dict:
-    targeting: dict = {"geo_locations": {"countries": [str(c).upper() for c in ad_set["countries"]]}}
+    geo_locations: dict = {}
+    if ad_set.get("countries"):
+        geo_locations["countries"] = [str(c).upper() for c in ad_set["countries"]]
+    if ad_set.get("custom_locations"):
+        geo_locations["custom_locations"] = [
+            {
+                "latitude": float(row["lat"]),
+                "longitude": float(row["lon"]),
+                "radius": float(row["radius_miles"]),
+                "distance_unit": "mile",
+            }
+            for row in ad_set["custom_locations"]
+        ]
+    targeting: dict = {"geo_locations": geo_locations}
     if ad_set.get("age_min") is not None:
         targeting["age_min"] = int(ad_set["age_min"])
     if ad_set.get("age_max") is not None:
