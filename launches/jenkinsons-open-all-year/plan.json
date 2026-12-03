@@ -1,0 +1,260 @@
+{
+  "slug": "jenkinsons-open-all-year",
+  "client_name": "Jenkinson's Boardwalk",
+  "accounts": {
+    "google_ads": {
+      "default_cpc": 3.0
+    },
+    "meta": {
+      "testing_ad_account_id": "294258061721023",
+      "ad_account_id": "265752591",
+      "page_id": "137970006215171",
+      "pixel_id": "655897538331722"
+    }
+  },
+  "default_cpc": 3.0,
+  "campaigns": [
+    {
+      "platform": "meta",
+      "type": "traffic",
+      "name": "Open All Year | 2026-27",
+      "special_ad_categories": [
+        "NONE"
+      ],
+      "ad_sets": [
+        {
+          "name": "Open All Year | Local + Warm Pool (20mi)",
+          "daily_budget": 16.44,
+          "custom_locations": [
+            {
+              "lat": 40.0912,
+              "lon": -74.0479,
+              "radius_miles": 20
+            }
+          ],
+          "age_min": 25,
+          "age_max": 54,
+          "custom_audiences": [
+            {
+              "id": "52583823678514",
+              "name": "Jenkinson's Boardwalk Mailchimp Subscribers"
+            },
+            {
+              "id": "6979141537510",
+              "name": "Mailchimp - Engaged Subscribers"
+            },
+            {
+              "id": "52583240504114",
+              "name": "Jenkinson's Instagram Audience"
+            },
+            {
+              "id": "6293798973310",
+              "name": "Page Likers/Followers: Jenkinson's Boardwalk"
+            },
+            {
+              "id": "52583240459114",
+              "name": "Jenkinsons Facebook Followers"
+            },
+            {
+              "id": "52601437990714",
+              "name": "Event Engagers | 365d"
+            },
+            {
+              "id": "52583240417514",
+              "name": "Website Visitors to Jenkinsons.com"
+            },
+            {
+              "id": "6932519500310",
+              "name": "Seas and Greetings Website Page"
+            },
+            {
+              "id": "6903754418910",
+              "name": "Visitors of Boo at the Boardwalk Page"
+            }
+          ],
+          "ads": [
+            {
+              "name": "Open All Year | General 4x5",
+              "primary_text": "\ud83c\udf89 The fun never stops at Jenkinson's Boardwalk!\nEnjoy family fun ALL YEAR LONG at the Jersey Shore! From exciting games at our arcades and amazing marine life at Jenkinson's Aquarium to delicious treats from the Sweet Shop, there's always something fun to do!\nWhether it's an after-school adventure or a weekend family outing, make more memories at Jenkinson's Boardwalk!\nOpen daily, all year round!",
+              "headline": "Enjoy Jenkinson's ALL YEAR LONG!",
+              "description": "Aquarium, Arcades & Sweet Shop Open Daily!",
+              "link": "https://jenkinsons.com/enjoy-all-year/",
+              "cta": "LEARN_MORE",
+              "image_path": "creatives/oay-general-4x5.jpg"
+            },
+            {
+              "name": "Open All Year | Aquarium 4x5",
+              "primary_text": "\ud83c\udf0a Your favorite Jersey Shore destination is open ALL YEAR LONG!\nWho says boardwalk fun is just for summer? Visit Jenkinson's Aquarium, Jenkinson's South & Pavilion Arcades, and the Sweet Shop for year-round family fun!\nExplore underwater wonders, challenge your family to exciting arcade games, and enjoy your favorite sweet treats.\nThere's always a reason to visit Jenkinson's Boardwalk!",
+              "headline": "The Fun Never Stops at Jenkinson's!",
+              "description": "Your Favorite Boardwalk Fun, All Year Long!",
+              "link": "https://jenkinsons.com/enjoy-all-year/",
+              "cta": "LEARN_MORE",
+              "image_path": "creatives/oay-aquarium-01-4x5.jpg"
+            },
+            {
+              "name": "Open All Year | Arcade 4x5",
+              "primary_text": "\ud83c\udfae Looking for something fun to do with the family?\nJenkinson's Boardwalk has you covered all year long! Enjoy HALF PRICE arcade games daily, discover incredible marine life at Jenkinson's Aquarium, and stop by the Sweet Shop for a delicious treat!\nPerfect for after-school fun, weekends, and family adventures at the Jersey Shore.\nThe fun never stops at Jenkinson's Boardwalk!",
+              "headline": "Year-Round Family Fun at the Jersey Shore!",
+              "description": "Half Price Arcade Games Daily & So Much More!",
+              "link": "https://jenkinsons.com/enjoy-all-year/",
+              "cta": "LEARN_MORE",
+              "image_path": "creatives/oay-arcade-01-4x5.jpg"
+            },
+            {
+              "name": "Open All Year | Sweet Shop 4x5",
+              "primary_text": "\ud83c\udf89 The fun never stops at Jenkinson's Boardwalk!\nEnjoy family fun ALL YEAR LONG at the Jersey Shore! From exciting games at our arcades and amazing marine life at Jenkinson's Aquarium to delicious treats from the Sweet Shop, there's always something fun to do!\nWhether it's an after-school adventure or a weekend family outing, make more memories at Jenkinson's Boardwalk!\nOpen daily, all year round!",
+              "headline": "Enjoy Jenkinson's ALL YEAR LONG!",
+              "description": "Aquarium, Arcades & Sweet Shop Open Daily!",
+              "link": "https://jenkinsons.com/enjoy-all-year/",
+              "cta": "LEARN_MORE",
+              "image_path": "creatives/oay-sweetshop-02-4x5.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Half Price Arcade Games | Local + Warm Pool (20mi)",
+          "daily_budget": 16.44,
+          "custom_locations": [
+            {
+              "lat": 40.0912,
+              "lon": -74.0479,
+              "radius_miles": 20
+            }
+          ],
+          "age_min": 25,
+          "age_max": 54,
+          "custom_audiences": [
+            {
+              "id": "52583823678514",
+              "name": "Jenkinson's Boardwalk Mailchimp Subscribers"
+            },
+            {
+              "id": "6979141537510",
+              "name": "Mailchimp - Engaged Subscribers"
+            },
+            {
+              "id": "52583240504114",
+              "name": "Jenkinson's Instagram Audience"
+            },
+            {
+              "id": "6293798973310",
+              "name": "Page Likers/Followers: Jenkinson's Boardwalk"
+            },
+            {
+              "id": "52583240459114",
+              "name": "Jenkinsons Facebook Followers"
+            },
+            {
+              "id": "52601437990714",
+              "name": "Event Engagers | 365d"
+            },
+            {
+              "id": "52583240417514",
+              "name": "Website Visitors to Jenkinsons.com"
+            },
+            {
+              "id": "6932519500310",
+              "name": "Seas and Greetings Website Page"
+            },
+            {
+              "id": "6903754418910",
+              "name": "Visitors of Boo at the Boardwalk Page"
+            }
+          ],
+          "ads": [
+            {
+              "name": "Half Price Arcade | Vertical 4x5",
+              "primary_text": "\ud83d\udd79\ufe0f Half Price Games. Double the Fun!\nEnjoy HALF PRICE arcade games DAILY at Jenkinson's Boardwalk! Visit the Pavilion Arcade from 3\u20135 PM or Jenkinson's South Arcade from 3\u20137 PM for more games, more prizes, and more family fun!\nThe arcade fun never stops at Jenkinson's Boardwalk!",
+              "headline": "Half Price Arcade Games DAILY!",
+              "description": "Half Price Games Every Day at Jenkinson's!",
+              "link": "https://jenkinsons.com/enjoy-all-year/",
+              "cta": "LEARN_MORE",
+              "image_path": "creatives/hp-both-ig.jpg"
+            },
+            {
+              "name": "Half Price Arcade | Square 1x1",
+              "primary_text": "\ud83c\udf89 Your favorite arcade games are HALF PRICE every day!\nKeep the family fun going all year long at Jenkinson's Boardwalk! From classic arcade favorites to exciting new games, there's something for everyone to enjoy.\nPavilion Arcade: 3\u20135 PM Daily\nSouth Arcade: 3\u20137 PM Daily\nMake your next family outing twice as fun for half the price!",
+              "headline": "Double the Fun. Half the Price!",
+              "description": "More Games. More Fun. Half the Price!",
+              "link": "https://jenkinsons.com/enjoy-all-year/",
+              "cta": "LEARN_MORE",
+              "image_path": "creatives/hp-both-sq.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Arcade Birthday Parties | Local Parents + Warm Pool (15mi)",
+          "daily_budget": 16.44,
+          "custom_locations": [
+            {
+              "lat": 40.0912,
+              "lon": -74.0479,
+              "radius_miles": 15
+            }
+          ],
+          "age_min": 25,
+          "age_max": 45,
+          "custom_audiences": [
+            {
+              "id": "52583823678514",
+              "name": "Jenkinson's Boardwalk Mailchimp Subscribers"
+            },
+            {
+              "id": "6979141537510",
+              "name": "Mailchimp - Engaged Subscribers"
+            },
+            {
+              "id": "52583240504114",
+              "name": "Jenkinson's Instagram Audience"
+            },
+            {
+              "id": "6293798973310",
+              "name": "Page Likers/Followers: Jenkinson's Boardwalk"
+            },
+            {
+              "id": "52583240459114",
+              "name": "Jenkinsons Facebook Followers"
+            },
+            {
+              "id": "52601437990714",
+              "name": "Event Engagers | 365d"
+            },
+            {
+              "id": "52583240417514",
+              "name": "Website Visitors to Jenkinsons.com"
+            },
+            {
+              "id": "6932519500310",
+              "name": "Seas and Greetings Website Page"
+            },
+            {
+              "id": "6903754418910",
+              "name": "Visitors of Boo at the Boardwalk Page"
+            }
+          ],
+          "ads": [
+            {
+              "name": "Birthday Parties | Vertical 4x5",
+              "primary_text": "\ud83c\udf89 Level up their next birthday at Jenkinson\u2019s South Arcade!\nCelebrate with exciting arcade games, awesome prizes, and your very own private party room! Plus, when you book a birthday party, the birthday child celebrates for FREE!\nMake their next birthday unforgettable. Book your party today!",
+              "headline": "Level Up Their Next Birthday!",
+              "description": "Private party room available. Birthday child celebrates FREE!",
+              "link": "https://us.partywirks.com/storefront_express/main/vendor/jenkinsonssouth/637?package=3103",
+              "cta": "BOOK_TRAVEL",
+              "cta_note": "Brief says Book Now; Meta API enum uses BOOK_TRAVEL or LEARN_MORE",
+              "image_path": "creatives/bday-arcade-4x5.jpg"
+            },
+            {
+              "name": "Birthday Parties | Square 1x1",
+              "primary_text": "\ud83c\udf82 Planning your child's next birthday party? We've got the fun covered!\nHost an unforgettable celebration at Jenkinson\u2019s South Arcade with a private party room, exciting arcade games, and plenty of fun for everyone!\nBest of all, the birthday child celebrates for FREE!\nMake their special day one to remember. Book your party today!",
+              "headline": "Birthday Parties Made FUN!",
+              "description": "Arcade games, private party room & birthday fun!",
+              "link": "https://us.partywirks.com/storefront_express/main/vendor/jenkinsonssouth/637?package=3103",
+              "cta": "BOOK_TRAVEL",
+              "image_path": "creatives/bday-square.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

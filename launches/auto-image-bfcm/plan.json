@@ -1,0 +1,79 @@
+{
+  "slug": "auto-image-bfcm",
+  "client": "Auto Image",
+  "accounts": {
+    "google": {
+      "login_mcc": "5671434588",
+      "customer_id": "3442012546",
+      "default_cpc": 4.0
+    },
+    "meta": {
+      "main": "act_2028558907792338",
+      "sea_girt": "act_1219422206571286",
+      "tinton_falls": "act_792421050533636",
+      "page_id": "323165047835920",
+      "pixel_id": "823053768707683"
+    }
+  },
+  "google_campaign": {
+    "name": "AS | AIS | PMax | BFCM | All Locations",
+    "status": "PAUSED",
+    "bidding_strategy": "Maximize Conversions",
+    "daily_budget": 230.0,
+    "final_url": "https://quote.autoimage.com/bfcm-google",
+    "locations": [
+      {"name": "Brick", "lat": 40.0583, "lng": -74.1374, "radius": 10},
+      {"name": "East Brunswick", "lat": 40.4287, "lng": -74.3985, "radius": 10},
+      {"name": "Sea Girt", "lat": 40.1340, "lng": -74.0415, "radius": 10},
+      {"name": "Tinton Falls", "lat": 40.2923, "lng": -74.0837, "radius": 10},
+      {"name": "Egg Harbor City", "lat": 39.5273, "lng": -74.6468, "radius": 10}
+    ],
+    "asset_groups": [
+      {
+        "name": "Winter Commuters",
+        "focus": "Remote Start Deals ($299 Installed)"
+      },
+      {
+        "name": "Protection and Holiday Upgrades",
+        "focus": "PPF ($500 off), Ceramic Tint (20% off), Audio & Accessories (10% off)"
+      }
+    ]
+  },
+  "meta_campaigns": [
+    {
+      "account": "main",
+      "account_id": "act_2028558907792338",
+      "name": "AS | AIS | Leads | BFCM | Brick - EB - Egg",
+      "status": "PAUSED",
+      "objective": "OUTCOME_LEADS",
+      "daily_budget": 72.0,
+      "adsets": [
+        {"name": "Brick (10mi Radius)", "budget": 24.0, "lp": "https://quote.autoimage.com/bfcm-meta"},
+        {"name": "East Brunswick (10mi Radius)", "budget": 24.0, "lp": "https://quote.autoimage.com/bfcm-meta"},
+        {"name": "Egg Harbor (10mi Radius)", "budget": 24.0, "lp": "https://quote.autoimage.com/bfcm-meta"}
+      ]
+    },
+    {
+      "account": "sea_girt",
+      "account_id": "act_1219422206571286",
+      "name": "AS | AIS | Leads | BFCM | Sea Girt",
+      "status": "PAUSED",
+      "objective": "OUTCOME_LEADS",
+      "daily_budget": 24.0,
+      "adsets": [
+        {"name": "Sea Girt (10mi Radius)", "budget": 24.0, "lp": "https://quote.autoimage.com/sea-girt-bfcm-meta"}
+      ]
+    },
+    {
+      "account": "tinton_falls",
+      "account_id": "act_792421050533636",
+      "name": "AS | AIS | Leads | BFCM | Tinton Falls",
+      "status": "PAUSED",
+      "objective": "OUTCOME_LEADS",
+      "daily_budget": 24.0,
+      "adsets": [
+        {"name": "Tinton Falls (10mi Radius)", "budget": 24.0, "lp": "https://quote.autoimage.com/tinton-bfcm-meta"}
+      ]
+    }
+  ]
+}

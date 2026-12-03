@@ -1,0 +1,29 @@
+{
+  "slug": "higgins-bfcm-2026",
+  "client": "Higgins Hauling",
+  "accounts": {
+    "google": {
+      "login_mcc": "5671434588",
+      "customer_id": "5906213248",
+      "default_cpc": 4.0,
+      "bidding_strategy": "Maximize Conversions",
+      "daily_budget": 16.44
+    },
+    "meta": {
+      "ad_account_id": "act_1141826954733524",
+      "page_id": "338073153295599",
+      "pixel_id": "1767132380986634",
+      "optimization_goal": "OFFSITE_CONVERSIONS",
+      "custom_event_type": "PURCHASE",
+      "daily_budget": 16.44
+    }
+  },
+  "geo": [
+    "Monmouth County, NJ",
+    "Ocean County, NJ",
+    "Mercer County, NJ",
+    "Middlesex County, NJ"
+  ],
+  "promo": "$25 off with code SMALLBIZ25",
+  "dates": "11/25 - 11/30"
+}

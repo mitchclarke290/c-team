@@ -1,0 +1,44 @@
+{
+  "slug": "auto-image-bfcm",
+  "client": "Auto Image",
+  "doc_url": "https://docs.google.com/document/d/14sLo2KUVHdErDWgmUdnapVTnrhktpP5lv_7V28j7IGg/edit",
+  "platforms": {
+    "google": {
+      "type": "pmax",
+      "lp": "https://quote.autoimage.com/east-brunswick-bfcm-google",
+      "locations": ["Brick", "East Brunswick", "Sea Girt", "Tinton Falls", "Egg Harbor City"],
+      "radius_miles": 10
+    },
+    "meta": {
+      "type": "leads",
+      "optimization_goal": "LEAD",
+      "accounts": {
+        "main": {
+          "account_id": "act_2028558907792338",
+          "locations": ["Brick", "East Brunswick", "Egg Harbor City"],
+          "lp": "https://quote.autoimage.com/east-brunswick-bfcm-google"
+        },
+        "sea_girt": {
+          "account_id": "act_1219422206571286",
+          "locations": ["Sea Girt"],
+          "lp": "https://quote.autoimage.com/sea-girt-bfcm-meta"
+        },
+        "tinton_falls": {
+          "account_id": "act_792421050533636",
+          "locations": ["Tinton Falls"],
+          "lp": "https://quote.autoimage.com/tinton-bfcm-meta"
+        }
+      },
+      "radius_miles": 10
+    }
+  },
+  "assets": {
+    "images": [
+      "launches/auto-image-bfcm/creatives/images/AI-Black Friday 1200x628.png",
+      "launches/auto-image-bfcm/creatives/images/AI-Black Friday 1200x1200.png",
+      "launches/auto-image-bfcm/creatives/images/AI-Black Friday 960x1200.png"
+    ],
+    "google_video": "https://youtube.com/shorts/hW4xBUEWZZI",
+    "meta_video": "launches/auto-image-bfcm/creatives/videos/Auto-Image-Black-Friday-Teaser-Meta-Ad.mp4"
+  }
+}

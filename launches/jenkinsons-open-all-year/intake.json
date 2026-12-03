@@ -1,0 +1,17 @@
+{
+  "slug": "jenkinsons-open-all-year",
+  "client_name": "Jenkinson's Boardwalk",
+  "drive_folder_url": "https://drive.google.com/drive/folders/16K_wIjSxRuCnGwH6g57tEQUaVQOdU3Q2?usp=sharing",
+  "accounts": {
+    "google_ads": {
+      "default_cpc": null
+    },
+    "meta": {
+      "testing_ad_account_id": "294258061721023",
+      "ad_account_id": "265752591",
+      "page_id": "137970006215171",
+      "pixel_id": "655897538331722"
+    }
+  },
+  "accounts_status": "blocked_missing_default_cpc_and_stage_confirms"
+}

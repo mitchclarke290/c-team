@@ -1,0 +1,18 @@
+{
+  "slug": "uncle-mikes-heating",
+  "client_name": "Uncle Mike's Home Service",
+  "brief_url": "https://docs.google.com/document/d/1We5_t7PCt0aOjt-vWW_Ha3nEbXi-8mQO-Tdua1vGA2g/edit?tab=t.o2uaeycolt1b",
+  "status": "intake_complete",
+  "accounts": {
+    "google_ads": {
+      "login_customer_id": "5671434588",
+      "testing_customer_id": "3077854578",
+      "client_customer_id": "5780708072",
+      "target_campaign_id": "24415287344",
+      "target_campaign_name": "HVAC #2",
+      "proposed_campaign_name": "Heating",
+      "default_cpc": null
+    }
+  },
+  "accounts_status": "pending_cpc_and_confirms"
+}

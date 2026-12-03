@@ -1,0 +1,1268 @@
+﻿Client Name: 
+	Love Prevails
+	Campaign Goal (List a specific KPI)l: 
+	Getting viable leads (paying customers) in the door
+	Ad Budget:
+	$1,000 / month
+	Strategy Due Date:
+	
+
+	Estimated Ad Start / End Dates:
+Ads should be launched Monday-Thursday for quality assurance.
+	
+
+	Platforms:
+	* Meta
+* Google Ads
+* LinkedIn
+* TikTok
+* YouTube
+* Reddit
+* Pinterest
+* Other: ______________
+	Audience Targeting Details
+	Primary audience is older individuals (50+) watching a loved one (spouse, child, parent, sibling) struggle with addiction/abuse and feeling hopeless. Located in Colorado and California, with services offered nationwide.
+
+
+
+
+	Offer or Promo:
+	
+
+	Call to Action:
+	Get help today / Speak with someone who understands
+	Creative Assets (Link to Drive):
+Size References HERE.
+	Exports Videos 1-6 - 
+
+
+if you need any additional sizes, please let us know!
+	Landing Page
+Client/Team (Choose One) 
+	Completed https://www.loveprevailsllc.com/compassionate-family-support
+	Landing Page URL:
+	https://www.loveprevailsllc.com/compassionate-family-support
+	Lead Follow Up:
+*Note: Email/SMS Automation should be completed by an email specialist.
+	* Retargeting Ad 
+* Email Automation
+* SMS Automation
+	Any Notes or Client Requests:
+	Focus services on Intervention, Sober Transport, and Sober Companion. Brand tone should be calm, reassuring, compassionate, and confident.
+	
+
+
+
+
+
+
+
+
+
+
+
+Budget Tiers
+	Suggested Ad Spend
+	Estimated CPC
+	Estimated Clicks
+	Estimated Conversions
+	Good
+	$800
+	$3.86
+	207.14
+	17.71
+	Better
+	$1000
+	$3.86
+	258.92
+	22.14
+	Best
+	$1250
+	$3.86
+	323.66
+	27.68
+	
+
+
+
+Parameter
+	Client Description
+	Age Range
+	* 50+ for family decision-makers (Families Seeking Help)
+* 18–54 for people who would receive companion support (People Seeking Sober Support)
+	Gender
+	* All genders
+	Income
+	
+
+	Geo-Targets
+	* Colorado
+* California
+* United States (nationwide travel)
+	Interests & Behaviors
+	* Family members of someone struggling with alcohol, drugs, or abuse who need immediate professional intervention
+* Families arranging sober transport to treatment for a loved one
+* Family support and addiction education (Al-Anon-adjacent), not rehab slogans aimed at the person using
+* Adults leaving or entering treatment who want a sober companion/peer — not someone staging an intervention or booking transport for themselves
+	Exclusions
+	* People seeking medical detox or a licensed rehab/therapy facility only
+* Shock-confrontation celebrity intervention entertainment as a model
+	Notes
+	* Transport ads speak to families arranging the ride; companion ads speak to the recipient.
+* Families Seeking Help covers Intervention and Sober Transport (Meta, YouTube, and Search groups Families Seeking Help | Intervention and Families Seeking Help | Sober Transport).
+* People Seeking Sober Support is Sober Companion units only (Meta, YouTube, and Search group People Seeking Sober Support | Sober Companion).
+* Primary services: intervention, sober transport to treatment, and sober companion/peer support afterward.
+* Call to action: Get help today / Speak with someone who understands.
+	
+
+Google
+Families Seeking Help
+
+
+Parameter
+	Families Seeking Help
+	Age Range
+	* 45–54
+* 55–64
+* 65+
+	Gender
+	* Male
+* Female
+	Income
+	
+
+	Geo-Targets
+	* Colorado
+* California
+* United States (nationwide travel)
+	Interests & Behaviors
+	* Family-Focused
+* Married
+* In a Relationship
+* Parents of Teens (13-17 years)
+	Custom Audiences
+	* Website remarketing (pixel / Google Ads tag)
+* YouTube video viewers (pixel / Google Ads tag)
+* Customer Match / HubSpot email
+	Exclusions
+	* Excluded service area (list pending)
+* People seeking medical detox or licensed therapy-only
+* Shock-confrontation celebrity intervention entertainment as a model
+	Search History Seed
+	* family interventionist near me
+* professional interventionist
+* hire interventionist
+* certified interventionist
+* alcohol interventionist
+* drug interventionist
+* addiction interventionist
+* family intervention services
+* professional family intervention
+* interventionist Colorado
+* interventionist California
+* how to do an intervention for a loved one
+* signs a loved one needs treatment
+* family intervention for adult child
+* spouse alcohol addiction help
+* Al-Anon help for families
+* hire an interventionist for family
+* love based intervention
+* invitational intervention vs confrontation
+* NCIP interventionist
+* traveling interventionist nationwide
+* interventionist who comes to your home
+* family addiction intervention cost
+* what to expect at a family intervention
+* how to get a loved one into rehab
+* loved one refuses treatment
+* family intervention for drugs
+* family intervention for alcoholism
+* help for parents of addicted adult child
+* help for spouses of alcoholics
+* sibling struggling with addiction
+* professional interventionist vs rehab call center
+* same day interventionist
+* crisis intervention for family addiction
+* placement in treatment with interventionist
+* how to talk to a loved one about rehab
+* intervention for opioid addiction family
+* family interventionist who travels
+* after rehab support for families
+* codependency family addiction help
+* family support after intervention
+* adult child addiction intervention
+* parents of addicts support
+* how to stage a family intervention
+* intervention specialist for families
+* Colorado family interventionist
+* California family interventionist
+* nationwide traveling interventionist
+* Nar-Anon family support
+* help for families of alcoholics
+* loved one in denial about addiction
+* family meeting about rehab
+* hire sober transport for loved one
+* family sober transport to rehab
+* arrange sober transport for adult child
+* sober transport for family member
+* loved one transport to treatment
+* book sober transport for family
+* family arrange ride to rehab
+* interventionist sober transport
+* safe transport loved one to treatment
+* nationwide sober transport for family
+* Colorado family sober transport
+* California family sober transport
+	Browsing History Seed
+	* https://adrunkwhisperer.com/
+* https://adrunkwhisperer.com/our-approach
+* https://theorca.com/services/intervention/addiction/
+* https://toddzalkinsinterventions.com/
+* https://toddzalkinsinterventions.com/about-us/
+* https://professionalinterventions.com/
+* https://family-intervention.com/
+* https://family-intervention.com/services/drug-addiction-intervention/
+* https://clearpathintervention.com/
+* https://hopeinterventions.com/colorado-intervention-recovery-services/
+* https://www.thewellbeingcorp.com/copy-of-home-1
+* https://www.arise-network.com/expert/tyler-fahey/
+* https://al-anon.org/
+* https://www.nar-anon.org/
+* https://drugfree.org/
+* https://www.hazeldenbettyford.org/family
+* https://www.addictionresource.net/interventionists/
+* https://www.addictioncenter.com/treatment/intervention/
+* https://americanaddictioncenters.org/intervention
+* https://recovery.com/interventionist/
+* https://www.samhsa.gov/find-help
+* https://www.niaaa.nih.gov/
+* https://www.recovery.org/
+* https://www.linkedin.com/company/theorcarecovery
+* https://theorca.com/
+	People Seeking Sober Support
+
+
+Parameter
+	People Seeking Sober Support
+	Age Range
+	* 18–24
+* 25–34
+* 35–44
+* 45–54
+	Gender
+	* Male
+* Female
+	Income
+	
+
+	Geo-Targets
+	* Colorado
+* California
+* United States (nationwide travel)
+	Interests & Behaviors
+	* Single
+* Health & Fitness Buffs
+* Outdoor Enthusiasts
+	Custom Audiences
+	* Website remarketing (pixel / Google Ads tag)
+* YouTube video viewers (pixel / Google Ads tag)
+* Customer Match / HubSpot email
+	Exclusions
+	* Excluded service area (list pending)
+* People seeking medical detox or licensed therapy-only
+* People hiring a family intervention for themselves
+	Search History Seed
+	* sober companion after rehab
+* sober companion services
+* sober peer coach
+* recovery companion after treatment
+* hire a sober companion
+* sober coach after rehab
+* recovery coach after treatment
+* peer support after rehab
+* 24 hour sober companion
+* live in sober companion
+* recovery coaching after treatment
+* sober peer support
+* aftercare companion
+* step down support after rehab
+* sober companion for travel
+* outpatient sober companion
+* sober accountability coach
+* recovery mentor after treatment
+* CCAR recovery coach
+* hire recovery coach
+* sober companion Colorado
+* sober companion California
+* traveling sober companion
+* post rehab support
+* after treatment coaching
+* stay sober after rehab
+* relapse prevention companion
+* 1:1 recovery coach
+* concierge recovery coach
+* treatment discharge support
+* executive sober companion
+* discreet recovery coach
+* sober support after detox
+* companion to 12 step meetings
+* book sober companion
+* recovery companion services
+* peer recovery support services
+* transitional support after rehab
+* sober companion near me
+* hire sober companion after treatment
+* recovery companion 24/7
+* peer recovery companion
+* sober companion after detox
+* one on one sober companion
+* sober companion for first week home
+* recovery peer support specialist
+* aftercare sober companion
+* sober companion nationwide
+* daily sober companion
+* weekend sober companion
+* sober companion for meetings
+* recovery companion Colorado
+* recovery companion California
+	Browsing History Seed
+	* https://deannewcomb.com/
+* https://noblementors.com/sober-coaching/
+* https://conciergerecoverycoach.com/
+* https://www.linkedin.com/company/the-recovery-guides
+* https://recovery.com/recovery-coach/the-wellbeing-corp/
+* https://www.thewellbeingcorp.com/copy-of-home-1
+* https://recoverycoachnancy.com/
+* https://www.mariahdaviscoachingandrecovery.com/
+* https://www.linkedin.com/company/new-foundations-recovery-llc
+* https://recovery.com/ohio/recovery-coaching/
+* https://www.ccar.us/
+* https://www.ccar.us/recovery-coaching/
+* https://www.samhsa.gov/find-help
+* https://www.samhsa.gov/find-help/national-helpline
+* https://findtreatment.gov/
+* https://www.niaaa.nih.gov/
+* https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-alcohol-problems-finding-and-getting-help
+* https://www.recovery.org/
+* https://www.recovery.org/aftercare/
+* https://drugfree.org/
+* https://drugfree.org/article/treatment-what-to-expect/
+* https://www.aa.org/
+* https://www.na.org/
+* https://www.smartrecovery.org/
+* https://facesandvoicesofrecovery.org/
+* https://www.hazeldenbettyford.org/
+	
+
+ Meta
+Families Seeking Help
+
+
+Parameter
+	Families Seeking Help
+	Age Range
+	* 50–65+
+	Gender
+	* All
+	Income
+	
+
+	Geo-Targets
+	* Colorado
+* California
+* United States (nationwide travel)
+	Interests & Behaviors
+	* Parents with adult children (18-26 years)
+* Relationship Status (Married)
+* Relationship Status (In a relationship)
+* Family
+* Parenting
+* Marriage
+* Fatherhood
+* Motherhood
+* Friendship
+	Custom Audiences
+	* Website visitors (pixel)
+* Video viewers (pixel)
+* Page and Instagram engagers (pixel)
+* Customer Match / HubSpot email
+	Exclusions
+	* Excluded service area (list pending)
+* People seeking medical detox or licensed therapy-only
+* Shock-confrontation celebrity intervention entertainment as a model
+	People Seeking Sober Support
+
+
+Parameter
+	People Seeking Sober Support
+	Age Range
+	* 18–54
+	Gender
+	* All
+	Income
+	
+
+	Geo-Targets
+	* Colorado
+* California
+* United States (nationwide travel)
+	Interests & Behaviors
+	* Relationship Status (Single)
+* Meditation
+* Physical fitness
+* Yoga
+	Custom Audiences
+	* Website visitors (pixel)
+* Video viewers (pixel)
+* Page and Instagram engagers (pixel)
+* Customer Match / HubSpot email
+	Exclusions
+	* Excluded service area (list pending)
+* People seeking medical detox or licensed therapy-only
+* People hiring a family intervention for themselves
+	
+
+Pre Launch Review: 
+* Brief received with all required details
+* Creatives are approved and compliant with platform requirements 
+* Assets are high-quality and correctly sized
+
+
+Campaign Strategy Build: 
+* Build ad previews with copy and creatives 
+* List detailed targeting & audiences 
+
+
+Ready to Launch: 
+* Ad Creative size variations are uploaded
+* Verify landing page functionality & mobile performance
+* Confirm Pixel/Events firing correctly 
+* Set Up Zap to Lead Tracker
+* Submit test form submission
+   * Confirm client received 
+   * Confirm zap is active 
+   * Confirm test submission is on lead tracker
+   * Confirm SMS/Email Automations received
+* Ensure launch time/date is set correctly 
+* WhatConverts Set Up (if applicable)
+* Call Tracking Enabled (Google Ad Campaigns)
+
+
+
+
+Post Launch (24 Hours Later): 
+* Confirm campaign went live 
+* Confirm no delivery, budget pacing or policy violation issues 
+* Report back to AM with launch confirmation
+
+
+Please screenshot ads and add below for confirmation:
+
+
+
+
+
+
+
+
+
+
+
+
+Landing Page
+	https://www.loveprevailsllc.com/service-page/intervention-guidance
+	
+
+Primary texts
+	Headlines
+	Descriptions
+	* You do not have to carry this alone. Love Prevails sits with families who feel hopeless watching a spouse, child, parent, or sibling struggle. Speak with someone who understands.
+* Talk with someone who has sat in both chairs. Tairah built Love Prevails from recovery and from walking her own family through this fear, so your first conversation is human, not a call-center script. Get help today.
+* A love-based intervention is invitational, not a public showdown. We consult, prepare your family, and facilitate a structured conversation about your loved one. Speak with someone who understands.
+* Waiting for rock bottom is not a plan. If your loved one needs help now, start with a complimentary consult and a calm next step. Get help today.
+* Here is the path: consult, prepare, facilitated conversation, then next steps. Love Prevails maps that with you so hiring help for your loved one is a conversation, not a guess. Get help today.
+* Love Prevails travels to families in Colorado, California, and nationwide. You stay the client. Your loved one is who we help reach. Speak with someone who understands. Get help today.
+* Hopeless is a feeling, not a strategy. Book a complimentary conversation and sit with someone who understands what your family is carrying. Get help today.
+	* You Are Not Alone
+* Help for Your Loved One
+* Love-Based Family Intervention
+* Don't Wait for Rock Bottom
+* Complimentary Family Consult
+* We Travel to Your Family
+* Get Help Today
+	* Families are the client here.
+* Lived experience, calm guidance.
+* Invitational, not a showdown.
+* Complimentary first conversation.
+* Colorado, California, nationwide.
+* You hire help for them.
+* Speak with someone who gets it.
+	
+
+
+
+
+
+
+
+Landing Page
+	https://www.loveprevailsllc.com/service-page/sober-transport-assistance
+	
+
+Primary texts
+	Headlines
+	Descriptions
+	* When your loved one says yes to treatment, the ride there is still fragile. Love Prevails offers sober transport so you are not sending them alone. Get help today.
+* Saying yes is one step. Getting your loved one to treatment sober is another. Sit with someone who understands the trip families fear, not a random rideshare. Speak with someone who understands.
+* You do not have to leave the journey to a program to chance. Sober transport keeps the hours between their agreement and arrival structured and calm. Get help today.
+* Need a supported ride for your loved one, including travel that can meet them where they are? Love Prevails plans sober transport nationwide. Speak with someone who understands.
+* The window after they agree to go is fragile. Sober transport is built for that stretch so the plan your family just made actually happens. Get help today.
+* This is family-hired sober transport: you arrange the ride so your loved one travels sober into treatment. Speak with someone who understands.
+* Start with a complimentary conversation about getting them there. No shock stories. Just a calm plan for your loved one's ride into care. Get help today.
+	* Get Them to Treatment
+* Ride for Your Loved One
+* After They Say Yes
+* Nationwide Sober Transport
+* Not a Random Rideshare
+* Family-Hired Transport
+* Get Help Today
+	* You hire the ride for them.
+* Get your loved one to care.
+* Plan the trip, not a scramble.
+* Complimentary first conversation.
+* Colorado, California, nationwide.
+* Speak with someone who gets it.
+* They arrive with a calm plan.
+	
+
+
+
+
+
+
+
+Landing Page
+	https://www.loveprevailsllc.com/sober-peer-service
+	
+
+Primary texts
+	Headlines
+	Descriptions
+	* Leaving treatment is a new chapter, not the finish line. A sober companion walks with you through daily structure and the next stretch. Speak with someone who understands.
+* If you want someone beside you after a program, Love Prevails offers sober companion support for you, not a family-only intervention. Get help today.
+* You do not have to rebuild the first weeks alone. A companion can sit with routines, check-ins, and the ordinary hours that get hard. Speak with someone who understands.
+* This is personal support for the person in recovery. Talk through sober companion help without a shock pitch or a facility hard sell. Get help today.
+* Need continuity after treatment, not another brochure? Ask about a sober companion who understands the work of staying well. Speak with someone who understands.
+* Love Prevails works with you after placement: companion support, practical next steps, and a calm conversation first. Complimentary consult. Get help today.
+* Start with a conversation about the support you want beside you. No invented success rates. Just someone who understands. Get help today.
+	* Sober Companion for You
+* Support After Treatment
+* Walk the Next Chapter
+* Daily Structure, Real Help
+* Not a Facility Hard Sell
+* Speak With Someone Who Gets It
+* Get Help Today
+	* Help for you after a program.
+* Companion support, not a pitch.
+* Daily hours that get hard.
+* Complimentary first conversation.
+* Colorado, California, nationwide.
+* Speak with someone who gets it.
+* Continuity after you leave care.
+	
+
+
+
+
+
+
+
+Landing Page
+	https://www.loveprevailsllc.com/service-page/intervention-guidance
+	
+
+Short Headlines
+	Descriptions
+	* Family Intervention Help
+* You Are Not Alone
+* Speak With Us Today
+* Love-Based Intervention
+* Help for Your Loved One
+* Colorado Family Help
+* California Intervention
+* We Travel to Your Family
+* Professional Interventionist
+* Calm Family Intervention
+* Don't Wait for Rock Bottom
+* Complimentary Consult
+* Get Help Today
+* Lived Experience, Real Care
+* Plan a Family Intervention
+* Spouse or Adult Child Help
+* Nationwide Interventionist
+* Speak With Love Prevails
+* Sit With a Structured Plan
+* Families Are the Client
+	* Families do not have to face this alone. Speak with someone who understands.
+* Complimentary consult for a spouse, child, parent, or sibling. Get help today.
+* Lived experience, not a call center. Love Prevails travels to families nationwide.
+* Consult, prepare your family, then a facilitated talk about your loved one.
+* A love-based plan for families who need help now. Start with a conversation.
+* Calm, confident family intervention support. Get help today with Love Prevails.
+	
+
+Keywords
+	* "family interventionist near me"
+* "professional interventionist"
+* "hire interventionist"
+* "certified interventionist"
+* "alcohol interventionist"
+* "drug interventionist"
+* "addiction interventionist"
+* "family intervention services"
+* "professional family intervention"
+* "interventionist Colorado"
+* "interventionist California"
+* "interventionist Denver"
+* "hire professional interventionist"
+* "certified intervention professional"
+* "family intervention for addiction"
+* "interventionist for loved one"
+* "nationwide interventionist"
+* "traveling interventionist"
+* "substance abuse interventionist"
+* "emergency interventionist"
+* [interventionist for adult child]
+* [interventionist for spouse]
+* [alcohol intervention for family]
+* [drug intervention for family]
+* [professional addiction interventionist]
+* [family addiction intervention]
+* [intervention specialist near me]
+* [interventionist Los Angeles]
+* [interventionist who travels]
+* [same day interventionist]
+* [professional intervention services]
+* [interventionist consultation]
+* [family intervention specialist]
+* [opioid interventionist]
+* [prescription drug interventionist]
+* [interventionist for parent]
+* [in person family intervention]
+* [interventionist for alcoholic]
+* [addiction interventionist near me]
+* [family intervention services near me]
+	
+
+Negative Keywords
+	* sober transport
+* sober escort
+* rehab transportation
+* sober companion
+* sober coach
+* recovery companion
+* live in companion
+* how to do an intervention
+* how to stage an intervention
+* intervention letter
+* intervention guide pdf
+* signs of addiction
+* when to intervene
+* rock bottom
+* family first intervention
+* drunk whisperer
+* orca recovery
+* todd zalkins
+* clear path intervention
+* mental health only intervention
+* sex addiction intervention
+* gaming addiction
+* porn addiction
+* hoarding intervention
+* cult intervention
+* teen drug intervention
+* school counselor intervention
+* hr employee assistance intervention
+* insurance cover interventionist
+* cheapest interventionist
+	
+
+
+
+
+
+Landing Page
+	https://www.loveprevailsllc.com/service-page/sober-transport-assistance
+	
+
+Short Headlines
+	Descriptions
+	* Get Them to Treatment
+* Ride for Your Loved One
+* Supported Travel to Care
+* After They Say Yes
+* Nationwide Sober Transport
+* Plan Their Ride In
+* Family-Hired Transport
+* Not a Random Rideshare
+* Get Help Today
+* Complimentary Consult
+* Speak With Love Prevails
+* Colorado Sober Transport
+* California Sober Transport
+* Door to Treatment Travel
+* Keep Their Yes Intact
+* Sober Escort for Family
+* Travel With Real Support
+* Ask About Their Ride
+* Help Getting Them There
+* They Arrive With Support
+	* Need a supported ride for your loved one? Hire sober transport. Get help today.
+* Hours after they agree to go are fragile. Plan sober travel with someone who understands.
+* Nationwide sober transport, not a random rideshare. Complimentary consult. Speak with us.
+* Keep the trip to a program structured. Love Prevails plans the ride your family is hiring.
+* Families arrange transport so a loved one reaches treatment. Get help today.
+* Calm conversation about getting your loved one there. Speak with someone who understands.
+	
+
+Keywords
+	* "sober transport to rehab"
+* "sober transport to treatment"
+* "sober escort to treatment"
+* "rehab transportation"
+* "sober transportation services"
+* "escort to rehab"
+* "sober transport after intervention"
+* "nationwide sober transport"
+* "airport sober escort"
+* "professional sober transport"
+* "transport loved one to rehab"
+* "sober escort to detox"
+* "door to door sober transport"
+* "safe transport to treatment"
+* "recovery transport services"
+* "sober travel companion rehab"
+* "fly with loved one to rehab"
+* "transport to residential treatment"
+* "sober transport Colorado"
+* "sober transport California"
+* [sober transport to detox]
+* [rehab transportation nationwide]
+* [drug rehab transportation]
+* [alcohol rehab transport]
+* [sober escort from home to rehab]
+* [treatment center transportation]
+* [intervention sober transport]
+* [discharge sober transport]
+* [sober transport by air]
+* [sober transport by car]
+* [safe passage to rehab]
+* [interstate sober transport]
+* [sober transport to treatment center]
+* [hire sober transport]
+* [sober transport for family]
+* [hospital to rehab transport]
+* [sober escort services]
+* [sober transport to inpatient]
+* [rehab travel companion]
+* [sober transport Parker Colorado]
+	
+
+Negative Keywords
+	* interventionist
+* family intervention
+* hire interventionist
+* sober companion hourly
+* live in sober companion
+* sober living shuttle
+* nmt medical transport
+* wheelchair van
+* dialysis transport
+* medicaid nmt
+* prisoner transport
+* extradition
+* uber xl
+* airport pickup only
+* car service to airport
+* how much does sober transport cost
+* diy drive to rehab
+* what is sober transport
+* sober escort jobs
+* become a sober escort
+* g3 recovery
+* soberescorts.com
+* alyst health transport
+* axiom health transport
+* pet in cabin
+* unaccompanied minor airline
+* stretchers
+* air ambulance
+* insurance pay for transport
+* free ride to detox
+	
+
+
+
+
+
+
+
+Landing Page
+	https://www.loveprevailsllc.com/sober-peer-service
+	
+
+Short Headlines
+	Descriptions
+	* Sober Companion for You
+* Support After Treatment
+* Walk With You After Care
+* Daily Recovery Support
+* Not a Facility Hard Sell
+* Get Help Today
+* Complimentary Consult
+* Speak With Love Prevails
+* Companion After a Program
+* Stay Supported After Rehab
+* Help for the Next Chapter
+* Colorado Companion Support
+* California Companion Help
+* Someone Beside You
+* Structure for Early Days
+* Ask About Companion Care
+* Personal Support, Not Rehab
+* Talk Through Aftercare Help
+* Lived Understanding, Calm
+* You Are Not Alone
+	* Want someone walking with you after treatment? Ask about companion support today.
+* Help for you, not a family intervention hire. Complimentary consult. Speak with us.
+* Daily structure after a program, without a facility hard sell. Speak with us today.
+* Companion support for the person in recovery. Start with a conversation.
+* Leaving care is a new chapter. Sit with calm companion help. Get help today.
+* No invented success rates. Just a conversation about support beside you after treatment.
+	
+
+Keywords
+	* "sober companion for loved one"
+* "sober companion services"
+* "24/7 sober companion"
+* "live in sober companion"
+* "hire sober companion"
+* "professional sober companion"
+* "sober companion after rehab"
+* "recovery companion"
+* "sober companion after treatment"
+* "sober companion cost"
+* "post rehab sober companion"
+* "sober peer coach"
+* "recovery coach for loved one"
+* "sober companion travel"
+* "sober companion Colorado"
+* "sober companion California"
+* "in home sober companion"
+* "early recovery companion"
+* "family hire sober companion"
+* "sober companion 24 hour"
+* [sober companion near me]
+* [live in recovery companion]
+* [sober coach after rehab]
+* [24 hour sober companion]
+* [sober companion for adult child]
+* [sober companion for spouse]
+* [hire recovery companion]
+* [aftercare sober companion]
+* [transition from rehab companion]
+* [sober companion daily rate]
+* [part time sober companion]
+* [sober companion for travel]
+* [discreet sober companion]
+* [one on one sober companion]
+* [private sober companion]
+* [recovery companion after treatment]
+* [sober companion Parker Colorado]
+* [accountability companion recovery]
+* [sober companion relapse prevention]
+* [live in sober coach]
+	
+
+Negative Keywords
+	* interventionist near me
+* stage an intervention
+* sober transport to rehab
+* sober escort to treatment
+* aa sponsor
+* become a sober companion
+* sober companion jobs
+* sober companion salary
+* sober companion certification
+* ccar recovery coach course
+* what does a sober companion do
+* sober companion celebrity
+* fortune sober companion
+* nanny
+* babysitter
+* home health aide
+* cna live in
+* bodyguard
+* life coach career
+* dating coach
+* alyst health companion
+* feinberg consulting
+* solace health group
+* spearhead health
+* executive only 4000 a day
+* insurance cover sober companion
+* free sober companion
+* volunteer peer support
+* sober living manager
+* oxford house chore
+	
+
+
+
+
+
+Landing Page
+	https://www.loveprevailsllc.com/service-page/intervention-guidance
+	
+
+Short Headlines
+	Long Headlines
+	Descriptions
+	* You Are Not Alone
+* Family Intervention Help
+* Speak With Someone Who Gets
+* A Plan Built on Love
+* Don't Wait for Rock Bottom
+* Get Help Today
+* Lived Experience Guidance
+* Consult to Conversation
+* Love Prevails for Families
+* Calm Intervention Support
+* We Travel to You
+* Complimentary Consult
+* Help for Hopeless Families
+* Structured Family Plan
+* Nationwide Family Support
+* Watch, Then Talk With Us
+* Families Are the Client
+* Sit With a Human, Not a Script
+* Spouse, Child, Parent, Sibling
+* Start With a Conversation
+	* You Are Not Alone: Sit With Someone Who Understands What Your Family Is Carrying Today
+* A Love-Based Intervention Starts With a Consult, Then a Structured Family Conversation
+* Don't Wait for Rock Bottom; Talk Through a Calm Plan While There Is Still Time to Act
+* Tairah Built Love Prevails from Lived Recovery So You Speak With a Person, Not a Script
+* Complimentary Consultation for Families in Colorado, California, and Across the Country
+* Consult, Prepare, Then a Facilitated Talk: an Invitational Path Instead of a Showdown
+* Hopeless Is a Feeling, Not a Plan; Get Help Today and Speak With Someone Who Understands
+	* Family intervention support. Speak with someone who understands. Get help today.
+* Consult, prepare, then a structured conversation. Complimentary first talk.
+* Lived experience, not a shock show. Love Prevails sits with families.
+* Don't wait for rock bottom. We travel to families nationwide.
+* You are not alone. Start with a calm conversation, not a call center.
+* Love-based, invitational help so your loved one can hear a new path.
+* Watch, then talk. Get help today with someone who understands your family.
+	
+
+
+
+
+
+Landing Page
+	https://www.loveprevailsllc.com/service-page/sober-transport-assistance
+	
+
+Short Headlines
+	Long Headlines
+	Descriptions
+	* Get Them to Treatment
+* Ride for Your Loved One
+* After They Say Yes
+* Supported Travel to Care
+* Nationwide Sober Transport
+* Get Help Today
+* Not a Random Rideshare
+* Plan Their Ride In
+* Family-Hired Transport
+* Complimentary Consult
+* Speak With Love Prevails
+* Help Getting Them There
+* Keep Their Yes Intact
+* Door to Treatment Travel
+* Colorado Sober Transport
+* California Sober Transport
+* Travel With Real Support
+* Ask About Their Ride
+* They Arrive With Support
+* Watch, Then Talk With Us
+	* When Your Loved One Says Yes to Treatment, Sober Transport Keeps That Ride Supported
+* Saying Yes Is One Step; Getting Your Loved One to a Program Is the Fragile Window After
+* This Is Family-Hired Sober Transport: You Arrange the Ride for Your Loved One
+* Plan a Supported Trip Into Care Instead of Leaving Your Loved One to a Random Rideshare
+* Nationwide Sober Transport Starts With a Complimentary Conversation, Not a Shock Ad
+* Keep Their Travel to Treatment Structured and Speak With Someone Who Understands
+* Get Help Today If Your Family Needs a Calm, Supported Ride Getting Them Into Care
+	* Sober transport your family hires. Get help today. Speak with us.
+* The ride after they say yes is fragile. Plan supported travel into treatment.
+* Not a random rideshare. Complimentary consult for sober transport.
+* You arrange the ride so your loved one arrives. Speak with someone who understands.
+* Nationwide sober transport. Start with a calm conversation about the trip.
+* Stay supported getting them to a program. Get help today with Love Prevails.
+* Watch, then talk. Ask about a supported ride getting your loved one to care.
+	
+
+
+
+
+
+Landing Page
+	https://www.loveprevailsllc.com/sober-peer-service
+	
+
+Short Headlines
+	Long Headlines
+	Descriptions
+	* Sober Companion for You
+* Support After Treatment
+* Walk the Next Chapter
+* Daily Structure, Real Help
+* Not a Facility Hard Sell
+* Get Help Today
+* Someone Beside You
+* Complimentary Consult
+* Speak With Love Prevails
+* Help After a Program
+* Stay Supported After Care
+* Colorado Companion Help
+* California Companion Help
+* Personal Support, Not Rehab
+* You Are Not Alone
+* Ask About Companion Care
+* Lived Understanding, Calm
+* Early Days, Real Company
+* Talk Through Aftercare Help
+* Watch, Then Talk With Us
+	* Leaving Treatment Is a New Chapter, Not the Finish Line; Ask About Companion Support
+* A Sober Companion Walks With You Through Daily Structure After a Program Ends
+* This Is Personal Support for You, Not a Family Hiring an Interventionist for Someone Else
+* Rebuild the Ordinary Hours With Someone Beside You Instead of a Facility Hard Sell
+* Start With a Complimentary Conversation About Companion Help After Treatment
+* No Invented Success Rates; Speak With Someone Who Understands the Next Stretch
+* Get Help Today If You Want Calm Continuity After Care, Not Another Brochure
+	* Sober companion support for you after treatment. Get help today.
+* Daily structure after a program, without a facility hard sell.
+* This is help for the person in recovery. Complimentary consult.
+* Someone beside you in the early days. Speak with someone who understands.
+* No invented success rates. Start with a calm conversation.
+* Love Prevails offers companion support after placement. Get help today.
+* Watch, then talk. Ask about walking the next chapter with real support.
+	
+
+
+
+
+
+
+
+Keywords
+	
+
+	
+
+Negative Keywords
+	* jobs
+* salary
+* career
+* hiring
+* resume
+* internship
+* certification course
+* how to become
+* training program
+* degree
+* wikipedia
+* reddit
+* tiktok
+* youtube video
+* dr phil
+* intervention tv
+* celebrity
+* netflix
+* template
+* script pdf
+* letter example
+* worksheet
+* diy
+* how to stage an intervention yourself
+* aa meeting
+* na meeting
+* al-anon meeting
+* smart recovery
+* rehab near me
+* detox near me
+* inpatient rehab
+* best rehab
+* luxury rehab
+* medicaid rehab
+* insurance covered rehab
+* free rehab
+* scholarship
+* volunteer
+* nonprofit grant
+* 501c3
+* methadone clinic
+* suboxone doctor
+* psychiatrist
+* therapist near me
+* couples counseling
+* eating disorder treatment
+* gambling addiction hotline
+* suicide hotline
+* samhsa locator
+* teen intervention
+* high school
+* college student cheap
+* uber
+* lyft
+* taxi to hospital
+* ambulance
+* nursing home transport
+* pet transport
+* airport shuttle
+* greyhound
+* cheap
+* free interventionist
+* craigslist
+* indeed
+* ziprecruiter
+* linkedin job
+* salary.com
+* what is an interventionist
+* johnson model pdf
+* arise model training
+* love first book
+* cali estes
+* addictions academy course
+* ncip exam
+* cip exam
+* legal advice
+* power of attorney
+* conservatorship
+* involuntary commitment
+* 5150
+* jail
+* prison
+* drug test kit
+* naloxone buy
+* fentanyl test strips
+* sober living near me
+* oxford house
+* halfway house
+* php iop near me
+* dual diagnosis hospital
+* veterans va rehab
+* tricare rehab
+* workers comp
+* statistics
+* pubmed
+* quizlet
+* definition
+* meaning
+* history of
+* success rate 90
+	
+
+
+
+
+
+
+
+Type
+	Details
+	Callouts
+	* Families Not Alone
+* Complimentary Consult
+* We Travel Nationwide
+* Colorado And California
+* Speak With Us Today
+* Love-Based Process
+* Sober Transport Ready
+* Aftercare Continuity
+	Structured snippets
+	Service catalog
+
+
+* Family Intervention
+* Sober Transport
+* Sober Companion
+* Aftercare Support
+* Family Services
+	Sitelinks
+	Family Intervention
+
+
+* Plan a love-based intervention
+* Speak with someone who understands
+* https://www.loveprevailsllc.com/service-page/intervention-guidance
+
+
+Sober Transport
+
+
+* Safe escort to treatment
+* We travel with your loved one
+* https://www.loveprevailsllc.com/service-page/sober-transport-assistance
+
+
+Sober Companion
+
+
+* Support after rehab at home
+* Continuity when treatment ends
+* https://www.loveprevailsllc.com/sober-peer-service
+
+
+Book A Consult
+
+
+* Complimentary first conversation
+* Start with a calm conversation
+* https://www.loveprevailsllc.com/book-online
+
+
+About Love Prevails
+
+
+* Lived experience, family-first
+* You do not go through this alone
+* https://www.loveprevailsllc.com/about
+
+
+How We Help Families
+
+
+* Intervention, transport, companion
+* Consult through aftercare support
+* https://www.loveprevailsllc.com/intervention-support
+	
+
+
+
+
+
+
+
+
+
+	Title
+	Description
+	Week 0
+	Family not-alone + family-hired transport CTA
+	Lead Families Seeking Help (Intervention and Sober Transport) with isolation relief, you/your loved one, and cover CTA. Lead People Seeking Sober Support (Companion only) with first-person help-for-me. CONTACT_US on Meta. Hold lived-experience as proof, not trauma openers.
+	Week 2
+	Love-based family plan vs family-hired travel
+	Compare invitational intervention process copy against family-hired sober-transport ride copy. No outcome rates. Do not first-person the traveler on Intervention or Transport. Companion stays recipient voice.
+	Week 4
+	Family consult vs companion continuity
+	Weight complimentary family consult (intervention/transport) against first-person after-treatment companion continuity. Keep Tairah lived-experience on family units. Do not claim current peer certification, nonprofit status, or invented success stats.

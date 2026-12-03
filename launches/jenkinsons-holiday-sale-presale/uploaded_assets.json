@@ -1,0 +1,17 @@
+{
+  "hashes": {
+    "gen_penguin_4x5": "f9b78be18ab8eb893e643d473d505b40",
+    "gen_ride_4x5": "3be12747ecda7d118097f6e68c40bae3",
+    "gen_penguin_1x1": "49ad24c8316fb0d0ae6736e2a1e67992",
+    "gen_ride_1x1": "fa58ac2c4598fd72dfdc63cfd58aaa2a",
+    "vip_penguin_4x5": "5ac3790414d51d4765c9107ab3a4a98a",
+    "vip_ride_4x5": "765738280280682f82234ac92a8b1fa9",
+    "vip_penguin_9x16": "8b1c087a7dae1a13de1d4b8f48df7b4d",
+    "vip_ride_9x16": "8d1723c8f35af9292d3ec763b22cf607"
+  },
+  "vids": {
+    "vid_4x5": "1440240651629555",
+    "vid_9x16": "2031051100905509"
+  },
+  "custom_audience_id": "52625671821514"
+}

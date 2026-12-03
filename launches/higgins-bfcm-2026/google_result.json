@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-25",
+  "login_mcc": "5671434588",
+  "customer_id": "5906213248",
+  "campaign_id": "24543955644",
+  "campaign_name": "AS | HHC | PMax | BFCM 2026",
+  "status": "PAUSED",
+  "budget_daily": "$16.44",
+  "asset_groups": [
+    {
+      "name": "Holiday Home Cleanouts",
+      "resource_name": "customers/5906213248/assetGroups/6777835818"
+    },
+    {
+      "name": "Contractor Job Sites",
+      "resource_name": "customers/5906213248/assetGroups/6777754949"
+    }
+  ]
+}

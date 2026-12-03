@@ -1002,7 +1002,7 @@ def execute_pmax(client, cid: str, camp: dict, created: dict, plan_dir: Path) ->
                 link_ops.append(link)
         res = link_svc.mutate_asset_group_assets(customer_id=cid, operations=link_ops)
         created.setdefault("asset_group_assets", []).extend(r.resource_name for r in res.results)
-        themes = [str(t).strip() for t in (group.get("search_themes") or []) if str(t).strip()]
+        themes = [str(t).strip() for t in (group.get("search_themes") or camp.get("search_themes") or []) if str(t).strip()]
         if themes:
             signal_svc = client.get_service("AssetGroupSignalService")
             signal_ops = []

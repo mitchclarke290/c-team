@@ -1,0 +1,1704 @@
+﻿Client Name: 
+	Auto Image
+	Campaign Name
+	Google: AS | AIS | PMax | RS | {Location}
+Meta: AS | AIS | Leads | RS | {Location}
+	Campaign Goal (List a specific KPI)l: 
+	Jobs completed
+	Ad Budget:
+	TBD
+	Strategy Due Date:
+	
+
+	Estimated Ad Start / End Dates:
+Ads should be launched Monday-Thursday for quality assurance.
+	
+
+	Platforms:
+	* Meta
+* Google Ads
+   * Search
+   * PMax 
+   * DGen
+   * Youtube
+* LinkedIn
+* TikTok
+* Reddit
+* Pinterest
+* LSA
+* Other: 
+	New Ad Accounts Needed?
+	* Yes
+* No
+* Other: 
+	WhatConverts Needed?
+	* Yes
+* No
+* Other: 
+	Audience Targeting Details
+	
+
+	Offer or Promo:
+	
+
+	Call to Action:
+	Learn More
+	Creative Assets (Link to Drive):
+Size References HERE.
+	https://next.frame.io/share/a6eb7f4b-7040-4da1-94ba-4b0eded3a781/view/5b910446-f122-4267-ad65-8007fbedf412
+
+
+	Lead Follow Up:
+*Note: Email/SMS Automation should be completed by an email specialist.
+	* Retargeting Ad 
+* Email Automation
+* SMS Automation
+	Any Notes or Client Requests:
+	(e.g. Must not show to past customers, must mention disclaimer, seasonal or time-sensitive factors, etc.)
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+Budget Tiers
+	Suggested Ad Spend
+	Estimated CPC
+	Estimated Clicks
+	Estimated Conversions
+	Good
+	$12,000/mo
+	$4.35
+	2758.6
+	427.9
+	Better
+	$18,000/mo
+	$4.35
+	4137.9
+	641.8
+	Best
+	$24,000/mo
+	$4.35
+	5517.2
+	855.7
+	
+
+
+
+Parameter
+	Client Description
+	Age Range
+	* 25–65+
+	Gender
+	* All
+	Income
+	* Vehicle owners across middle and high-income tiers ($60k+ HHI)
+	Geo-Targets
+	* Egg Harbor City (7mi radius around 831 W White Horse Pike), Sea Girt (7mi radius around 519 Washington Blvd), Tinton Falls (7mi radius around 101 Stavbro Ln), Brick Township (7mi radius around 10 Chambers Bridge Rd), East Brunswick (7mi radius around 437 NJ-18)
+	Interests & Behaviors
+	* Commuters, vehicle owners, automotive enthusiasts, winter weather interest, premium automotive customization
+	Exclusions
+	* Non-vehicle owners, long-distance interstate searches, commercial diesel fleet maintenance
+	Notes
+	* Full MECP-style professional installation, 3X Lock factory remote integration, 1-way & 2-way long range (up to 1 mile), smartphone app control (DroneMobile).
+	
+
+Google
+Local Winter Remote-Start Intenders
+
+
+Parameter
+	Local Winter Remote-Start Intenders
+	Age Range
+	* AGE_RANGE_25_34
+* AGE_RANGE_35_44
+* AGE_RANGE_45_54
+* AGE_RANGE_55_64
+* AGE_RANGE_65_UP
+* AGE_RANGE_UNDETERMINED
+	Gender
+	* MALE
+* FEMALE
+* UNDETERMINED
+	Income
+	* Top 10%
+* 11–20%
+* 21–30%
+* 31–40%
+* 41–50%
+* Lower 50%
+* Undetermined
+	Geo-Targets
+	* 7-mile radius around Auto Image locations (Egg Harbor City 08215, Sea Girt 08750, Tinton Falls 07724, Brick Township 08723, East Brunswick 08816)
+	Interests & Behaviors
+	* Auto Parts & Accessories
+* Motor Vehicles
+* Vehicle Maintenance & Repair
+* Automotive Enthusiasts
+	Custom Audiences
+	* Auto Image website visitors (past 90 days)
+* Quote request page visitors
+	Exclusions
+	* Public Transportation
+	Search History Seed
+	* remote car starter installation
+* remote start installers near me
+* car remote starter new jersey
+* compustar remote starter dealers
+* dronemobile app remote start
+* smartphone remote car starter
+* push to start remote starter
+* factory key fob remote start
+* remote start egg harbor city
+* remote start sea girt nj
+* remote start tinton falls
+* remote car starter cost installed
+* best remote car starter for winter
+* warm car remote start nj
+* car electronics installer near me
+* auto image remote start
+* 2 way remote starter with confirmation
+* 1 mile range remote car starter
+* remote start for subaru nj
+* remote start for toyota rav4
+* remote start for jeep wrangler
+* remote start for honda crv
+* remote start for ford f150
+* keyless remote car starter
+* defrost windows remote start
+* professional remote car installation
+* aftermarket remote car starter nj
+* remote starter installation shop
+* winter car accessories new jersey
+* remote start key fob replacement
+* car pre heater remote start
+* vehicle remote starter installation monmouth county
+* vehicle remote starter atlantic county
+* compustar pro installer nj
+* drone mobile remote starter installer
+* heated seats remote start activation
+* winter morning car defrost starter
+* car starter installation specials
+* certified remote start technicians
+* remote start for push button start cars
+* remote start for key turn ignition
+* remote start without carrying second key fob
+* 3x lock remote start factory remote
+* remote car starter quotes online
+* auto image egg harbor remote start
+* auto image sea girt remote start
+* auto image tinton falls remote start
+* car electrical accessories nj
+* remote engine starter installation
+* winter prep remote start appointment
+* car remote start holiday gift
+* remote starter for cold weather nj
+* reliable remote car starter installers
+	Browsing History Seed
+	* https://www.compustar.com/
+* https://www.dronemobile.com/
+* https://www.viper.com/
+* https://www.bestbuy.com/site/services/car-electronics-professional-installation/pcmcat59600050005.c
+* https://www.crutchfield.com/S-car/remote-start.html
+* https://www.cartoys.com/
+* https://soundwaves.com/
+* https://www.idatalink.com/
+* https://www.voxxintl.com/
+* https://www.directed.com/
+* https://www.remotestart.com/
+* https://www.weathertech.com/
+* https://www.kbb.com/
+* https://www.edmunds.com/
+* https://www.caranddriver.com/
+* https://www.motortrend.com/
+* https://www.autotrader.com/
+* https://www.cars.com/
+* https://www.subaru.com/
+* https://www.toyota.com/
+* https://www.ford.com/
+* https://www.jeep.com/
+* https://www.chevrolet.com/
+* https://www.honda.com/
+* https://www.nissanusa.com/
+* https://www.hyundaiusa.com/
+* https://www.kia.com/
+	
+
+Meta
+Local Winter Remote-Start Intenders
+
+
+Parameter
+	Local Winter Remote-Start Intenders
+	Age Range
+	* 25–65+
+	Gender
+	* All
+	Income
+	* All
+	Geo-Targets
+	* 7-mile radius around Auto Image locations (Egg Harbor City 08215, Sea Girt 08750, Tinton Falls 07724, Brick Township 08723, East Brunswick 08816)
+	Interests & Behaviors
+	* Commuting
+* Car accessories
+* Vehicles
+* Auto detailing
+* Winter weather
+* Automotive aftermarket
+	Custom Audiences
+	* Website visitors past 90 days
+* Remote start service page viewers
+* Engaged social leads past 60 days
+	Exclusions
+	* Public transit commuters
+* Unemployed
+	
+
+
+
+
+
+
+
+
+
+Landing Page
+	https://www.autoimage.com/remote-start/
+	
+
+Primary texts
+	Headlines
+	Descriptions
+	* Never freeze in your car on winter mornings again. Auto Image installs professional remote car starters right here in Egg Harbor City so you can step into a warm, fully defrosted vehicle.
+* Start your engine, turn on heated seats, and clear icy windshields from the warmth of your home. Serving Egg Harbor City drivers with professional remote starter installation since 1987.
+* Tired of scraping ice before work? Control your vehicle from your factory key fob or smartphone. Visit Auto Image in Egg Harbor City for clean, factory-grade remote start installs.
+* Cold New Jersey mornings are right around the corner. Get your vehicle winter-ready at Auto Image in Egg Harbor City with long-range Compustar and DroneMobile remote starters.
+* Enjoy the luxury of a pre-warmed cabin and defrosted windows every single morning. Professional remote car starter installation available now at Auto Image in Egg Harbor City.
+* Keep your existing key fob or start your vehicle from virtually anywhere using your phone. Quality remote start systems installed by certified technicians in Egg Harbor City.
+* Upgrade your commute this winter with Auto Image in Egg Harbor City. Fast, professional remote starter installation tailored specifically to your vehicle's make and model.
+	* Warm Car Every Winter Morning
+* Egg Harbor City Remote Starts
+* Defrost Your Car From Inside
+* Start Your Car From Your Phone
+* Pro Remote Start Installs NJ
+* Factory Key Fob Integration
+* Beat Freezing NJ Commutes
+	* Warm vehicle every cold morning.
+* Egg Harbor City pro installers.
+* Defrost windows from indoors.
+* Start car from your smartphone.
+* Factory key fob 3X lock start.
+* Serving NJ drivers since 1987.
+* Book your installation today.
+	
+
+
+
+
+
+
+
+Landing Page
+	https://www.autoimage.com/remote-start/
+	
+
+Primary texts
+	Headlines
+	Descriptions
+	* Never freeze in your car on winter mornings again. Auto Image installs professional remote car starters right here in Sea Girt so you can step into a warm, fully defrosted vehicle.
+* Start your engine, turn on heated seats, and clear icy windshields from the warmth of your home. Serving Sea Girt and Jersey Shore drivers with professional installation since 1987.
+* Tired of scraping ice before work? Control your vehicle from your factory key fob or smartphone. Visit Auto Image in Sea Girt for clean, factory-grade remote start installs.
+* Cold coastal New Jersey mornings are right around the corner. Get your vehicle winter-ready at Auto Image in Sea Girt with long-range Compustar and DroneMobile remote starters.
+* Enjoy the luxury of a pre-warmed cabin and defrosted windows every single morning. Professional remote car starter installation available now at Auto Image in Sea Girt.
+* Keep your existing key fob or start your vehicle from virtually anywhere using your phone. Quality remote start systems installed by certified technicians in Sea Girt.
+* Upgrade your commute this winter with Auto Image in Sea Girt. Fast, professional remote starter installation tailored specifically to your vehicle's make and model.
+	* Warm Car Every Winter Morning
+* Sea Girt Remote Car Starters
+* Defrost Your Car From Inside
+* Start Your Car From Your Phone
+* Pro Remote Start Installs NJ
+* Factory Key Fob Integration
+* Beat Freezing Shore Commutes
+	* Warm vehicle every cold morning.
+* Sea Girt professional install.
+* Defrost windows from indoors.
+* Start car from your smartphone.
+* Factory key fob 3X lock start.
+* Serving NJ drivers since 1987.
+* Book your installation today.
+	
+
+
+
+
+
+
+
+Landing Page
+	https://www.autoimage.com/remote-start/
+	
+
+Primary texts
+	Headlines
+	Descriptions
+	* Never freeze in your car on winter mornings again. Auto Image installs professional remote car starters right here in Tinton Falls so you can step into a warm, fully defrosted vehicle.
+* Start your engine, turn on heated seats, and clear icy windshields from the warmth of your home. Serving Tinton Falls and Monmouth County drivers with pro installs since 1987.
+* Tired of scraping ice before work? Control your vehicle from your factory key fob or smartphone. Visit Auto Image in Tinton Falls for clean, factory-grade remote start installs.
+* Cold Monmouth County mornings are right around the corner. Get your vehicle winter-ready at Auto Image in Tinton Falls with long-range Compustar and DroneMobile remote starters.
+* Enjoy the luxury of a pre-warmed cabin and defrosted windows every single morning. Professional remote car starter installation available now at Auto Image in Tinton Falls.
+* Keep your existing key fob or start your vehicle from virtually anywhere using your phone. Quality remote start systems installed by certified technicians in Tinton Falls.
+* Upgrade your commute this winter with Auto Image in Tinton Falls. Fast, professional remote starter installation tailored specifically to your vehicle's make and model.
+	* Warm Car Every Winter Morning
+* Tinton Falls Remote Starters
+* Defrost Your Car From Inside
+* Start Your Car From Your Phone
+* Pro Remote Start Installs NJ
+* Factory Key Fob Integration
+* Beat Freezing NJ Commutes
+	* Warm vehicle every cold morning.
+* Tinton Falls pro installers.
+* Defrost windows from indoors.
+* Start car from your smartphone.
+* Factory key fob 3X lock start.
+* Serving NJ drivers since 1987.
+* Book your installation today.
+	
+
+
+
+Landing Page
+	https://www.autoimage.com/remote-start/
+	
+
+Primary texts
+	Headlines
+	Descriptions
+	* Never freeze in your car on winter mornings again. Auto Image installs professional remote car starters right here in Brick Township so you can step into a warm, fully defrosted vehicle.
+* Start your engine, turn on heated seats, and clear icy windshields from the warmth of your home. Serving Brick Township and Ocean County drivers with professional installation since 1987.
+* Tired of scraping ice before work? Control your vehicle from your factory key fob or smartphone. Visit Auto Image in Brick Township for clean, factory-grade remote start installs.
+* Cold New Jersey mornings are right around the corner. Get your vehicle winter-ready at Auto Image in Brick Township with long-range Compustar and DroneMobile remote starters.
+* Enjoy the luxury of a pre-warmed cabin and defrosted windows every single morning. Professional remote car starter installation available now at Auto Image in Brick Township.
+* Keep your existing key fob or start your vehicle from virtually anywhere using your phone. Quality remote start systems installed by certified technicians in Brick Township.
+* Upgrade your commute this winter with Auto Image in Brick Township. Fast, professional remote starter installation tailored specifically to your vehicle's make and model.
+	* Warm Car Every Winter Morning
+* Brick Township Remote Starters
+* Defrost Your Car From Inside
+* Start Your Car From Your Phone
+* Pro Remote Start Installs NJ
+* Factory Key Fob Integration
+* Beat Freezing NJ Commutes
+	* Warm vehicle every cold morning.
+* Brick Township pro installers.
+* Defrost windows from indoors.
+* Start car from your smartphone.
+* Factory key fob 3X lock start.
+* Serving NJ drivers since 1987.
+* Book your installation today.
+	
+
+
+
+Landing Page
+	https://www.autoimage.com/remote-start/
+	
+
+Primary texts
+	Headlines
+	Descriptions
+	* Never freeze in your car on winter mornings again. Auto Image installs professional remote car starters right here in East Brunswick so you can step into a warm, fully defrosted vehicle.
+* Start your engine, turn on heated seats, and clear icy windshields from the warmth of your home. Serving East Brunswick and Middlesex County drivers with professional installation since 1987.
+* Tired of scraping ice before work? Control your vehicle from your factory key fob or smartphone. Visit Auto Image in East Brunswick for clean, factory-grade remote start installs.
+* Cold New Jersey mornings are right around the corner. Get your vehicle winter-ready at Auto Image in East Brunswick with long-range Compustar and DroneMobile remote starters.
+* Enjoy the luxury of a pre-warmed cabin and defrosted windows every single morning. Professional remote car starter installation available now at Auto Image in East Brunswick.
+* Keep your existing key fob or start your vehicle from virtually anywhere using your phone. Quality remote start systems installed by certified technicians in East Brunswick.
+* Upgrade your commute this winter with Auto Image in East Brunswick. Fast, professional remote starter installation tailored specifically to your vehicle's make and model.
+	* Warm Car Every Winter Morning
+* East Brunswick Remote Starters
+* Defrost Your Car From Inside
+* Start Your Car From Your Phone
+* Pro Remote Start Installs NJ
+* Factory Key Fob Integration
+* Beat Freezing NJ Commutes
+	* Warm vehicle every cold morning.
+* East Brunswick pro installers.
+* Defrost windows from indoors.
+* Start car from your smartphone.
+* Factory key fob 3X lock start.
+* Serving NJ drivers since 1987.
+* Book your installation today.
+	
+
+
+
+Landing Page
+	https://www.autoimage.com/remote-start/
+	
+
+Short Headlines
+	Long Headlines
+	Descriptions
+	* Remote Start Brick Township
+* Warm Car Every Morning
+* Step Into A Warm Car
+* Defrost Your Car Early
+* Start Car From Your Phone
+* Pro Remote Start Installs
+* Auto Image Remote Start
+* Factory Key Fob Start
+* DroneMobile Remote Starts
+* Compustar Remote Starters
+* Long Range Remote Starts
+* Push To Start Compatible
+* 2-Way Remote Confirmation
+* Serving NJ Since 1987
+* Clean Factory-Grade Wiring
+* Winter Ready Remote Starts
+* Beat The Freezing Cold
+* Defrost Icy Windshields
+* Local Certified Techs
+* Get A Quick Online Quote
+	* Professional Remote Car Starter Installation Services in Brick Township New Jersey
+* Step Into a Pre-Warmed Defrosted Vehicle Every Single Freezing Winter Morning in NJ
+* Control Your Engine and Cabin Heating Seamlessly from Your Factory Remote or Phone
+* Auto Image Delivers Factory-Grade Remote Starter Installations Across New Jersey Shops
+* Never Scrape Ice or Sit in a Freezing Vehicle Again on Cold Morning Commutes in NJ
+* Experienced Automotive Electronics Technicians Serving New Jersey Drivers Since 1987
+* Upgrade Your Daily Commute With Reliable Compustar and Dronemobile Remote Start Systems
+	* Professional remote car starter installation in Brick Township. Pre-warm your vehicle dail
+* Defrost icy windows and warm your cabin from inside your home. Book an install today.
+* Factory key fob integration and smartphone control with long-range Compustar systems.
+* Expert automotive electronics technicians serving New Jersey vehicle owners since 1987.
+* Clean, professional installation without cutting factory wires or causing battery drain.
+* Step into a warm car every winter morning with reliable push-button or key-turn start.
+* Serving vehicle owners across Ocean County with top-rated remote car starters.
+	
+
+Search Themes
+	* remote car starter installation
+* remote start installers near me
+* compustar remote starter dealers
+* dronemobile smartphone remote start
+* 2 way remote start systems
+* car remote start installation cost
+* push to start remote starters
+* factory key fob remote start
+* winter car remote starter
+* remote start egg harbor city nj
+* remote start sea girt nj
+* remote start tinton falls nj
+* best remote car starters new jersey
+* automotive accessories installer
+* car heater pre warm remote start
+* auto image remote start
+* aftermarket remote car starter
+* remote engine starter installation
+* remote start with heated seats
+* defrost windows remote car starter
+* 1 mile range remote starter
+* smartphone app car starter
+* keyless remote start system
+* remote starter installation shop
+* professional remote car starter
+* remote start for subaru
+* remote start for toyota rav4
+* remote start for jeep wrangler
+* remote start for honda crv
+* remote start for ford f150
+* remote start for chevy silverado
+* remote start for hyundai tucson
+* remote start for nissan rogue
+* car pre heating remote start
+* winter automotive accessories nj
+* remote start appointment booking
+* certified remote start technicians
+* remote starter quotes online
+* 3x lock remote start factory fob
+* reliable car remote starter
+* cold weather car starter install
+* monmouth county remote car starter
+* atlantic county remote starter
+* jersey shore remote car start
+* auto image egg harbor remote start
+* auto image sea girt remote start
+* auto image tinton falls remote start
+* compustar pro remote starter
+* dronemobile lte car starter
+* winter readiness car accessories
+	
+
+Negative Keywords
+	* diy
+* how to
+* tutorial
+* youtube
+* wiring diagram
+* free
+* cheap
+* salvage
+* used
+* craigslist
+* ebay
+* amazon
+* troubleshooting
+* fuse diagram
+* programming guide
+* bypass module hack
+* manual transmission bypass
+* remote start not working
+* battery drain problem
+* key fob replacement battery
+* honda factory recall
+* toyota factory recall
+* ford remote start recall
+* chevy key programming
+* autozone
+* advance auto parts
+* pep boys
+* walmart
+* best buy geek squad job
+* careers
+* jobs
+* hiring
+* salary
+* installer employment
+* apprenticeship
+* certification class
+* wholesale distributors
+* direct from china
+* alibaba
+* aliexpress
+* temu remote starter
+* scam
+* lawsuit
+* complaints
+* bbb rating
+* stolen vehicle recovery
+* gps tracker spouse
+* mechanic school
+* trade school automotive
+* car detailing supplies
+* car audio competition
+* remote start repair shop
+* broken key fob
+* lost key fob locksmith
+* mobile locksmith nj
+* car keys made near me
+* cheap remote starter kit
+* open source remote start
+* arduino remote starter
+* raspberry pi remote car
+* motorcycle remote start
+* boat remote starter
+* diesel glow plug timer
+* remote starter for lawn mower
+* tractor remote start
+* golf cart starter
+* remote control toy car
+* rc car remote starter
+* remote control airplane
+* starter motor replacement
+* alternator replacement
+* dead car battery jump
+* towing service nj
+* roadside assistance aaa
+* car wash coupon
+* oil change specials
+* brake pads replacement
+* tire rotation cost
+* muffler repair shop
+* transmission rebuild
+* engine swap cost
+* used auto parts junkyard
+* pull a part nj
+* pick and pull south jersey
+* car insurance quotes
+* auto title loans
+* drivers ed school
+* dmv new jersey appointments
+* nj vehicle inspection station
+* traffic ticket lawyer
+* remote desktop software
+* remote work from home
+* remote executive assistant
+* remote jobs nj
+* remote starter remote app free
+* universal remote tv app
+* smart tv remote
+* garage door opener app
+* remote control blinds
+* drone mobile app login
+	
+
+
+
+
+
+
+
+
+
+Landing Page
+	https://www.autoimage.com/remote-start/
+	
+
+Short Headlines
+	Long Headlines
+	Descriptions
+	* Remote Start Egg Harbor City
+* Warm Car Every Morning
+* Step Into A Warm Car
+* Defrost Your Car Early
+* Start Car From Your Phone
+* Pro Remote Start Installs
+* Auto Image Remote Start
+* Factory Key Fob Start
+* DroneMobile Remote Starts
+* Compustar Remote Starters
+* Long Range Remote Starts
+* Push To Start Compatible
+* 2-Way Remote Confirmation
+* Serving NJ Since 1987
+* Clean Factory-Grade Wiring
+* Winter Ready Remote Starts
+* Beat The Freezing Cold
+* Defrost Icy Windshields
+* Local Certified Techs
+* Get A Quick Online Quote
+	* Professional Remote Car Starter Installation Services in Egg Harbor City New Jersey
+* Step Into a Pre-Warmed Defrosted Vehicle Every Single Freezing Winter Morning in NJ
+* Control Your Engine and Cabin Heating Seamlessly from Your Factory Remote or Phone
+* Auto Image Delivers Factory-Grade Remote Starter Installations Across New Jersey Shops
+* Never Scrape Ice or Sit in a Freezing Vehicle Again on Cold Morning Commutes in NJ
+* Experienced Automotive Electronics Technicians Serving New Jersey Drivers Since 1987
+* Upgrade Your Daily Commute With Reliable Compustar and Dronemobile Remote Start Systems
+	* Professional remote car starter installation in Egg Harbor City. Pre-warm your vehicle dai
+* Defrost icy windows and warm your cabin from inside your home. Book an install today.
+* Factory key fob integration and smartphone control with long-range Compustar systems.
+* Expert automotive electronics technicians serving New Jersey vehicle owners since 1987.
+* Clean, professional installation without cutting factory wires or causing battery drain.
+* Step into a warm car every winter morning with reliable push-button or key-turn start.
+* Serving vehicle owners across Atlantic County with top-rated remote car starters.
+	
+
+Search Themes
+	* remote car starter installation
+* remote start installers near me
+* compustar remote starter dealers
+* dronemobile smartphone remote start
+* 2 way remote start systems
+* car remote start installation cost
+* push to start remote starters
+* factory key fob remote start
+* winter car remote starter
+* remote start egg harbor city nj
+* remote start sea girt nj
+* remote start tinton falls nj
+* best remote car starters new jersey
+* automotive accessories installer
+* car heater pre warm remote start
+* auto image remote start
+* aftermarket remote car starter
+* remote engine starter installation
+* remote start with heated seats
+* defrost windows remote car starter
+* 1 mile range remote starter
+* smartphone app car starter
+* keyless remote start system
+* remote starter installation shop
+* professional remote car starter
+* remote start for subaru
+* remote start for toyota rav4
+* remote start for jeep wrangler
+* remote start for honda crv
+* remote start for ford f150
+* remote start for chevy silverado
+* remote start for hyundai tucson
+* remote start for nissan rogue
+* car pre heating remote start
+* winter automotive accessories nj
+* remote start appointment booking
+* certified remote start technicians
+* remote starter quotes online
+* 3x lock remote start factory fob
+* reliable car remote starter
+* cold weather car starter install
+* monmouth county remote car starter
+* atlantic county remote starter
+* jersey shore remote car start
+* auto image egg harbor remote start
+* auto image sea girt remote start
+* auto image tinton falls remote start
+* compustar pro remote starter
+* dronemobile lte car starter
+* winter readiness car accessories
+	
+
+Negative Keywords
+	* diy
+* how to
+* tutorial
+* youtube
+* wiring diagram
+* free
+* cheap
+* salvage
+* used
+* craigslist
+* ebay
+* amazon
+* troubleshooting
+* fuse diagram
+* programming guide
+* bypass module hack
+* manual transmission bypass
+* remote start not working
+* battery drain problem
+* key fob replacement battery
+* honda factory recall
+* toyota factory recall
+* ford remote start recall
+* chevy key programming
+* autozone
+* advance auto parts
+* pep boys
+* walmart
+* best buy geek squad job
+* careers
+* jobs
+* hiring
+* salary
+* installer employment
+* apprenticeship
+* certification class
+* wholesale distributors
+* direct from china
+* alibaba
+* aliexpress
+* temu remote starter
+* scam
+* lawsuit
+* complaints
+* bbb rating
+* stolen vehicle recovery
+* gps tracker spouse
+* mechanic school
+* trade school automotive
+* car detailing supplies
+* car audio competition
+* remote start repair shop
+* broken key fob
+* lost key fob locksmith
+* mobile locksmith nj
+* car keys made near me
+* cheap remote starter kit
+* open source remote start
+* arduino remote starter
+* raspberry pi remote car
+* motorcycle remote start
+* boat remote starter
+* diesel glow plug timer
+* remote starter for lawn mower
+* tractor remote start
+* golf cart starter
+* remote control toy car
+* rc car remote starter
+* remote control airplane
+* starter motor replacement
+* alternator replacement
+* dead car battery jump
+* towing service nj
+* roadside assistance aaa
+* car wash coupon
+* oil change specials
+* brake pads replacement
+* tire rotation cost
+* muffler repair shop
+* transmission rebuild
+* engine swap cost
+* used auto parts junkyard
+* pull a part nj
+* pick and pull south jersey
+* car insurance quotes
+* auto title loans
+* drivers ed school
+* dmv new jersey appointments
+* nj vehicle inspection station
+* traffic ticket lawyer
+* remote desktop software
+* remote work from home
+* remote executive assistant
+* remote jobs nj
+* remote starter remote app free
+* universal remote tv app
+* smart tv remote
+* garage door opener app
+* remote control blinds
+* drone mobile app login
+	
+
+
+
+
+
+
+
+
+
+
+
+Landing Page
+	https://www.autoimage.com/remote-start/
+	
+
+Short Headlines
+	Long Headlines
+	Descriptions
+	* Remote Start Sea Girt
+* Warm Car Every Morning
+* Step Into A Warm Car
+* Defrost Your Car Early
+* Start Car From Your Phone
+* Pro Remote Start Installs
+* Auto Image Remote Start
+* Factory Key Fob Start
+* DroneMobile Remote Starts
+* Compustar Remote Starters
+* Long Range Remote Starts
+* Push To Start Compatible
+* 2-Way Remote Confirmation
+* Serving NJ Since 1987
+* Clean Factory-Grade Wiring
+* Winter Ready Remote Starts
+* Beat The Freezing Cold
+* Defrost Icy Windshields
+* Local Certified Techs
+* Get A Quick Online Quote
+	* Professional Remote Car Starter Installation Services in Sea Girt New Jersey
+* Step Into a Pre-Warmed Defrosted Vehicle Every Single Freezing Winter Morning in NJ
+* Control Your Engine and Cabin Heating Seamlessly from Your Factory Remote or Phone
+* Auto Image Delivers Factory-Grade Remote Starter Installations Across New Jersey Shops
+* Never Scrape Ice or Sit in a Freezing Vehicle Again on Cold Morning Commutes in NJ
+* Experienced Automotive Electronics Technicians Serving New Jersey Drivers Since 1987
+* Upgrade Your Daily Commute With Reliable Compustar and Dronemobile Remote Start Systems
+	* Professional remote car starter installation in Sea Girt. Pre-warm your vehicle daily.
+* Defrost icy windows and warm your cabin from inside your home. Book an install today.
+* Factory key fob integration and smartphone control with long-range Compustar systems.
+* Expert automotive electronics technicians serving New Jersey vehicle owners since 1987.
+* Clean, professional installation without cutting factory wires or causing battery drain.
+* Step into a warm car every winter morning with reliable push-button or key-turn start.
+* Serving vehicle owners across South Monmouth County with top-rated remote car starters.
+	
+
+Search Themes
+	* remote car starter installation
+* remote start installers near me
+* compustar remote starter dealers
+* dronemobile smartphone remote start
+* 2 way remote start systems
+* car remote start installation cost
+* push to start remote starters
+* factory key fob remote start
+* winter car remote starter
+* remote start egg harbor city nj
+* remote start sea girt nj
+* remote start tinton falls nj
+* best remote car starters new jersey
+* automotive accessories installer
+* car heater pre warm remote start
+* auto image remote start
+* aftermarket remote car starter
+* remote engine starter installation
+* remote start with heated seats
+* defrost windows remote car starter
+* 1 mile range remote starter
+* smartphone app car starter
+* keyless remote start system
+* remote starter installation shop
+* professional remote car starter
+* remote start for subaru
+* remote start for toyota rav4
+* remote start for jeep wrangler
+* remote start for honda crv
+* remote start for ford f150
+* remote start for chevy silverado
+* remote start for hyundai tucson
+* remote start for nissan rogue
+* car pre heating remote start
+* winter automotive accessories nj
+* remote start appointment booking
+* certified remote start technicians
+* remote starter quotes online
+* 3x lock remote start factory fob
+* reliable car remote starter
+* cold weather car starter install
+* monmouth county remote car starter
+* atlantic county remote starter
+* jersey shore remote car start
+* auto image egg harbor remote start
+* auto image sea girt remote start
+* auto image tinton falls remote start
+* compustar pro remote starter
+* dronemobile lte car starter
+* winter readiness car accessories
+	
+
+Negative Keywords
+	* diy
+* how to
+* tutorial
+* youtube
+* wiring diagram
+* free
+* cheap
+* salvage
+* used
+* craigslist
+* ebay
+* amazon
+* troubleshooting
+* fuse diagram
+* programming guide
+* bypass module hack
+* manual transmission bypass
+* remote start not working
+* battery drain problem
+* key fob replacement battery
+* honda factory recall
+* toyota factory recall
+* ford remote start recall
+* chevy key programming
+* autozone
+* advance auto parts
+* pep boys
+* walmart
+* best buy geek squad job
+* careers
+* jobs
+* hiring
+* salary
+* installer employment
+* apprenticeship
+* certification class
+* wholesale distributors
+* direct from china
+* alibaba
+* aliexpress
+* temu remote starter
+* scam
+* lawsuit
+* complaints
+* bbb rating
+* stolen vehicle recovery
+* gps tracker spouse
+* mechanic school
+* trade school automotive
+* car detailing supplies
+* car audio competition
+* remote start repair shop
+* broken key fob
+* lost key fob locksmith
+* mobile locksmith nj
+* car keys made near me
+* cheap remote starter kit
+* open source remote start
+* arduino remote starter
+* raspberry pi remote car
+* motorcycle remote start
+* boat remote starter
+* diesel glow plug timer
+* remote starter for lawn mower
+* tractor remote start
+* golf cart starter
+* remote control toy car
+* rc car remote starter
+* remote control airplane
+* starter motor replacement
+* alternator replacement
+* dead car battery jump
+* towing service nj
+* roadside assistance aaa
+* car wash coupon
+* oil change specials
+* brake pads replacement
+* tire rotation cost
+* muffler repair shop
+* transmission rebuild
+* engine swap cost
+* used auto parts junkyard
+* pull a part nj
+* pick and pull south jersey
+* car insurance quotes
+* auto title loans
+* drivers ed school
+* dmv new jersey appointments
+* nj vehicle inspection station
+* traffic ticket lawyer
+* remote desktop software
+* remote work from home
+* remote executive assistant
+* remote jobs nj
+* remote starter remote app free
+* universal remote tv app
+* smart tv remote
+* garage door opener app
+* remote control blinds
+* drone mobile app login
+	
+
+
+
+
+
+
+
+
+
+Landing Page
+	https://www.autoimage.com/remote-start/
+	
+
+Short Headlines
+	Long Headlines
+	Descriptions
+	* Remote Start Tinton Falls
+* Warm Car Every Morning
+* Step Into A Warm Car
+* Defrost Your Car Early
+* Start Car From Your Phone
+* Pro Remote Start Installs
+* Auto Image Remote Start
+* Factory Key Fob Start
+* DroneMobile Remote Starts
+* Compustar Remote Starters
+* Long Range Remote Starts
+* Push To Start Compatible
+* 2-Way Remote Confirmation
+* Serving NJ Since 1987
+* Clean Factory-Grade Wiring
+* Winter Ready Remote Starts
+* Beat The Freezing Cold
+* Defrost Icy Windshields
+* Local Certified Techs
+* Get A Quick Online Quote
+	* Professional Remote Car Starter Installation Services in Tinton Falls New Jersey
+* Step Into a Pre-Warmed Defrosted Vehicle Every Single Freezing Winter Morning in NJ
+* Control Your Engine and Cabin Heating Seamlessly from Your Factory Remote or Phone
+* Auto Image Delivers Factory-Grade Remote Starter Installations Across New Jersey Shops
+* Never Scrape Ice or Sit in a Freezing Vehicle Again on Cold Morning Commutes in NJ
+* Experienced Automotive Electronics Technicians Serving New Jersey Drivers Since 1987
+* Upgrade Your Daily Commute With Reliable Compustar and Dronemobile Remote Start Systems
+	* Professional remote car starter installation in Tinton Falls. Pre-warm your vehicle daily.
+* Defrost icy windows and warm your cabin from inside your home. Book an install today.
+* Factory key fob integration and smartphone control with long-range Compustar systems.
+* Expert automotive electronics technicians serving New Jersey vehicle owners since 1987.
+* Clean, professional installation without cutting factory wires or causing battery drain.
+* Step into a warm car every winter morning with reliable push-button or key-turn start.
+* Serving vehicle owners across Central Monmouth County with top-rated remote car starters.
+	
+
+Search Themes
+	* remote car starter installation
+* remote start installers near me
+* compustar remote starter dealers
+* dronemobile smartphone remote start
+* 2 way remote start systems
+* car remote start installation cost
+* push to start remote starters
+* factory key fob remote start
+* winter car remote starter
+* remote start egg harbor city nj
+* remote start sea girt nj
+* remote start tinton falls nj
+* best remote car starters new jersey
+* automotive accessories installer
+* car heater pre warm remote start
+* auto image remote start
+* aftermarket remote car starter
+* remote engine starter installation
+* remote start with heated seats
+* defrost windows remote car starter
+* 1 mile range remote starter
+* smartphone app car starter
+* keyless remote start system
+* remote starter installation shop
+* professional remote car starter
+* remote start for subaru
+* remote start for toyota rav4
+* remote start for jeep wrangler
+* remote start for honda crv
+* remote start for ford f150
+* remote start for chevy silverado
+* remote start for hyundai tucson
+* remote start for nissan rogue
+* car pre heating remote start
+* winter automotive accessories nj
+* remote start appointment booking
+* certified remote start technicians
+* remote starter quotes online
+* 3x lock remote start factory fob
+* reliable car remote starter
+* cold weather car starter install
+* monmouth county remote car starter
+* atlantic county remote starter
+* jersey shore remote car start
+* auto image egg harbor remote start
+* auto image sea girt remote start
+* auto image tinton falls remote start
+* compustar pro remote starter
+* dronemobile lte car starter
+* winter readiness car accessories
+	
+
+Negative Keywords
+	* diy
+* how to
+* tutorial
+* youtube
+* wiring diagram
+* free
+* cheap
+* salvage
+* used
+* craigslist
+* ebay
+* amazon
+* troubleshooting
+* fuse diagram
+* programming guide
+* bypass module hack
+* manual transmission bypass
+* remote start not working
+* battery drain problem
+* key fob replacement battery
+* honda factory recall
+* toyota factory recall
+* ford remote start recall
+* chevy key programming
+* autozone
+* advance auto parts
+* pep boys
+* walmart
+* best buy geek squad job
+* careers
+* jobs
+* hiring
+* salary
+* installer employment
+* apprenticeship
+* certification class
+* wholesale distributors
+* direct from china
+* alibaba
+* aliexpress
+* temu remote starter
+* scam
+* lawsuit
+* complaints
+* bbb rating
+* stolen vehicle recovery
+* gps tracker spouse
+* mechanic school
+* trade school automotive
+* car detailing supplies
+* car audio competition
+* remote start repair shop
+* broken key fob
+* lost key fob locksmith
+* mobile locksmith nj
+* car keys made near me
+* cheap remote starter kit
+* open source remote start
+* arduino remote starter
+* raspberry pi remote car
+* motorcycle remote start
+* boat remote starter
+* diesel glow plug timer
+* remote starter for lawn mower
+* tractor remote start
+* golf cart starter
+* remote control toy car
+* rc car remote starter
+* remote control airplane
+* starter motor replacement
+* alternator replacement
+* dead car battery jump
+* towing service nj
+* roadside assistance aaa
+* car wash coupon
+* oil change specials
+* brake pads replacement
+* tire rotation cost
+* muffler repair shop
+* transmission rebuild
+* engine swap cost
+* used auto parts junkyard
+* pull a part nj
+* pick and pull south jersey
+* car insurance quotes
+* auto title loans
+* drivers ed school
+* dmv new jersey appointments
+* nj vehicle inspection station
+* traffic ticket lawyer
+* remote desktop software
+* remote work from home
+* remote executive assistant
+* remote jobs nj
+* remote starter remote app free
+* universal remote tv app
+* smart tv remote
+* garage door opener app
+* remote control blinds
+* drone mobile app login
+	
+
+
+
+Landing Page
+	https://www.autoimage.com/remote-start/
+	
+
+Short Headlines
+	Long Headlines
+	Descriptions
+	* Remote Start East Brunswick
+* Warm Car Every Morning
+* Step Into A Warm Car
+* Defrost Your Car Early
+* Start Car From Your Phone
+* Pro Remote Start Installs
+* Auto Image Remote Start
+* Factory Key Fob Start
+* DroneMobile Remote Starts
+* Compustar Remote Starters
+* Long Range Remote Starts
+* Push To Start Compatible
+* 2-Way Remote Confirmation
+* Serving NJ Since 1987
+* Clean Factory-Grade Wiring
+* Winter Ready Remote Starts
+* Beat The Freezing Cold
+* Defrost Icy Windshields
+* Local Certified Techs
+* Get A Quick Online Quote
+	* Professional Remote Car Starter Installation Services in East Brunswick New Jersey
+* Step Into a Pre-Warmed Defrosted Vehicle Every Single Freezing Winter Morning in NJ
+* Control Your Engine and Cabin Heating Seamlessly from Your Factory Remote or Phone
+* Auto Image Delivers Factory-Grade Remote Starter Installations Across New Jersey Shops
+* Never Scrape Ice or Sit in a Freezing Vehicle Again on Cold Morning Commutes in NJ
+* Experienced Automotive Electronics Technicians Serving New Jersey Drivers Since 1987
+* Upgrade Your Daily Commute With Reliable Compustar and Dronemobile Remote Start Systems
+	* Professional remote car starter installation in East Brunswick. Pre-warm your vehicle dail
+* Defrost icy windows and warm your cabin from inside your home. Book an install today.
+* Factory key fob integration and smartphone control with long-range Compustar systems.
+* Expert automotive electronics technicians serving New Jersey vehicle owners since 1987.
+* Clean, professional installation without cutting factory wires or causing battery drain.
+* Step into a warm car every winter morning with reliable push-button or key-turn start.
+* Serving vehicle owners across Middlesex County with top-rated remote car starters.
+	
+
+Search Themes
+	* remote car starter installation
+* remote start installers near me
+* compustar remote starter dealers
+* dronemobile smartphone remote start
+* 2 way remote start systems
+* car remote start installation cost
+* push to start remote starters
+* factory key fob remote start
+* winter car remote starter
+* remote start egg harbor city nj
+* remote start sea girt nj
+* remote start tinton falls nj
+* best remote car starters new jersey
+* automotive accessories installer
+* car heater pre warm remote start
+* auto image remote start
+* aftermarket remote car starter
+* remote engine starter installation
+* remote start with heated seats
+* defrost windows remote car starter
+* 1 mile range remote starter
+* smartphone app car starter
+* keyless remote start system
+* remote starter installation shop
+* professional remote car starter
+* remote start for subaru
+* remote start for toyota rav4
+* remote start for jeep wrangler
+* remote start for honda crv
+* remote start for ford f150
+* remote start for chevy silverado
+* remote start for hyundai tucson
+* remote start for nissan rogue
+* car pre heating remote start
+* winter automotive accessories nj
+* remote start appointment booking
+* certified remote start technicians
+* remote starter quotes online
+* 3x lock remote start factory fob
+* reliable car remote starter
+* cold weather car starter install
+* monmouth county remote car starter
+* atlantic county remote starter
+* jersey shore remote car start
+* auto image egg harbor remote start
+* auto image sea girt remote start
+* auto image tinton falls remote start
+* compustar pro remote starter
+* dronemobile lte car starter
+* winter readiness car accessories
+	
+
+Negative Keywords
+	* diy
+* how to
+* tutorial
+* youtube
+* wiring diagram
+* free
+* cheap
+* salvage
+* used
+* craigslist
+* ebay
+* amazon
+* troubleshooting
+* fuse diagram
+* programming guide
+* bypass module hack
+* manual transmission bypass
+* remote start not working
+* battery drain problem
+* key fob replacement battery
+* honda factory recall
+* toyota factory recall
+* ford remote start recall
+* chevy key programming
+* autozone
+* advance auto parts
+* pep boys
+* walmart
+* best buy geek squad job
+* careers
+* jobs
+* hiring
+* salary
+* installer employment
+* apprenticeship
+* certification class
+* wholesale distributors
+* direct from china
+* alibaba
+* aliexpress
+* temu remote starter
+* scam
+* lawsuit
+* complaints
+* bbb rating
+* stolen vehicle recovery
+* gps tracker spouse
+* mechanic school
+* trade school automotive
+* car detailing supplies
+* car audio competition
+* remote start repair shop
+* broken key fob
+* lost key fob locksmith
+* mobile locksmith nj
+* car keys made near me
+* cheap remote starter kit
+* open source remote start
+* arduino remote starter
+* raspberry pi remote car
+* motorcycle remote start
+* boat remote starter
+* diesel glow plug timer
+* remote starter for lawn mower
+* tractor remote start
+* golf cart starter
+* remote control toy car
+* rc car remote starter
+* remote control airplane
+* starter motor replacement
+* alternator replacement
+* dead car battery jump
+* towing service nj
+* roadside assistance aaa
+* car wash coupon
+* oil change specials
+* brake pads replacement
+* tire rotation cost
+* muffler repair shop
+* transmission rebuild
+* engine swap cost
+* used auto parts junkyard
+* pull a part nj
+* pick and pull south jersey
+* car insurance quotes
+* auto title loans
+* drivers ed school
+* dmv new jersey appointments
+* nj vehicle inspection station
+* traffic ticket lawyer
+* remote desktop software
+* remote work from home
+* remote executive assistant
+* remote jobs nj
+* remote starter remote app free
+* universal remote tv app
+* smart tv remote
+* garage door opener app
+* remote control blinds
+* drone mobile app login
+	
+
+
+
+
+
+
+
+
+
+Keywords
+	
+
+	
+
+Negative Keywords
+	* diy
+* how to
+* tutorial
+* youtube
+* wiring diagram
+* free
+* cheap
+* salvage
+* used
+* craigslist
+* ebay
+* amazon
+* troubleshooting
+* fuse diagram
+* programming guide
+* bypass module hack
+* manual transmission bypass
+* remote start not working
+* battery drain problem
+* key fob replacement battery
+* honda factory recall
+* toyota factory recall
+* ford remote start recall
+* chevy key programming
+* autozone
+* advance auto parts
+* pep boys
+* walmart
+* best buy geek squad job
+* careers
+* jobs
+* hiring
+* salary
+* installer employment
+* apprenticeship
+* certification class
+* wholesale distributors
+* direct from china
+* alibaba
+* aliexpress
+* temu remote starter
+* scam
+* lawsuit
+* complaints
+* bbb rating
+* stolen vehicle recovery
+* gps tracker spouse
+* mechanic school
+* trade school automotive
+* car detailing supplies
+* car audio competition
+* remote start repair shop
+* broken key fob
+* lost key fob locksmith
+* mobile locksmith nj
+* car keys made near me
+* cheap remote starter kit
+* open source remote start
+* arduino remote starter
+* raspberry pi remote car
+* motorcycle remote start
+* boat remote starter
+* diesel glow plug timer
+* remote starter for lawn mower
+* tractor remote start
+* golf cart starter
+* remote control toy car
+* rc car remote starter
+* remote control airplane
+* starter motor replacement
+* alternator replacement
+* dead car battery jump
+* towing service nj
+* roadside assistance aaa
+* car wash coupon
+* oil change specials
+* brake pads replacement
+* tire rotation cost
+* muffler repair shop
+* transmission rebuild
+* engine swap cost
+* used auto parts junkyard
+* pull a part nj
+* pick and pull south jersey
+* car insurance quotes
+* auto title loans
+* drivers ed school
+* dmv new jersey appointments
+* nj vehicle inspection station
+* traffic ticket lawyer
+* remote desktop software
+* remote work from home
+* remote executive assistant
+* remote jobs nj
+* remote starter remote app free
+* universal remote tv app
+* smart tv remote
+* garage door opener app
+* remote control blinds
+* drone mobile app login
+	
+
+
+
+
+
+
+
+
+
+
+
+Type
+	Details
+	Callouts
+	* Warm Car Every Morning
+* Smartphone App Control
+* Factory Key Fob 3X Lock
+* Compustar & DroneMobile
+* Serving NJ Since 1987
+* Expert Pro Installation
+	Structured snippets
+	Service catalog
+
+
+* Remote Start Installs
+* Smartphone App Control
+* 2-Way Long Range Remotes
+* Factory Fob Integration
+* Car Window Tinting
+	Sitelinks
+	Remote Car Starters
+
+
+* Step into a pre-warmed car
+* Defrost icy windows quickly
+* https://www.autoimage.com/remote-start/
+
+
+Smartphone Control
+
+
+* Start from iPhone or Android
+* Virtually unlimited range
+* https://www.autoimage.com/remote-start/
+
+
+Egg Harbor City Shop
+
+
+* 831 W White Horse Pike
+* Call 609-804-9200 today
+* https://www.autoimage.com/remote-start/
+
+
+Sea Girt & Tinton Falls
+
+
+* Monmouth County locations
+* Convenient local installs
+* https://www.autoimage.com/remote-start/
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	Title
+	Description
+	Week 0
+	Winter Morning Defrost vs Smartphone Technology Control
+	Across all 6 campaigns (Google PMax and Meta Leads for Egg Harbor City, Sea Girt, and Tinton Falls driving to https://www.autoimage.com/remote-start/), test the visceral winter pain relief angle against the high-tech connectivity angle. Control headline: 'Warm Car Every Winter Morning' with description 'Never freeze in your car on winter mornings again.' Variant headline: 'Start Your Car From Your Phone' with description 'Control your vehicle from your factory key fob or smartphone app.' Targeting radius (7 miles per shop) and $40/day budget per campaign remain fixed. Evaluated on Cost Per Qualified Lead (CPL) and online quote request volume.
+	Week 2
+	Local Neighborhood Proximity vs 39-Year Experience Proof
+	Keep the winning consumer hook from Week 0 constant. Test hyper-local shop proximity proof against Auto Image's 1987 brand tenure. Control line: 'Egg Harbor / Sea Girt / Tinton Falls Pro Installers' against Variant line: 'Serving New Jersey Drivers Since 1987'. All campaign bids, audience signals, and location radii held constant.
+	Week 4
+	Call-To-Action Framing: Instant Online Quote vs Book Winter Appointment
+	Retain top-performing headlines and proof copy from Weeks 0 and 2. Test direct call to action messaging. Control CTA: 'Request An Instant Remote Start Quote' versus Variant CTA: 'Reserve Your Winter Installation Spot'. Measure impact on form submission completion rate and booked shop visits.
+	
+
+Pre Launch Review: 
+* Brief received with all required details
+* Creatives are approved and compliant with platform requirements 
+* Assets are high-quality and correctly sized
+
+
+Campaign Strategy Build: 
+* Build ad previews with copy and creatives 
+* List detailed targeting & audiences 
+
+
+Ready to Launch: 
+* Ad Creative size variations are uploaded
+* Verify landing page functionality & mobile performance
+* Confirm Pixel/Events firing correctly 
+* Set Up Zap to Lead Tracker
+* Submit test form submission
+   * Confirm client received 
+   * Confirm zap is active 
+   * Confirm test submission is on lead tracker
+   * Confirm SMS/Email Automations received
+* Ensure launch time/date is set correctly 
+* WhatConverts Set Up (if applicable)
+* Call Tracking Enabled (Google Ad Campaigns)
+
+
+
+
+Post Launch (24 Hours Later): 
+* Confirm campaign went live 
+* Confirm no delivery, budget pacing or policy violation issues 
+* Report back to AM with launch confirmation
+
+
+Please pull preview links for all ads and add below for confirmation:

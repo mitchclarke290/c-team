@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-24",
+  "confirmed_by": "Mitchell Clarke",
+  "confirmation": "triple-confirming",
+  "login_mcc": "5671434588",
+  "customer_id": "6650239393",
+  "bidding_strategy": "Maximize Conversions",
+  "default_cpc": 4,
+  "final_url": "https://jenkinsons.com/2026-holiday-sale/",
+  "copy": "Summer Savings",
+  "geo": {
+    "type": "proximity",
+    "address": "300 Ocean Avenue, Point Pleasant Beach, NJ 08742",
+    "radius_miles": 20,
+    "positive_geo_target_type": "PRESENCE"
+  },
+  "customer_match": {
+    "resource_name": "customers/6650239393/userLists/9511420665",
+    "uploaded": 0,
+    "reused": true
+  },
+  "customer_match_rows": 4327,
+  "customer_match_note": "User list exists. Member upload is blocked: Google Ads API Customer Match is not allowed for this developer token, and the Data Manager API scope is not on this login.",
+  "audience": {
+    "name": "JBW | Holiday Sale | Combined",
+    "resource_name": "customers/6650239393/audiences/366168590",
+    "updated": "2026-11-24",
+    "segments": [
+      "customers/6650239393/userLists/9511420665",
+      "customers/6650239393/userLists/8108552874",
+      "customers/6650239393/customAudiences/1038859514",
+      "customers/6650239393/customAudiences/1038859517"
+    ],
+    "interests": 14,
+    "income": "top 50% plus undetermined",
+    "note": "Prospecting segments added inside Combined. Gender male/female/undetermined was submitted and Google dropped that dimension because it covers everyone."
+  },
+  "store_visits_goal_added": false,
+  "campaigns": [
+    {
+      "name": "AS | JBW | Google | PMax | Holiday Sale VIP",
+      "resource_name": "customers/6650239393/campaigns/24537899229",
+      "budget": "",
+      "status": "PAUSED",
+      "start_date_time": "2026-11-24 00:00:00",
+      "daily_budget": 40.0,
+      "asset_group": {
+        "name": "VIP Voucher",
+        "resource_name": "customers/6650239393/assetGroups/6777337756",
+        "status": "ENABLED"
+      },
+      "images": {
+        "squares": [
+          "customers/6650239393/assets/442700841150",
+          "customers/6650239393/assets/442623785200"
+        ],
+        "landscapes": [
+          "customers/6650239393/assets/442700837829",
+          "customers/6650239393/assets/442519317251"
+        ],
+        "portraits": [
+          "customers/6650239393/assets/442623791611",
+          "customers/6650239393/assets/442700853222"
+        ],
+        "logo": "customers/6650239393/assets/442700841150"
+      }
+    },
+    {
+      "name": "AS | JBW | Google | PMax | Holiday Sale General",
+      "resource_name": "customers/6650239393/campaigns/24542859089",
+      "budget": "customers/6650239393/campaignBudgets/16107067572",
+      "status": "PAUSED",
+      "start_date_time": "2026-11-27 00:00:00",
+      "daily_budget": 40.0,
+      "asset_group": {
+        "name": "General Sale",
+        "resource_name": "customers/6650239393/assetGroups/6777337762",
+        "status": "ENABLED"
+      },
+      "images": {
+        "squares": [
+          "customers/6650239393/assets/442701003561",
+          "customers/6650239393/assets/442700985948"
+        ],
+        "landscapes": [
+          "customers/6650239393/assets/442701003960",
+          "customers/6650239393/assets/442701004560"
+        ],
+        "portraits": [
+          "customers/6650239393/assets/442519489841",
+          "customers/6650239393/assets/442701018012"
+        ],
+        "logo": "customers/6650239393/assets/442701003561"
+      }
+    }
+  ]
+}

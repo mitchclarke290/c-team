@@ -1,0 +1,77 @@
+{
+  "slug": "jenkinsons-holiday-sale-presale",
+  "client": "Jenkinson's Boardwalk",
+  "accounts": {
+    "meta": {
+      "ad_account_id": "act_265752591",
+      "page_id": "137970006215171",
+      "pixel_id": "655897538331722"
+    }
+  },
+  "campaigns": [
+    {
+      "platform": "meta",
+      "name": "AS | Jenkinson's | Meta | Holiday Sale Pre-Sale",
+      "objective": "OUTCOME_TRAFFIC",
+      "status": "PAUSED",
+      "daily_budget": 40.0,
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "ad_sets": [
+        {
+          "name": "1. Previous Holiday Sale Customers (4.3k List)",
+          "optimization_goal": "LANDING_PAGE_VIEWS",
+          "billing_event": "IMPRESSIONS",
+          "status": "ENABLED",
+          "audience": "custom_audience_4k_customers",
+          "ads": [
+            "General Holiday Sale - Image",
+            "VIP Voucher Giveaway - Image",
+            "Holiday Sale Video"
+          ]
+        },
+        {
+          "name": "2. Digital Retargeting (Website Visitors & Social Engagers)",
+          "optimization_goal": "LANDING_PAGE_VIEWS",
+          "billing_event": "IMPRESSIONS",
+          "status": "ENABLED",
+          "audience": "website_visitors_and_engagers",
+          "ads": [
+            "General Holiday Sale - Image",
+            "VIP Voucher Giveaway - Image",
+            "Holiday Sale Video"
+          ]
+        },
+        {
+          "name": "3. Local Prospecting (20mi Radius PPB)",
+          "optimization_goal": "LANDING_PAGE_VIEWS",
+          "billing_event": "IMPRESSIONS",
+          "status": "ENABLED",
+          "geo": {
+            "latitude": 40.0917,
+            "longitude": -74.0416,
+            "radius": 20,
+            "distance_unit": "mile"
+          },
+          "age_min": 18,
+          "age_max": 65,
+          "ads": [
+            "General Holiday Sale - Image",
+            "VIP Voucher Giveaway - Image",
+            "Holiday Sale Video"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "meta",
+      "name": "AS | Jenkinson's | Meta | Holiday Sale Live - Purchases",
+      "objective": "OUTCOME_SALES",
+      "status": "PAUSED",
+      "daily_budget": 40.0,
+      "optimization_goal": "OFFSITE_CONVERSIONS",
+      "custom_event_type": "PURCHASE",
+      "pixel_id": "655897538331722",
+      "notes": "Prepped for Black Friday swap (Nov 27)"
+    }
+  ]
+}

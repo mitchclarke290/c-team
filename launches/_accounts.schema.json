@@ -1,5 +1,5 @@
 {
-  "$comment": "Required account targeting before C-Team may plan an execute. Ask; never invent IDs.",
+  "$comment": "Required account targeting before C-Team may plan an execute. Live Google MCC and customer id come from ~/.openclaw/workspaces/clients/clients.json. Ask only when that roster has several ids or none.",
   "type": "object",
   "required": ["source", "google_ads"],
   "properties": {
@@ -19,11 +19,11 @@
       "properties": {
         "login_customer_id": {
           "type": "string",
-          "description": "Manager (MCC) ID, digits only. Known: test 8423405897, prod 5671434588. Ask which one — do not infer from the client name."
+          "description": "Manager (MCC) ID, digits only. Live default is googleAdsLoginCustomerId 5671434588 from the shared roster. Test MCC 8423405897 only when Mitchell says sandbox."
         },
         "customer_id": {
           "type": "string",
-          "description": "Live client Google Ads account under that MCC, digits only. Required for --stage client. Never set this to the testing CID."
+          "description": "Live client Google Ads account under the MCC, digits only. Required for --stage client. Take the single googleCustomerIds value for this client from ~/.openclaw/workspaces/clients/clients.json. Never set this to the testing CID."
         },
         "testing_customer_id": {
           "type": "string",
@@ -38,10 +38,10 @@
     },
     "meta": {
       "type": "object",
-      "description": "Required when the brief includes Meta. Ask all of these; do not invent.",
+      "description": "Required when the brief includes Meta. Live ad account comes from metaAdAccountIds on the shared roster. Ask for Page, Instagram, pixel, and the test ad account.",
       "properties": {
         "business_id": { "type": "string", "description": "Meta Business Manager ID, if more than one BM exists" },
-        "ad_account_id": { "type": "string", "description": "act_… live client ad account. Required for execute_meta.py --stage client." },
+        "ad_account_id": { "type": "string", "description": "act_… live client ad account. Required for execute_meta.py --stage client. One metaAdAccountIds value from the shared roster." },
         "testing_ad_account_id": { "type": "string", "description": "Practice Meta ad account for --stage test. Ask; there is no default." },
         "page_id": { "type": "string" },
         "instagram_user_id": { "type": "string", "description": "Required if the brief uses IG placements" },

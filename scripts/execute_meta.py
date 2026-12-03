@@ -199,7 +199,10 @@ def targeting_of(ad_set: dict) -> dict:
             }
             for row in ad_set["custom_locations"]
         ]
-    targeting: dict = {"geo_locations": geo_locations}
+    targeting: dict = {
+        "geo_locations": geo_locations,
+        "targeting_automation": {"advantage_audience": 0},
+    }
     if ad_set.get("age_min") is not None:
         targeting["age_min"] = int(ad_set["age_min"])
     if ad_set.get("age_max") is not None:
@@ -210,6 +213,11 @@ def targeting_of(ad_set: dict) -> dict:
     if ad_set.get("interest_ids"):
         targeting["flexible_spec"] = [
             {"interests": [{"id": str(i)} for i in ad_set["interest_ids"]]}
+        ]
+    if ad_set.get("custom_audiences"):
+        targeting["custom_audiences"] = [
+            {"id": str(a["id"] if isinstance(a, dict) else a)}
+            for a in ad_set["custom_audiences"]
         ]
     return targeting
 
@@ -266,6 +274,7 @@ def ad_set_body(camp: dict, ad_set: dict, plan: dict, campaign_id: str, use_camp
         body["promoted_object"] = promoted
     if not use_campaign_budget:
         body["daily_budget"] = cents(ad_set)
+        body["bid_strategy"] = ad_set.get("bid_strategy") or "LOWEST_COST_WITHOUT_CAP"
     if ad_set.get("start_time"):
         body["start_time"] = ad_set["start_time"]
     if ad_set.get("end_time"):

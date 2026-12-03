@@ -14,20 +14,21 @@ Write `launches/<slug>/intake.json`. Do not mutate ads. Do not write into B-Team
 
 If the Doc cannot be read, stop and ask. Do not scrape a paste dump as structured input.
 
-## Always ask — do not guess
+## Resolve account ids from the shared roster
+
+Read `~/.openclaw/workspaces/clients/clients.json` before asking for a Google or Meta account id.
 
 **Google Ads** (when Search / PMax / DGen / YouTube is on the brief):
 
-- Manager account (MCC / `login-customer-id`): prod `5671434588` or test MCC `8423405897`, or another ID Mitchell pastes
-- **Testing customer ID** for the first write: `3077854578` unless Mitchell names a different test CID
-- **Client customer ID** — ask before `--stage client`. Do not copy the testing CID into the client slot
-- Confirm the destination account is already linked under that MCC
-- **Default CPC** in dollars, every launch, including Meta-only briefs. Store as `accounts.google_ads.default_cpc` and copy to `plan.json` `default_cpc`. Do not assume $1. An ad group `cpc_bid` in the brief overrides it.
+- Manager account (`login_customer_id`): `googleAdsLoginCustomerId`, which is `5671434588`. Use test MCC `8423405897` only when Mitchell says sandbox.
+- **Testing customer ID** for the first write: `3077854578` unless Mitchell names a different test CID.
+- **Client customer ID:** match the client name or slug to `clients[].name` (lowercase, ignore spaces, hyphens, and punctuation). One `googleCustomerIds` value is `customer_id`. Record `customer_id_source` as `~/.openclaw/workspaces/clients/clients.json`. Several values: list each id and ask which one. No matching row, or an empty list: say that and ask. Do not copy the testing CID into the client slot. Do not leave a single roster id null.
+- **Default CPC** in dollars, every launch, including Meta-only briefs. Store as `accounts.google_ads.default_cpc` and copy to `plan.json` `default_cpc`. Do not assume $1. An ad group `cpc_bid` in the brief overrides it. Still ask for the bidding strategy.
 
 **Meta** (when Meta is on the brief):
 
 - Business Manager ID (if more than one BM)
-- Ad account ID (`act_…`)
+- Ad account ID: one `metaAdAccountIds` value on the matched roster row, stored as `act_<id>`. Several: list them and ask. None: ask.
 - Facebook Page ID (needed as Link Object ID on the Ads Manager import)
 - Instagram account ID if IG placements are in play
 - Pixel / dataset ID

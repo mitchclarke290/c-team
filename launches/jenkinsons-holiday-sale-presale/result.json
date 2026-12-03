@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-20",
+  "ad_account_id": "act_265752591",
+  "pre_sale_campaign": {
+    "id": "52625672357114",
+    "name": "AS | Jenkinson's | Meta | Holiday Sale Pre-Sale",
+    "status": "PAUSED",
+    "daily_budget": "$40.00",
+    "adsets": [
+      {
+        "id": "52625672781114",
+        "name": "1. Previous Holiday Sale Customers (4.3k List)"
+      },
+      {
+        "id": "52625672853914",
+        "name": "2. Digital Retargeting (Website Visitors & Social Engagers)"
+      },
+      {
+        "id": "52625672953714",
+        "name": "3. Local Prospecting (20mi Radius PPB)"
+      }
+    ],
+    "ads": [
+      {
+        "id": "52625672797314",
+        "name": "General Holiday Sale \u2014 Static",
+        "adset_id": "52625672781114"
+      },
+      {
+        "id": "52625672826114",
+        "name": "VIP Voucher Giveaway \u2014 Static",
+        "adset_id": "52625672781114"
+      },
+      {
+        "id": "52625672841914",
+        "name": "Holiday Sale Video",
+        "adset_id": "52625672781114"
+      },
+      {
+        "id": "52625672872114",
+        "name": "General Holiday Sale \u2014 Static",
+        "adset_id": "52625672853914"
+      },
+      {
+        "id": "52625672913914",
+        "name": "VIP Voucher Giveaway \u2014 Static",
+        "adset_id": "52625672853914"
+      },
+      {
+        "id": "52625672946314",
+        "name": "Holiday Sale Video",
+        "adset_id": "52625672853914"
+      },
+      {
+        "id": "52625672989314",
+        "name": "General Holiday Sale \u2014 Static",
+        "adset_id": "52625672953714"
+      },
+      {
+        "id": "52625673016714",
+        "name": "VIP Voucher Giveaway \u2014 Static",
+        "adset_id": "52625672953714"
+      },
+      {
+        "id": "52625673028114",
+        "name": "Holiday Sale Video",
+        "adset_id": "52625672953714"
+      }
+    ]
+  },
+  "live_purchases_campaign": {
+    "id": "52625673039914",
+    "name": "AS | Jenkinson's | Meta | Holiday Sale Live - Purchases",
+    "status": "PAUSED",
+    "daily_budget": "$40.00",
+    "adsets": [
+      {
+        "id": "52625673057514",
+        "name": "1. Previous Holiday Sale Customers (4.3k List)"
+      },
+      {
+        "id": "52625673212114",
+        "name": "2. Digital Retargeting (Website Visitors & Social Engagers)"
+      },
+      {
+        "id": "52625673306514",
+        "name": "3. Local Prospecting (20mi Radius PPB)"
+      }
+    ],
+    "ads": [
+      {
+        "id": "52625673083314",
+        "name": "General Holiday Sale \u2014 Static",
+        "adset_id": "52625673057514"
+      },
+      {
+        "id": "52625673141114",
+        "name": "VIP Voucher Giveaway \u2014 Static",
+        "adset_id": "52625673057514"
+      },
+      {
+        "id": "52625673184314",
+        "name": "Holiday Sale Video",
+        "adset_id": "52625673057514"
+      },
+      {
+        "id": "52625673252914",
+        "name": "General Holiday Sale \u2014 Static",
+        "adset_id": "52625673212114"
+      },
+      {
+        "id": "52625673287514",
+        "name": "VIP Voucher Giveaway \u2014 Static",
+        "adset_id": "52625673212114"
+      },
+      {
+        "id": "52625673296514",
+        "name": "Holiday Sale Video",
+        "adset_id": "52625673212114"
+      },
+      {
+        "id": "52625673342914",
+        "name": "General Holiday Sale \u2014 Static",
+        "adset_id": "52625673306514"
+      },
+      {
+        "id": "52625673392714",
+        "name": "VIP Voucher Giveaway \u2014 Static",
+        "adset_id": "52625673306514"
+      },
+      {
+        "id": "52625673414514",
+        "name": "Holiday Sale Video",
+        "adset_id": "52625673306514"
+      }
+    ]
+  },
+  "creatives": {
+    "gen_static": "1113706118153635",
+    "vip_static": "2052908522089374",
+    "video": "2013060530099892"
+  },
+  "custom_audience_id": "52625671821514"
+}
