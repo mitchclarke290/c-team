@@ -3,3 +3,13 @@ __pycache__/
 *.pyc
 .env
 credentials/
+
+# Client data, campaign data, briefs, dry runs, and local state
+.DS_Store
+.openclaw/
+openclaw-workspace-state.json*
+DREAMS.md
+memory/
+launches/
+runs/
+media/

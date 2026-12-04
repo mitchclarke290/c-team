@@ -1,4 +1,0 @@
-[c-team/sessions/c-team/0df67b88-a350-47f4-a90a-9ca02b0601fb#L2948] User: which model is currently being used here?
-[c-team/sessions/c-team/0df67b88-a350-47f4-a90a-9ca02b0601fb#L2953] Assistant: Currently running on `google-vertex/gemini-3.8-flash`.
-[c-team/sessions/c-team/0df67b88-a350-47f4-a90a-9ca02b0601fb#L2954] User: let’s switch to cursor grok 4.7 high
-[c-team/sessions/c-team/0df67b88-a350-47f4-a90a-9ca02b0601fb#L2960] Assistant: Switched to `cursor-agent/grok-4.7-high-fast`. Ready when you are!
